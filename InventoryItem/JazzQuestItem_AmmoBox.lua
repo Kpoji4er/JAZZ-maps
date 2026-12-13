@@ -11,6 +11,6 @@ DefineClass.JazzQuestItem_AmmoBox = {
 	DisplayNamePlural = T(914914835655, --[[ModItemInventoryItemCompositeDef JazzQuestItem_AmmoBox DisplayNamePlural]] "Ящики с боеприпасами и гранатами"),
 	Description = T(184516975474, --[[ModItemInventoryItemCompositeDef JazzQuestItem_AmmoBox Description]] "Боеприпасы, которые нужно доставить."),
 	LargeItem = 1,
-	CanAppearInShop = false,
 	RestockWeight = 0,
 }
+

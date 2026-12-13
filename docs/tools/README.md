@@ -6,6 +6,8 @@
 | --- | --- | --- | --- | --- |
 | `_extract_vanilla_map_hpk.py` | Распаковать Haemimont `.hpk` карты (аналог CopyMapFiles без редактора) | `pack.hpk`, dest dir | файлы карты | да, перезаписывает dest |
 | `graft_map_folder.py` | Пересадить папку карты на существующий dest id, не теряя xor/debug | source folder → `Maps/<destId>` | все файлы источника; `mapdata.lua` id/`ModMapPath`/Comment; `markers.debug.lua` `map=` | да, копирует заново |
+| `validate_sector_graph.py` | Проверить граф 512 секторов, порты, симметрию барьеров/дорог и контракт Эрни/шорткатов | `items.lua`, `metadata.lua` | отчёт в stdout (и опц. `--json`), exit code 0/1 | да, только чтение |
+| `render_sector_map.py` | Отрисовать карту Grand Chien 3.0 с сеткой, названиями, переходами, барьерами, портами, POI и легендой | `items.lua`, `Images/GrandChien2.png` | `.tmp/GrandChien_sectors_full_8192x4396.png`, `.tmp/GrandChien_sectors_4096x2198.jpg`, `.tmp/GrandChien_ernie_crop_1to1.png` | да, перезаписывает `.tmp/` |
 
 Пересадка A21/A21U/A22/M18 (ванильные A6, A6U, A7, G16):
 

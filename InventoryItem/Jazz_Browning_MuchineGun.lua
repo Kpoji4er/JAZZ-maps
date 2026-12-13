@@ -12,6 +12,6 @@ DefineClass.Jazz_Browning_MuchineGun = {
 	Description = T(349426689660, --[[ModItemInventoryItemCompositeDef Jazz_Browning_MuchineGun Description]] "Пулемёт Браунинг калибра 12.7х99, С РУК НЕ СТРЕЛЯТЬ!!!"),
 	AdditionalHint = T(773306762695, --[[ModItemInventoryItemCompositeDef Jazz_Browning_MuchineGun AdditionalHint]] "Без Триноги."),
 	LargeItem = 1,
-	CanAppearInShop = false,
 	RestockWeight = 0,
 }
+

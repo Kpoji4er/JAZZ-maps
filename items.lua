@@ -592,17 +592,11 @@ return {
 					'StickySide', true,
 					'TerrainType', "Urban",
 					'WeatherZone', "Highlands",
-					'Passability', "Land and Water",
 					'City', "Landsbach",
 					'ShowCity', true,
 					'Militia', true,
 					'RAndRAllowed', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						South = true,
-						West = false,
-					},
 					'ImpassableForDiamonds', true,
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
@@ -612,7 +606,6 @@ return {
 	West = false,
 }),
 					'image', "UI/SatelliteView/SectorImages/B13",
-					'Port', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Town_Conflict",
 					'MusicExploration', "Town_Exploration",
@@ -772,6 +765,25 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
+				'comment', "Болванка A20 (проход к A21/A22)",
+				'mapName', "JzA20Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "A20",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "A20",
+					'Map', "JzA20Pl",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, "Болванка"),
+					'TerrainType', "Wasteland",
+					'WeatherZone', "Barrens",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
 				'comment', "Пит-Стоп база",
 				'mapName', "fVoG4zR",
 				'campaignId', "HotDiamonds",
@@ -824,6 +836,7 @@ return {
 					'Map', "huAQKFA",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -853,11 +866,7 @@ return {
 						South = true,
 					},
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						North = true,
-						South = false,
-						West = false,
-					},
+					'BlockTravel', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/A08",
 					'Events', {
 						PlaceObj('SE_OnSquadReachSectorCenter', {
@@ -874,7 +883,7 @@ return {
 									descr_id = "A8_SiegeOfMERC",
 									disable_travel = true,
 									lock_conflict = true,
-									sector_id = "A8",
+									sector_id = "A15",
 									spawn_mode = "attack",
 								}),
 								PlaceObj('QuestSetVariableBool', {
@@ -889,6 +898,26 @@ return {
 					'MusicExploration', "SpecificMilitary_Exploration",
 					'combatTaskGenerate', "afterFirstConflict",
 					'combatTaskAmount', 2,
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка A14 (подход к A13/A12)",
+				'mapName', "JzA14Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "A14",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "A14",
+					'Map', "JzA14Pl",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, "Болванка"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "East" ),
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -920,16 +949,32 @@ return {
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
-	West = true,
+	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
+					'BlockTravel', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/A10",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка (замена дубля A11)",
+				'mapName', "JzA11Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "A11",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "A11",
+					'Map', "JzA11Pl",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, "Болванка"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "South" ),
+					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "East" ),
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
 					'MusicExploration', "Wasteland_Exploration",
@@ -963,7 +1008,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(189910903608, "Diamond Red"),
 					'WeatherZone', "SavannahNorth",
-					'Passability', "Land and Water",
 					'Mine', true,
 					'DailyIncome', 5000,
 					'Depletion', true,
@@ -973,17 +1017,8 @@ return {
 						"DiamondRedSquad",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	South = false,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A02",
 					'Events', {
 						PlaceObj('SE_OnSquadReachSectorCenter', {
@@ -1081,12 +1116,6 @@ return {
 					'bidirectionalRoadApply', true,
 					'Roads', set( "South", "West" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = true,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/B10",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -1156,8 +1185,7 @@ return {
 					'Map', "rmmxFC",
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
-					'TerrainType', "Water",
-					'Passability', "Water",
+					'Passability', "Land and Water",
 				}),
 			}),
 			}),
@@ -1211,11 +1239,6 @@ return {
 	South = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = true,
-						North = true,
-						South = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A20",
 					'Events', {
 						PlaceObj('SE_OnEnterMap', {
@@ -1275,8 +1298,27 @@ return {
 					'MinFlareCarriers', 8,
 					'MaxFlareCarriers', 21,
 					'bidirectionalRoadApply', true,
-					'Roads', set( "East", "South", "West" ),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка B14 (подход к A14)",
+				'mapName', "JzB14Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "B14",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "B14",
+					'Map', "JzB14Pl",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, "Болванка"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -1294,11 +1336,7 @@ return {
 					'WeatherZone', "Highlands",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -1321,6 +1359,7 @@ return {
 					'Map', "LHAJjiL",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -1338,12 +1377,7 @@ return {
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						North = false,
@@ -1365,7 +1399,28 @@ return {
 					'Map', "KkQtCPH",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Ферма MaBaggz (Middle of Elsewhere)",
+				'mapName', "LdfuGnn",
+				'campaignId', "HotDiamonds",
+				'sectorId', "B9",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "B9",
+					'Map', "LdfuGnn",
+					'MapTier', 10,
+					'modId', "FhNNYd",
+					'display_name', T(907365526416, "Middle of Elsewhere"),
+					'WeatherZone', "SavannahSouth",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'image', "UI/SatelliteView/SectorImages/E05",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Savanna_Conflict",
+					'MusicExploration', "Savanna_Exploration",
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -1381,12 +1436,7 @@ return {
 					'display_name', T(785363607069, "Savanna Cave"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -1423,6 +1473,7 @@ return {
 					'Map', "HPLC7p",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -1456,23 +1507,11 @@ return {
 					'display_name', T(130761115220, "Barrens"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"A19",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A19",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -1524,12 +1563,6 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -1556,7 +1589,6 @@ return {
 					'display_name', T(426114319628, "Dead Animal Crossing"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"A18",
 					},
@@ -1604,12 +1636,6 @@ return {
 	West = true,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A17",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -1638,23 +1664,32 @@ return {
 						"A16",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A16",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
 					'MusicExploration', "Wasteland_Exploration",
 					'combatTaskAmount', 2,
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка C21 (замена дубля A15/Биффа)",
+				'mapName', "UdKjHPL",
+				'campaignId', "HotDiamonds",
+				'sectorId', "C21",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "C21",
+					'Map', "UdKjHPL",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, "Болванка"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -1699,6 +1734,7 @@ return {
 					'Map', "c6zqMfR",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "South", "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -1716,12 +1752,7 @@ return {
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -1871,33 +1902,6 @@ return {
 					'MusicExploration', "Savanna_Exploration",
 				}),
 			}),
-			PlaceObj('ModItemSector', {
-				'comment', "Чаячий остров",
-				'mapName', "X4v4S7",
-				'campaignId', "HotDiamonds",
-				'sectorId', "C4",
-				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
-					'Id', "C4",
-					'Map', "X4v4S7",
-					'modId', "FhNNYd",
-					'display_name', T(451604040075, "Seagull Island"),
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
-				}),
-			}),
-			PlaceObj('ModItemSector', {
-				'comment', "Чаячий остров",
-				'mapName', "pLjyyq5",
-				'campaignId', "HotDiamonds",
-				'sectorId', "C3",
-				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
-					'Id', "C3",
-					'Map', "pLjyyq5",
-					'modId', "FhNNYd",
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
-				}),
-			}),
 			}),
 		PlaceObj('ModItemFolder', {
 			'name', "D",
@@ -1915,16 +1919,10 @@ return {
 					'display_name', T(375119513470, "Sturmwasser Island"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"B18",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -1990,12 +1988,6 @@ return {
 						"Legion_Patrol_2",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = true,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = true,
@@ -2092,12 +2084,7 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -2128,19 +2115,8 @@ return {
 						"B17",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = false,
-						South = false,
-						West = true,
-					},
 					'image', "UI/SatelliteView/SectorImages/B17",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -2174,7 +2150,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(929083374712, "Camp Grand Prix"),
 					'WeatherZone', "Highlands",
-					'Passability', "Land and Water",
 					'Guardpost', true,
 					'PatrolRespawnTime', 432000,
 					'TargetSectors', {
@@ -2248,12 +2223,6 @@ return {
 						"CrossroadsCamp",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -2261,7 +2230,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/D10",
 					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Tough",
@@ -2412,12 +2380,7 @@ return {
 					},
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -2453,7 +2416,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(849017194251, "Savanna"),
 					'WeatherZone', "SavannahNorth",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -2626,10 +2588,6 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	South = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -2657,7 +2615,6 @@ return {
 					'display_name', T(160548808448, "Хижина в лесу"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -2666,7 +2623,7 @@ return {
 						South = false,
 						West = false,
 					},
-					'BlockTravelRiver', set( "North", "West" ),
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/C14",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -2685,21 +2642,9 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(699044440017, "Savanna River Bank"),
 					'WeatherZone', "Highlands",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = false,
-						South = false,
-						West = true,
-					},
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
 					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/C12",
 					'MusicCombat', "Battle_Normal",
@@ -2800,12 +2745,7 @@ return {
 					'MaxFlareCarriers', 7,
 					'RAndRAllowed', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/D07",
 					'MusicCombat', "Battle_Normal",
@@ -3112,6 +3052,23 @@ return {
 					'bidirectionalBlockApply', true,
 				}),
 			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Чаячий остров",
+				'mapName', "X4v4S7",
+				'campaignId', "HotDiamonds",
+				'sectorId', "E3",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "E3",
+					'Map', "X4v4S7",
+					'modId', "FhNNYd",
+					'display_name', T(451604040075, "Seagull Island"),
+					'TerrainType', "Jungle",
+					'Passability', "Land and Water",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'Port', true,
+				}),
+			}),
 			}),
 		PlaceObj('ModItemFolder', {
 			'name', "F",
@@ -3130,7 +3087,6 @@ return {
 					'display_name', T(588901431087, "Ille Morat"),
 					'TerrainType', "Urban",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'City', "IlleMorat",
 					'ShowCity', true,
 					'Hospital', true,
@@ -3150,11 +3106,6 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -3195,7 +3146,6 @@ return {
 							'Trigger', "always",
 						}),
 					},
-					'Port', true,
 					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
@@ -3270,12 +3220,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/D16",
 					'MusicCombat', "Battle_Normal",
@@ -3297,12 +3242,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/D15",
 					'MusicCombat', "Battle_Normal",
@@ -3355,7 +3295,6 @@ return {
 					'display_name', T(421444477169, "Берег в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
@@ -3364,7 +3303,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "North", "West" ),
 					'image', "UI/SatelliteView/SectorImages/D13",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -3384,7 +3322,6 @@ return {
 					'display_name', T(697092134355, "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"LegionExtraDefenders_Marksmen_Easy",
 						"LegionExtraDefenders_Marksmen_Easy",
@@ -3407,7 +3344,7 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "East", "North" ),
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/D12",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -3426,7 +3363,6 @@ return {
 					'display_name', T(605614248181, "Refugee Camp"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SavannahSouth",
-					'Passability', "Land and Water",
 					'City', "RefugeeCamp",
 					'ShowCity', true,
 					'ForceConflict', true,
@@ -3632,7 +3568,6 @@ return {
 							},
 						}),
 					},
-					'Port', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Savanna_Conflict",
 					'MusicExploration', "Savanna_Exploration",
@@ -3793,6 +3728,21 @@ return {
 					'MusicExploration', "Savanna_Exploration",
 				}),
 			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Чаячий остров",
+				'mapName', "pLjyyq5",
+				'campaignId', "HotDiamonds",
+				'sectorId', "F4",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "F4",
+					'Map', "pLjyyq5",
+					'modId', "FhNNYd",
+					'TerrainType', "Jungle",
+					'Passability', "Land and Water",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+				}),
+			}),
 			}),
 		PlaceObj('ModItemFolder', {
 			'name', "G",
@@ -3810,7 +3760,6 @@ return {
 					'display_name', T(880605825419, "Wetlands"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
-					'Passability', "Land and Water",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -3834,7 +3783,6 @@ return {
 					'display_name', T(251099843489, "Эль Мора"),
 					'TerrainType', "Urban",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'City', "IlleMorat",
 					'Mine', true,
 					'DailyIncome', 8000,
@@ -3844,11 +3792,6 @@ return {
 						"LegionDefenders_Mobile_Hard",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -3947,6 +3890,7 @@ return {
 	South = false,
 	West = false,
 }),
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/F13",
 					'Events', {
 						PlaceObj('SE_OnSquadReachSectorCenter', {
@@ -3985,6 +3929,7 @@ return {
 					'Map', "imakmKT",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -3997,6 +3942,7 @@ return {
 					'Map', "AmyUFr3",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -4014,7 +3960,6 @@ return {
 					'display_name', T(612776379237, "Camp Chien Sauvage"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'Guardpost', true,
 					'PatrolRespawnTime', 252000,
 					'InitialSpawn', true,
@@ -4085,12 +4030,7 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/E16",
 					'Events', {
@@ -4133,7 +4073,6 @@ return {
 							'Trigger', "always",
 						}),
 					},
-					'Port', true,
 					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Tough",
 					'MusicConflict', "Outpost_Conflict",
@@ -4155,12 +4094,6 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -4187,14 +4120,7 @@ return {
 					'display_name', T(893101227500, "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravelRiver', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/E10",
@@ -4216,12 +4142,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = true,
-}),
+					'Roads', set( "South", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -4249,12 +4170,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -4307,7 +4223,7 @@ return {
 					'display_name', T(352010995873, "Savanna"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
-					'Roads', set( "East", "North", "South", "West" ),
+					'Roads', set( "East", "North", "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -4446,19 +4362,13 @@ return {
 					'display_name', T(260390996640, "Мрачная деревня"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'Passability', "Land and Water",
 					'City', "Payak",
 					'Militia', true,
 					'ForceConflict', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	South = true,
-	West = true,
-}),
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/I19",
-					'Port', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
 					'combatTaskAmount', 2,
@@ -4478,7 +4388,6 @@ return {
 					'display_name', T(372265675362, "Wassergrab Mining Area"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'Passability', "Land and Water",
 					'City', "Payak",
 					'ShowCity', true,
 					'Mine', true,
@@ -4518,18 +4427,11 @@ return {
 					'display_name', T(452842482038, "Bien Chien Island"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
-					'Passability', "Land and Water",
 					'ForceConflict', true,
 					'InitialSquads', {
 						"E20_PrisonersEscort",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = true,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -4537,7 +4439,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/E20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Swamp_Conflict",
@@ -4557,9 +4458,9 @@ return {
 					'display_name', T(905273324952, "Wetlands"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/I16",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Swamp_Conflict",
@@ -4592,22 +4493,15 @@ return {
 					'display_name', T(128516117143, "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
 	North = false,
 	South = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/D20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -4622,6 +4516,7 @@ return {
 					'Map', "toH3sCc",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -4716,11 +4611,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-					},
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -4747,7 +4638,6 @@ return {
 					'display_name', T(647441593762, "Fleatown Flea Market"),
 					'TerrainType', "Urban",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'City', "Fleatown",
 					'ShowCity', true,
 					'Guardpost', true,
@@ -4788,12 +4678,7 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = true,
-					},
+					'Roads', set( "South", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -4802,7 +4687,6 @@ return {
 }),
 					'BlockTravelRiver', set(),
 					'image', "UI/SatelliteView/SectorImages/H09",
-					'Port', true,
 					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
@@ -4867,12 +4751,7 @@ return {
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = true,
-					},
+					'Roads', set( "North", "South" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/J11",
 					'MusicCombat', "Battle_Normal",
@@ -4891,14 +4770,8 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(479373881405, "Jungle"),
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -4940,12 +4813,7 @@ return {
 						"LegionJAZZSquadT2",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = true,
-	West = true,
-}),
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -5099,11 +4967,6 @@ return {
 					'WeatherZone', "CursedForest",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	North = false,
@@ -5138,6 +5001,7 @@ return {
 					'Map', "eiLScU5",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -5163,6 +5027,7 @@ return {
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "South" ),
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -5236,7 +5101,6 @@ return {
 					'display_name', T(626691460597, "Болотистый берег"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -5320,7 +5184,6 @@ return {
 					'display_name', T(524504567636, "Дорожный мост"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -5359,13 +5222,8 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
+					'BlockTravelRiver', set( "East", "West" ),
 					'image', "UI/SatelliteView/SectorImages/G08",
 					'Events', {
 						PlaceObj('SE_OnEnterMapVisual', {
@@ -5419,14 +5277,8 @@ return {
 					'display_name', T(212115428613, "Jungle"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravelRiver', set( "East" ),
 					'image', "UI/SatelliteView/SectorImages/F09",
@@ -5447,12 +5299,6 @@ return {
 					'display_name', T(932097434495, "Savanna"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -5576,7 +5422,7 @@ return {
 						South = false,
 						West = false,
 					},
-					'BlockTravelRiver', set( "East", "North", "South" ),
+					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/H04",
 					'Events', {
 						PlaceObj('SE_OnConflictStarted', {
@@ -5995,7 +5841,7 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "North", "South" ),
+					'BlockTravelRiver', set( "South" ),
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -6035,7 +5881,6 @@ return {
 	South = false,
 	West = true,
 }),
-					'BlockTravelRiver', set( "North", "West" ),
 					'combatTaskAmount', 4,
 				}),
 			}),
@@ -6071,12 +5916,7 @@ return {
 					'WeatherZone', "GreatForest",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -6197,6 +6037,7 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/G14",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Swamp_Conflict",
@@ -6255,7 +6096,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(788677023307, "Mudwater Bridge"),
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'Militia', true,
 					'MaxMilitia', 12,
 					'InitialSquads', {
@@ -6269,12 +6109,7 @@ return {
 						"LegionDefenders_Balanced_Hard",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -6284,7 +6119,6 @@ return {
 					},
 					'BlockTravelRiver', set(),
 					'image', "UI/SatelliteView/SectorImages/D11",
-					'Port', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
 				}),
@@ -6308,12 +6142,6 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = false,
-						South = false,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -6341,12 +6169,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/F12",
 					'MusicCombat', "Battle_Normal",
@@ -6488,12 +6311,7 @@ return {
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = false,
-						South = true,
-						West = true,
-					},
+					'Roads', set( "East", "West" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/J11",
 					'MusicCombat', "Battle_Normal",
@@ -6514,12 +6332,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -6559,7 +6372,7 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set(),
+					'BlockTravelRiver', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/H11",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -6577,7 +6390,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(813854540497, "Savanna River Bank"),
 					'WeatherZone', "Highlands",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -6747,7 +6559,6 @@ return {
 					'StickySide', true,
 					'TerrainType', "Urban",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'City', "Fleatown",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
@@ -6765,7 +6576,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "East", "South" ),
 					'image', "UI/SatelliteView/SectorImages/I09",
 					'MusicCombat', "Battle_Tough",
 					'MusicConflict', "SpecificMansion_Conflict",
@@ -7013,17 +6823,7 @@ return {
 					'Militia', true,
 					'RAndRAllowed', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = true,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	South = true,
-	West = false,
-}),
 					'image', "UI/SatelliteView/SectorImages/L18",
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
@@ -7088,12 +6888,7 @@ return {
 					'Hospital', true,
 					'HospitalLocked', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "North" ),
 					'ImpassableForEnemies', true,
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/H12",
@@ -7123,34 +6918,19 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
-				'comment', "Гтетотам",
+				'comment', "Болванка (замена дубля K26)",
 				'mapName', "HxKeAVE",
 				'campaignId', "HotDiamonds",
 				'sectorId', "K26",
 				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
 					'Id', "K26",
 					'Map', "HxKeAVE",
-					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(173354836621, "Middle of Somewhere"),
+					'display_name', T(412649826915, "Болванка"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = false,
-						South = false,
-						West = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/K20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
 					'MusicExploration', "Farmland_Exploration",
@@ -7253,7 +7033,7 @@ return {
 						"I18",
 						"P17",
 						"I19",
-						"L18",
+						"K32",
 						"O16",
 						"N13",
 					},
@@ -7289,11 +7069,7 @@ return {
 						"CampBienChien",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/F19",
 					'Events', {
@@ -7393,7 +7169,6 @@ return {
 					'display_name', T(801967378182, "Берег джунглей"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -7409,7 +7184,7 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "West" ),
+					'BlockTravelRiver', set( "North", "West" ),
 					'image', "UI/SatelliteView/SectorImages/I10",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -7427,7 +7202,7 @@ return {
 					'display_name', T(124799308713, "Заброшенный скалистый берег"),
 					'bidirectionalRoadApply', true,
 					'Roads', set({
-	East = true,
+	East = false,
 	North = false,
 	South = false,
 	West = false,
@@ -7520,7 +7295,6 @@ return {
 					'display_name', T(185948484340, "Flag Hill"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
-					'Passability', "Land and Water",
 					'Militia', true,
 					'MaxMilitia', 16,
 					'ForceConflict', true,
@@ -7544,7 +7318,6 @@ return {
 					},
 					'image', "UI/SatelliteView/SectorImages/I01",
 					'Events', {},
-					'CanBeUsedForArrival', true,
 					'MusicConflict', "Ernie_Conflict",
 					'MusicExploration', "Ernie_Exploration",
 					'combatTaskAmount', 3,
@@ -7615,12 +7388,6 @@ return {
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = true,
-						North = false,
-						South = true,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/L20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
@@ -7661,6 +7428,7 @@ return {
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "West" ),
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -7705,14 +7473,7 @@ return {
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
-					'BlockTravelRiver', set( "North", "West" ),
 					'image', "UI/SatelliteView/SectorImages/J09",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -7752,12 +7513,6 @@ return {
 					'WeatherZone', "Wetlands",
 					'PatrolRespawnTime', 252000,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'ImpassableForEnemies', true,
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
@@ -7980,10 +7735,11 @@ return {
 					'Map', "EuSA4VN",
 					'modId', "FhNNYd",
 					'display_name', T(308732960633, "Безликий"),
-					'TerrainType', "Water",
-					'Passability', "Water",
+					'TerrainType', "Jungle",
+					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'Port', true,
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -7996,8 +7752,9 @@ return {
 					'Map', "V4PtNEt",
 					'modId', "FhNNYd",
 					'display_name', T(896730749332, 'Укреп "Центровой"'),
-					'TerrainType', "Water",
-					'Passability', "Water",
+					'TerrainType', "Jungle",
+					'Passability', "Land and Water",
+					'Port', true,
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -8012,7 +7769,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(672915928785, "Рыбацкая деревня"),
 					'TerrainType', "Jungle",
-					'Passability', "Land and Water",
 					'City', "ErnieVillage",
 					'ShowCity', true,
 					'MinFlareCarriers', 12,
@@ -8053,7 +7809,7 @@ return {
 					'MaxFlareCarriers', 15,
 					'bidirectionalRoadApply', true,
 					'Roads', set({
-	East = false,
+	East = true,
 	North = false,
 	South = false,
 	West = false,
@@ -8123,7 +7879,6 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/L5_LegionCamp.jpg",
 					'combatTaskAmount', 4,
 				}),
@@ -8195,7 +7950,6 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/L3_LegionCamp.jpg",
 				}),
 			}),
@@ -8232,7 +7986,6 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/L2_Debris.jpg",
 				}),
 			}),
@@ -8272,9 +8025,9 @@ return {
 	South = true,
 	West = true,
 }),
-					'BlockTravelRiver', set( "South", "West" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/L1_Rebels_Base.jpg",
 					'Port', true,
+					'PortLocked', true,
 					'CanBeUsedForArrival', true,
 					'BobbyRayDeliveryCostMultiplier', 300,
 				}),
@@ -8304,12 +8057,6 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
 					'image', "UI/SatelliteView/SectorImages/K18",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
@@ -8396,6 +8143,7 @@ return {
 					'display_name', T(649552238374, "Старый порт"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
+					'Passability', "Land and Water",
 					'InitialSquads', {
 						"LegionErnie_Medium_Port_A",
 						"LegionExtra_Ernie_Gunners",
@@ -8412,10 +8160,13 @@ return {
 					'BlockTravel', set({
 	East = true,
 	North = false,
-	South = true,
+	South = false,
 	West = false,
 }),
 					'image', "Mod/FhNNYd/Images/Maps_Images/M6_OldBase.jpg",
+					'Port', true,
+					'PortLocked', true,
+					'PricePerTile', 10,
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -8649,14 +8400,8 @@ return {
 					'display_name', T(857182189161, "Farmland"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = true,
-					},
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -8684,12 +8429,7 @@ return {
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -8722,11 +8462,6 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						South = false,
-						West = true,
-					},
 					'image', "UI/SatelliteView/SectorImages/K20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
@@ -8754,12 +8489,6 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = true,
-						North = false,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/J20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
@@ -8876,12 +8605,6 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -8973,11 +8696,7 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -9030,11 +8749,6 @@ return {
 						West = false,
 					},
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						South = true,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/L08",
 					'Events', {
 						PlaceObj('SE_OnEnterMapVisual', {
@@ -9080,12 +8794,6 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -9111,6 +8819,7 @@ return {
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "North" ),
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -9134,6 +8843,7 @@ return {
 					'Map', "LeWNkwP",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -9190,6 +8900,7 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "East" ),
 					'image', "UI/SatelliteView/SectorImages/G12",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -9378,12 +9089,7 @@ return {
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -9441,7 +9147,6 @@ return {
 					'display_name', T(389634246053, "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', {
 						East = false,
@@ -9597,12 +9302,7 @@ return {
 					'InterestingSector', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -9818,7 +9518,6 @@ return {
 					'display_name', T(294371204656, "Заброшенный Аэродром"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'Militia', true,
 					'InterestingSector', true,
 					'MinFlareCarriers', 5,
@@ -9826,12 +9525,7 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'CanBeUsedForArrival', true,
 					'DBSourceSector', true,
@@ -9950,12 +9644,6 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = false,
-						South = true,
-						West = true,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -10112,6 +9800,7 @@ return {
 					'Map', "ok3MSQ",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -10139,12 +9828,6 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = false,
-	South = true,
-	West = false,
-}),
 					'image', "UI/SatelliteView/SectorImages/L11",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -10176,13 +9859,7 @@ return {
 					'display_name', T(389634246053, "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						South = true,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -10282,6 +9959,14 @@ return {
 		PlaceObj('ModItemCode', {
 			'name', "System_VillaCounterAttack",
 			'CodeFileName', "Code/System_VillaCounterAttack.lua",
+		}),
+		PlaceObj('ModItemCode', {
+			'name', "System_JAZZ_DisableVanillaShortcuts",
+			'CodeFileName', "Code/System_JAZZ_DisableVanillaShortcuts.lua",
+		}),
+		PlaceObj('ModItemCode', {
+			'name', "System_JAZZ_FixModItemSectorCopy",
+			'CodeFileName', "Code/System_JAZZ_FixModItemSectorCopy.lua",
 		}),
 		PlaceObj('ModItemFolder', {
 			'name', "UI",
@@ -21061,8 +20746,8 @@ return {
 								param_bindings = false,
 							}),
 							PlaceObj('ExecuteCode', {
-								SaveAsText = true,
 								FuncCode = "Mods.FhNNYd.env.Jazz_VillaCounterAttack_Start()",
+								param_bindings = false,
 							}),
 						},
 						Enabled = false,
@@ -21073,10 +20758,12 @@ return {
 							PlaceObj('ConversationLine', {
 								Character = "CorazonSantiago",
 								Text = T(761915400105, --[[ModItemConversation FlagHill_Emma_1 Text voice:CorazonSantiago section:FlagHill_Emma_1 keyword:Guests]] "Тихо. У нас гости."),
+								param_bindings = false,
 							}),
 							PlaceObj('ConversationLine', {
 								Character = "Emma",
 								Text = T(761915400106, --[[ModItemConversation FlagHill_Emma_1 Text voice:Emma section:FlagHill_Emma_1 keyword:Guests]] "Легион снова идёт на виллу — с лагерей и со стороны Эрни. Займите позиции до подхода противника. Уйти отсюда сейчас нельзя."),
+								param_bindings = false,
 							}),
 						},
 						id = "Guests",
@@ -32621,24 +32308,19 @@ return {
 					'Map', "rmmxFC",
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
-					'TerrainType', "Water",
-					'Passability', "Water",
+					'Passability', "Land and Water",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "A11",
-					'Map', "A-11 - Middle Of Nowhere",
-					'MapTier', 40,
-					'display_name', T(107689269757, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A11]] "Middle of Nowhere"),
+					'Map', "JzA11Pl",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A11]] "Болванка"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
-					'InterestingSector', true,
-					'Roads', set( "East", "South", "West" ),
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/A11",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "South" ),
+					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "East" ),
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
 					'MusicExploration', "Wasteland_Exploration",
@@ -32654,15 +32336,10 @@ return {
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
-	West = true,
+	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
+					'BlockTravel', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/A10",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -32678,21 +32355,17 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "A14",
-					'Label1', "Blocked",
-					'display_name', T(549732540462, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A14]] "Dragon's Teeth"),
-					'Side', "neutral",
-					'StickySide', true,
+					'Map', "JzA14Pl",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A14]] "Болванка"),
 					'TerrainType', "Highlands",
-					'Passability', "Blocked",
-					'Intel', false,
-					'BlockTravel', set({
-	East = false,
-	South = true,
-	West = false,
-}),
+					'WeatherZone', "Highlands",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "East" ),
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "A15",
@@ -32715,11 +32388,7 @@ return {
 						South = true,
 					},
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						North = true,
-						South = false,
-						West = false,
-					},
+					'BlockTravel', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/A08",
 					'Events', {
 						PlaceObj('SE_OnSquadReachSectorCenter', {
@@ -32736,7 +32405,7 @@ return {
 									descr_id = "A8_SiegeOfMERC",
 									disable_travel = true,
 									lock_conflict = true,
-									sector_id = "A8",
+									sector_id = "A15",
 									spawn_mode = "attack",
 								}),
 								PlaceObj('QuestSetVariableBool', {
@@ -32757,6 +32426,7 @@ return {
 					'Map', "huAQKFA",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -32773,10 +32443,6 @@ return {
 	South = false,
 	West = true,
 }),
-					'BlockTravel', {
-						North = true,
-						South = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A17",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -32789,6 +32455,19 @@ return {
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+				}),
+				PlaceObj('SatelliteSector', {
+					'Id', "A20",
+					'Map', "JzA20Pl",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A20]] "Болванка"),
+					'TerrainType', "Wasteland",
+					'WeatherZone', "Barrens",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "A21",
@@ -32968,17 +32647,11 @@ return {
 					'StickySide', true,
 					'TerrainType', "Urban",
 					'WeatherZone', "Highlands",
-					'Passability', "Land and Water",
 					'City', "Landsbach",
 					'ShowCity', true,
 					'Militia', true,
 					'RAndRAllowed', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						South = true,
-						West = false,
-					},
 					'ImpassableForDiamonds', true,
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
@@ -32988,7 +32661,6 @@ return {
 	West = false,
 }),
 					'image', "UI/SatelliteView/SectorImages/B13",
-					'Port', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Town_Conflict",
 					'MusicExploration', "Town_Exploration",
@@ -33007,14 +32679,12 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "A27",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A27]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -33094,7 +32764,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(189910903608, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A4]] "Diamond Red"),
 					'WeatherZone', "SavannahNorth",
-					'Passability', "Land and Water",
 					'Mine', true,
 					'DailyIncome', 5000,
 					'Depletion', true,
@@ -33104,17 +32773,8 @@ return {
 						"DiamondRedSquad",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	South = false,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A02",
 					'Events', {
 						PlaceObj('SE_OnSquadReachSectorCenter', {
@@ -33206,12 +32866,6 @@ return {
 					'bidirectionalRoadApply', true,
 					'Roads', set( "South", "West" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = true,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/B10",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -33263,10 +32917,6 @@ return {
 					'StickySide', true,
 					'Passability', "Blocked",
 					'Intel', false,
-					'Roads', set({
-	East = false,
-	South = true,
-}),
 					'BlockTravel', set({
 	South = false,
 }),
@@ -33305,12 +32955,7 @@ return {
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						North = false,
@@ -33327,6 +32972,7 @@ return {
 					'Map', "LHAJjiL",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -33349,6 +32995,19 @@ return {
 					'MusicExploration', "Underground_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
+					'Id', "B14",
+					'Map', "JzB14Pl",
+					'modId', "FhNNYd",
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B14]] "Болванка"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
+				}),
+				PlaceObj('SatelliteSector', {
 					'Id', "B15",
 					'Map', "kATGgxm",
 					'MapTier', 40,
@@ -33358,11 +33017,7 @@ return {
 					'WeatherZone', "Highlands",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -33402,7 +33057,7 @@ return {
 					'MinFlareCarriers', 8,
 					'MaxFlareCarriers', 21,
 					'bidirectionalRoadApply', true,
-					'Roads', set( "East", "South", "West" ),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -33412,7 +33067,6 @@ return {
 					'display_name', T(375119513470, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B18]] "Sturmwasser Island"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"B18",
 					},
@@ -33473,12 +33127,7 @@ return {
 						"LegionDefenders_Balanced_Hard",
 					},
 					'InterestingSector', true,
-					'Roads', set( "North", "West" ),
-					'BlockTravel', {
-						East = true,
-						North = false,
-						South = true,
-					},
+					'Roads', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/B20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -33633,11 +33282,6 @@ return {
 	South = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = true,
-						North = true,
-						South = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A20",
 					'Events', {
 						PlaceObj('SE_OnEnterMap', {
@@ -33736,6 +33380,7 @@ return {
 					'Map', "HPLC7p",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -33753,12 +33398,7 @@ return {
 					'display_name', T(785363607069, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B7]] "Savanna Cave"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -33776,7 +33416,22 @@ return {
 					'Map', "KkQtCPH",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
+				}),
+				PlaceObj('SatelliteSector', {
+					'Id', "B9",
+					'Map', "LdfuGnn",
+					'MapTier', 10,
+					'modId', "FhNNYd",
+					'display_name', T(907365526416, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B9]] "Middle of Elsewhere"),
+					'WeatherZone', "SavannahSouth",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'image', "UI/SatelliteView/SectorImages/E05",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Savanna_Conflict",
+					'MusicExploration', "Savanna_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "C1",
@@ -33887,12 +33542,7 @@ return {
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -33910,6 +33560,7 @@ return {
 					'Map', "c6zqMfR",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "South", "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -33946,11 +33597,7 @@ return {
 					'display_name', T(344714388063, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C16]] "Cursed Forest"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Roads', set({
-	North = true,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "South" ),
 					'BlockTravel', {
 						East = false,
 						North = false,
@@ -33970,11 +33617,6 @@ return {
 					'TerrainType', "Highlands",
 					'Passability', "Blocked",
 					'Intel', false,
-					'Roads', set({
-	North = true,
-	South = false,
-	West = false,
-}),
 					'BlockTravel', set({
 	East = false,
 	North = false,
@@ -33994,10 +33636,6 @@ return {
 					'WeatherZone', "CursedForest",
 					'Passability', "Blocked",
 					'Intel', false,
-					'Roads', set({
-	North = false,
-	South = true,
-}),
 					'BlockTravel', set({
 	East = false,
 	North = false,
@@ -34058,12 +33696,6 @@ return {
 	North = false,
 	South = false,
 }),
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/C20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -34089,61 +33721,15 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C21",
 					'Map', "UdKjHPL",
-					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(308950187945, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C21]] "Лагерь на холме"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C21]] "Болванка"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
-					'PatrolRespawnTime', 504000,
-					'EnemySquadsList', {
-						"LegionRaidSquad_01",
-					},
-					'ForceConflict', true,
-					'CustomConflictDescr', "A8_SiegeOfMERC",
-					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						South = true,
-					},
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/A08",
-					'Events', {
-						PlaceObj('SE_OnSquadReachSectorCenter', {
-							'Conditions', {
-								PlaceObj('QuestIsVariableBool', {
-									QuestId = "RescueBiff",
-									Vars = set({
-	BiffDeadOnArrival = false,
-}),
-								}),
-							},
-							'Effects', {
-								PlaceObj('SectorEnterConflict', {
-									descr_id = "A8_SiegeOfMERC",
-									disable_travel = true,
-									lock_conflict = true,
-									sector_id = "A8",
-									spawn_mode = "attack",
-								}),
-								PlaceObj('QuestSetVariableBool', {
-									Prop = "Given",
-									QuestId = "RescueBiff",
-								}),
-							},
-						}),
-					},
-					'MusicCombat', "Battle_Tough",
-					'MusicConflict', "SpecificMilitary_Conflict",
-					'MusicExploration', "SpecificMilitary_Exploration",
-					'combatTaskGenerate', "afterFirstConflict",
-					'combatTaskAmount', 2,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "C22",
@@ -34161,18 +33747,8 @@ return {
 						"A16",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A16",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -34197,12 +33773,6 @@ return {
 	West = true,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A17",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -34217,7 +33787,6 @@ return {
 					'display_name', T(426114319628, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C24]] "Dead Animal Crossing"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"A18",
 					},
@@ -34243,14 +33812,12 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "C25",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C25]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -34269,12 +33836,6 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -34310,23 +33871,11 @@ return {
 					'display_name', T(130761115220, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C29]] "Barrens"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"A19",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/A19",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -34335,10 +33884,16 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "C3",
-					'Map', "pLjyyq5",
-					'modId', "FhNNYd",
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
+					'Label1', "Blocked",
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C3]] "Sea"),
+					'Side', "neutral",
+					'StickySide', true,
+					'Passability', "Water",
+					'Intel', false,
+					'image', "UI/SatelliteView/SectorImages/_Sea",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Cursed_Conflict",
+					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "C30",
@@ -34378,11 +33933,16 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "C4",
-					'Map', "X4v4S7",
-					'modId', "FhNNYd",
-					'display_name', T(451604040075, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C4]] "Seagull Island"),
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
+					'Label1', "Blocked",
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C4]] "Sea"),
+					'Side', "neutral",
+					'StickySide', true,
+					'Passability', "Water",
+					'Intel', false,
+					'image', "UI/SatelliteView/SectorImages/_Sea",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Cursed_Conflict",
+					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "C5",
@@ -34510,12 +34070,7 @@ return {
 					'display_name', T(368294662072, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C9]] "Highlands"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
-					'Roads', {
-						East = true,
-						North = true,
-						South = false,
-						West = false,
-					},
+					'Roads', set( "East" ),
 					'BlockTravel', set({
 	North = false,
 	South = false,
@@ -34573,7 +34128,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(849017194251, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D11]] "Savanna"),
 					'WeatherZone', "SavannahNorth",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -34706,12 +34260,7 @@ return {
 					},
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -34760,7 +34309,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(929083374712, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D18]] "Camp Grand Prix"),
 					'WeatherZone', "Highlands",
-					'Passability', "Land and Water",
 					'Guardpost', true,
 					'PatrolRespawnTime', 432000,
 					'TargetSectors', {
@@ -34834,12 +34382,6 @@ return {
 						"CrossroadsCamp",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -34847,7 +34389,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/D10",
 					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Tough",
@@ -34862,7 +34403,6 @@ return {
 					'display_name', T(864553029424, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D19]] "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'Roads', set({
 	East = false,
 	South = false,
@@ -34923,19 +34463,8 @@ return {
 						"B17",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = false,
-						South = false,
-						West = true,
-					},
 					'image', "UI/SatelliteView/SectorImages/B17",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Wasteland_Conflict",
@@ -34944,14 +34473,12 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "D25",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D25]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -34970,12 +34497,7 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -35084,12 +34606,6 @@ return {
 						"Legion_Patrol_2",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = true,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = true,
@@ -35112,16 +34628,10 @@ return {
 					'display_name', T(375119513470, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D29]] "Sturmwasser Island"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"B18",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -35185,6 +34695,32 @@ return {
 					'TerrainType', "Highlands",
 					'Passability', "Blocked",
 					'Intel', false,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Cursed_Conflict",
+					'MusicExploration', "Cursed_Exploration",
+				}),
+				PlaceObj('SatelliteSector', {
+					'Id', "D4",
+					'Label1', "Blocked",
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D4]] "Sea"),
+					'Side', "neutral",
+					'StickySide', true,
+					'Passability', "Water",
+					'Intel', false,
+					'image', "UI/SatelliteView/SectorImages/_Sea",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Cursed_Conflict",
+					'MusicExploration', "Cursed_Exploration",
+				}),
+				PlaceObj('SatelliteSector', {
+					'Id', "D5",
+					'Label1', "Blocked",
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D5]] "Sea"),
+					'Side', "neutral",
+					'StickySide', true,
+					'Passability', "Water",
+					'Intel', false,
+					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -35507,12 +35043,7 @@ return {
 					'MaxFlareCarriers', 7,
 					'RAndRAllowed', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/D07",
 					'MusicCombat', "Battle_Normal",
@@ -35585,21 +35116,9 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(699044440017, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E17]] "Savanna River Bank"),
 					'WeatherZone', "Highlands",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = false,
-						South = false,
-						West = true,
-					},
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
 					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/C12",
 					'MusicCombat', "Battle_Normal",
@@ -35615,7 +35134,6 @@ return {
 					'display_name', T(160548808448, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E19]] "Хижина в лесу"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -35624,7 +35142,7 @@ return {
 						South = false,
 						West = false,
 					},
-					'BlockTravelRiver', set( "North", "West" ),
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/C14",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -35664,10 +35182,6 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	South = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -35689,11 +35203,6 @@ return {
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						North = false,
-						South = true,
-						West = true,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -35796,26 +35305,14 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "E3",
-					'Label1', "Blocked",
-					'display_name', T(451370129328, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E3]] "Sea"),
-					'Side', "neutral",
-					'StickySide', true,
-					'Passability', "Water",
-					'Intel', false,
-					'Roads', set({
-	East = false,
-	South = false,
-	West = false,
-}),
-					'BlockTravel', set({
-	East = false,
-	South = false,
-	West = false,
-}),
-					'image', "UI/SatelliteView/SectorImages/_Sea",
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
+					'Map', "X4v4S7",
+					'modId', "FhNNYd",
+					'display_name', T(451604040075, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E3]] "Seagull Island"),
+					'TerrainType', "Jungle",
+					'Passability', "Land and Water",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'Port', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "E30",
@@ -36091,7 +35588,6 @@ return {
 					'display_name', T(605614248181, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F13]] "Refugee Camp"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SavannahSouth",
-					'Passability', "Land and Water",
 					'City', "RefugeeCamp",
 					'ShowCity', true,
 					'ForceConflict', true,
@@ -36297,7 +35793,6 @@ return {
 							},
 						}),
 					},
-					'Port', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Savanna_Conflict",
 					'MusicExploration', "Savanna_Exploration",
@@ -36305,19 +35800,11 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "F16",
 					'Label1', "Blocked",
-					'display_name', T(234392643712, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F16]] "River"),
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Jungle",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = true,
-	West = false,
-}),
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -36330,7 +35817,6 @@ return {
 					'display_name', T(697092134355, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F17]] "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'InitialSquads', {
 						"LegionExtraDefenders_Marksmen_Easy",
 						"LegionExtraDefenders_Marksmen_Easy",
@@ -36353,7 +35839,7 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "East", "North" ),
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/D12",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -36366,7 +35852,6 @@ return {
 					'display_name', T(421444477169, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F19]] "Берег в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
@@ -36375,7 +35860,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "North", "West" ),
 					'image', "UI/SatelliteView/SectorImages/D13",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -36429,12 +35913,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/D15",
 					'MusicCombat', "Battle_Normal",
@@ -36450,12 +35929,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/D16",
 					'MusicCombat', "Battle_Normal",
@@ -36554,7 +36028,6 @@ return {
 					'display_name', T(588901431087, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F28]] "Ille Morat"),
 					'TerrainType', "Urban",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'City', "IlleMorat",
 					'ShowCity', true,
 					'Hospital', true,
@@ -36574,11 +36047,6 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -36619,7 +36087,6 @@ return {
 							'Trigger', "always",
 						}),
 					},
-					'Port', true,
 					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
@@ -36687,26 +36154,21 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "F4",
-					'Label1', "Blocked",
-					'display_name', T(643264404673, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F4]] "Sea"),
-					'Side', "neutral",
-					'StickySide', true,
-					'Passability', "Water",
-					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_Sea",
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
+					'Map', "pLjyyq5",
+					'modId', "FhNNYd",
+					'TerrainType', "Jungle",
+					'Passability', "Land and Water",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "F5",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F5]] "Sea"),
 					'Side', "neutral",
 					'StickySide', true,
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -36989,7 +36451,7 @@ return {
 					'display_name', T(352010995873, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G13]] "Savanna"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
-					'Roads', set( "East", "North", "South", "West" ),
+					'Roads', set( "East", "North", "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -37031,12 +36493,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -37058,12 +36515,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = true,
-}),
+					'Roads', set( "South", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -37084,14 +36536,7 @@ return {
 					'display_name', T(893101227500, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G18]] "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravelRiver', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/E10",
@@ -37132,12 +36577,6 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -37171,7 +36610,6 @@ return {
 					'display_name', T(612776379237, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G22]] "Camp Chien Sauvage"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'Guardpost', true,
 					'PatrolRespawnTime', 252000,
 					'InitialSpawn', true,
@@ -37242,12 +36680,7 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/E16",
 					'Events', {
@@ -37290,7 +36723,6 @@ return {
 							'Trigger', "always",
 						}),
 					},
-					'Port', true,
 					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Tough",
 					'MusicConflict', "Outpost_Conflict",
@@ -37302,6 +36734,7 @@ return {
 					'Map', "AmyUFr3",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -37309,6 +36742,7 @@ return {
 					'Map', "imakmKT",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -37349,6 +36783,7 @@ return {
 	South = false,
 	West = false,
 }),
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/F13",
 					'Events', {
 						PlaceObj('SE_OnSquadReachSectorCenter', {
@@ -37416,12 +36851,7 @@ return {
 					},
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = true,
-	West = true,
-}),
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -37498,7 +36928,6 @@ return {
 					'display_name', T(251099843489, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G30]] "Эль Мора"),
 					'TerrainType', "Urban",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'City', "IlleMorat",
 					'Mine', true,
 					'DailyIncome', 8000,
@@ -37508,11 +36937,6 @@ return {
 						"LegionDefenders_Mobile_Hard",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -37562,7 +36986,6 @@ return {
 					'display_name', T(880605825419, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G31]] "Wetlands"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
-					'Passability', "Land and Water",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -37832,12 +37255,7 @@ return {
 						"LegionJAZZSquadT2",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = true,
-	West = true,
-}),
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -37861,14 +37279,8 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(479373881405, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H15]] "Jungle"),
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -37890,12 +37302,7 @@ return {
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = true,
-					},
+					'Roads', set( "North", "South" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/J11",
 					'MusicCombat', "Battle_Normal",
@@ -37948,7 +37355,6 @@ return {
 					'display_name', T(647441593762, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H19]] "Fleatown Flea Market"),
 					'TerrainType', "Urban",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'City', "Fleatown",
 					'ShowCity', true,
 					'Guardpost', true,
@@ -37989,12 +37395,7 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = true,
-					},
+					'Roads', set( "South", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -38003,7 +37404,6 @@ return {
 }),
 					'BlockTravelRiver', set(),
 					'image', "UI/SatelliteView/SectorImages/H09",
-					'Port', true,
 					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
@@ -38031,11 +37431,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-					},
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -38107,18 +37503,17 @@ return {
 					'Map', "toH3sCc",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "H26",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H26]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -38131,22 +37526,15 @@ return {
 					'display_name', T(128516117143, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H27]] "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
-					'Passability', "Land and Water",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
 	North = false,
 	South = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/D20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -38166,18 +37554,11 @@ return {
 					'display_name', T(452842482038, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H29]] "Bien Chien Island"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
-					'Passability', "Land and Water",
 					'ForceConflict', true,
 					'InitialSquads', {
 						"E20_PrisonersEscort",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = true,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -38185,7 +37566,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/E20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Swamp_Conflict",
@@ -38199,6 +37579,7 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -38212,9 +37593,9 @@ return {
 					'display_name', T(905273324952, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H30]] "Wetlands"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/I16",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Swamp_Conflict",
@@ -38229,7 +37610,6 @@ return {
 					'display_name', T(372265675362, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H31]] "Wassergrab Mining Area"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'Passability', "Land and Water",
 					'City', "Payak",
 					'ShowCity', true,
 					'Mine', true,
@@ -38264,19 +37644,13 @@ return {
 					'display_name', T(260390996640, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H32]] "Мрачная деревня"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'Passability', "Land and Water",
 					'City', "Payak",
 					'Militia', true,
 					'ForceConflict', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	South = true,
-	West = true,
-}),
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/I19",
-					'Port', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
 					'combatTaskAmount', 2,
@@ -38289,6 +37663,7 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -38315,6 +37690,7 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -38328,9 +37704,7 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
-					'BlockTravel', set({
-	South = false,
-}),
+					'BlockTravel', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -38451,12 +37825,6 @@ return {
 					'display_name', T(932097434495, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I12]] "Savanna"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -38477,14 +37845,8 @@ return {
 					'display_name', T(212115428613, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I15]] "Jungle"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravelRiver', set( "East" ),
 					'image', "UI/SatelliteView/SectorImages/F09",
@@ -38504,13 +37866,8 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
+					'BlockTravelRiver', set( "East", "West" ),
 					'image', "UI/SatelliteView/SectorImages/G08",
 					'Events', {
 						PlaceObj('SE_OnEnterMapVisual', {
@@ -38552,7 +37909,6 @@ return {
 					'display_name', T(524504567636, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I17]] "Дорожный мост"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -38648,7 +38004,6 @@ return {
 	South = false,
 	West = true,
 }),
-					'BlockTravelRiver', set( "North", "West" ),
 					'combatTaskAmount', 4,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -38682,7 +38037,6 @@ return {
 					'display_name', T(626691460597, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I21]] "Болотистый берег"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -38749,6 +38103,7 @@ return {
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "South" ),
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "I24",
@@ -38762,6 +38117,7 @@ return {
 					'Map', "eiLScU5",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -38793,11 +38149,6 @@ return {
 					'WeatherZone', "CursedForest",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	North = false,
@@ -38849,7 +38200,7 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "North", "South" ),
+					'BlockTravelRiver', set( "South" ),
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "I30",
@@ -38866,7 +38217,6 @@ return {
 					'display_name', T(540427053072, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I31]] "Хижина ведьмы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'Passability', "Land and Water",
 					'City', "Payak",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
@@ -39201,7 +38551,7 @@ return {
 						South = false,
 						West = false,
 					},
-					'BlockTravelRiver', set( "East", "North", "South" ),
+					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/H04",
 					'Events', {
 						PlaceObj('SE_OnConflictStarted', {
@@ -39329,9 +38679,7 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
-					'BlockTravel', set({
-	West = false,
-}),
+					'BlockTravel', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -39449,7 +38797,6 @@ return {
 					'StickySide', true,
 					'TerrainType', "Urban",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'City', "Fleatown",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
@@ -39467,7 +38814,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "East", "South" ),
 					'image', "UI/SatelliteView/SectorImages/I09",
 					'MusicCombat', "Battle_Tough",
 					'MusicConflict', "SpecificMansion_Conflict",
@@ -39608,7 +38954,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(813854540497, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J15]] "Savanna River Bank"),
 					'WeatherZone', "Highlands",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -39777,7 +39122,7 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set(),
+					'BlockTravelRiver', set( "West" ),
 					'image', "UI/SatelliteView/SectorImages/H11",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -39791,12 +39136,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -39818,12 +39158,7 @@ return {
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = false,
-						South = true,
-						West = true,
-					},
+					'Roads', set( "East", "West" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/J11",
 					'MusicCombat', "Battle_Normal",
@@ -39858,18 +39193,16 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "J2",
-					'Map', "C3jAvYn",
-					'modId', "FhNNYd",
-					'display_name', T(555133792190, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J2]] "Дикое место"),
-					'TerrainType', "Jungle",
-					'WeatherZone', "Wetlands",
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = false,
-	South = false,
-}),
+					'Label1', "Blocked",
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J2]] "Sea"),
+					'Side', "neutral",
+					'StickySide', true,
+					'Passability', "Water",
+					'Intel', false,
+					'image', "UI/SatelliteView/SectorImages/_Sea",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Cursed_Conflict",
+					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "J20",
@@ -39928,12 +39261,7 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/F12",
 					'MusicCombat', "Battle_Normal",
@@ -39974,12 +39302,6 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = false,
-						South = false,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -40011,7 +39333,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(788677023307, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J25]] "Mudwater Bridge"),
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'Militia', true,
 					'MaxMilitia', 12,
 					'InitialSquads', {
@@ -40025,12 +39346,7 @@ return {
 						"LegionDefenders_Balanced_Hard",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -40040,7 +39356,6 @@ return {
 					},
 					'BlockTravelRiver', set(),
 					'image', "UI/SatelliteView/SectorImages/D11",
-					'Port', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
 				}),
@@ -40070,6 +39385,7 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
+					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/G14",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Swamp_Conflict",
@@ -40106,12 +39422,7 @@ return {
 					'WeatherZone', "GreatForest",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-	West = false,
-}),
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -40209,16 +39520,16 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "J3",
-					'Map', "pnD4jzE",
-					'modId', "FhNNYd",
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
+					'Label1', "Blocked",
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J3]] "Sea"),
+					'Side', "neutral",
+					'StickySide', true,
+					'Passability', "Water",
+					'Intel', false,
+					'image', "UI/SatelliteView/SectorImages/_Sea",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Cursed_Conflict",
+					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "J30",
@@ -40618,18 +39929,14 @@ return {
 					'InitialSquads', {
 						"LegionDefenders_Entrenched_Easy",
 					},
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
+					'Roads', set( "North" ),
 					'BlockTravel', {
 						East = false,
 						North = false,
 						South = false,
 						West = false,
 					},
+					'BlockTravelRiver', set( "East" ),
 					'image', "UI/SatelliteView/SectorImages/K14",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "SpecificMilitary_Conflict",
@@ -40644,7 +39951,6 @@ return {
 					'display_name', T(801967378182, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K15]] "Берег джунглей"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -40660,7 +39966,7 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "West" ),
+					'BlockTravelRiver', set( "North", "West" ),
 					'image', "UI/SatelliteView/SectorImages/I10",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -40759,7 +40065,7 @@ return {
 						"I18",
 						"P17",
 						"I19",
-						"L18",
+						"K32",
 						"O16",
 						"N13",
 					},
@@ -40795,11 +40101,7 @@ return {
 						"CampBienChien",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = true,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/F19",
 					'Events', {
@@ -40892,14 +40194,12 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "K25",
-					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K25]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -40907,27 +40207,12 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "K26",
 					'Map', "HxKeAVE",
-					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(173354836621, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K26]] "Middle of Somewhere"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K26]] "Болванка"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = false,
-						South = false,
-						West = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/K20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
 					'MusicExploration', "Farmland_Exploration",
@@ -40964,12 +40249,7 @@ return {
 					'Hospital', true,
 					'HospitalLocked', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = true,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "North" ),
 					'ImpassableForEnemies', true,
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/H12",
@@ -41060,17 +40340,7 @@ return {
 					'Militia', true,
 					'RAndRAllowed', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = true,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	South = true,
-	West = false,
-}),
 					'image', "UI/SatelliteView/SectorImages/L18",
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
@@ -41085,7 +40355,6 @@ return {
 					'display_name', T(185948484340, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K4]] "Flag Hill"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
-					'Passability', "Land and Water",
 					'Militia', true,
 					'MaxMilitia', 16,
 					'ForceConflict', true,
@@ -41108,7 +40377,6 @@ return {
 						West = true,
 					},
 					'image', "UI/SatelliteView/SectorImages/I01",
-					'CanBeUsedForArrival', true,
 					'MusicConflict', "Ernie_Conflict",
 					'MusicExploration', "Ernie_Exploration",
 					'combatTaskAmount', 3,
@@ -41173,7 +40441,7 @@ return {
 					'display_name', T(124799308713, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K7]] "Заброшенный скалистый берег"),
 					'bidirectionalRoadApply', true,
 					'Roads', set({
-	East = true,
+	East = false,
 	North = false,
 	South = false,
 	West = false,
@@ -41244,9 +40512,9 @@ return {
 	South = true,
 	West = true,
 }),
-					'BlockTravelRiver', set( "South", "West" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/L1_Rebels_Base.jpg",
 					'Port', true,
+					'PortLocked', true,
 					'CanBeUsedForArrival', true,
 					'BobbyRayDeliveryCostMultiplier', 300,
 				}),
@@ -41268,8 +40536,9 @@ return {
 					'Map', "V4PtNEt",
 					'modId', "FhNNYd",
 					'display_name', T(896730749332, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L11]] 'Укреп "Центровой"'),
-					'TerrainType', "Water",
-					'Passability', "Water",
+					'TerrainType', "Jungle",
+					'Passability', "Land and Water",
+					'Port', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "L12",
@@ -41290,10 +40559,11 @@ return {
 					'Map', "EuSA4VN",
 					'modId', "FhNNYd",
 					'display_name', T(308732960633, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L13]] "Безликий"),
-					'TerrainType', "Water",
-					'Passability', "Water",
+					'TerrainType', "Jungle",
+					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'Port', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "L14",
@@ -41478,12 +40748,6 @@ return {
 					'WeatherZone', "Wetlands",
 					'PatrolRespawnTime', 252000,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'ImpassableForEnemies', true,
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
@@ -41516,6 +40780,20 @@ return {
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Underground_Conflict",
 					'MusicExploration', "Underground_Exploration",
+				}),
+				PlaceObj('SatelliteSector', {
+					'Id', "L18",
+					'MapTier', 30,
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L18]] "River"),
+					'Side', "neutral",
+					'StickySide', true,
+					'TerrainType', "Swamp",
+					'Passability', "Water",
+					'Intel', false,
+					'image', "UI/SatelliteView/SectorImages/_River",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Cursed_Conflict",
+					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "L19",
@@ -41554,7 +40832,6 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/L2_Debris.jpg",
 				}),
 				PlaceObj('SatelliteSector', {
@@ -41637,14 +40914,7 @@ return {
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
 					'bidirectionalBlockApply', true,
-					'BlockTravelRiver', set( "North", "West" ),
 					'image', "UI/SatelliteView/SectorImages/J09",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -41676,6 +40946,7 @@ return {
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "West" ),
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "L28",
@@ -41718,7 +40989,6 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/L3_LegionCamp.jpg",
 				}),
 				PlaceObj('SatelliteSector', {
@@ -41743,12 +41013,6 @@ return {
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = true,
-						North = false,
-						South = true,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/L20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
@@ -41818,7 +41082,6 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/L5_LegionCamp.jpg",
 					'combatTaskAmount', 4,
 				}),
@@ -41842,7 +41105,7 @@ return {
 					'MaxFlareCarriers', 15,
 					'bidirectionalRoadApply', true,
 					'Roads', set({
-	East = false,
+	East = true,
 	North = false,
 	South = false,
 	West = false,
@@ -41884,7 +41147,6 @@ return {
 					'modId', "FhNNYd",
 					'display_name', T(672915928785, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L7]] "Рыбацкая деревня"),
 					'TerrainType', "Jungle",
-					'Passability', "Land and Water",
 					'City', "ErnieVillage",
 					'ShowCity', true,
 					'MinFlareCarriers', 12,
@@ -42011,6 +41273,7 @@ return {
 					'TerrainType', "Swamp",
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -42113,14 +41376,12 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "M19",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M19]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -42153,28 +41414,24 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "M20",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M20]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "M21",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M21]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -42189,14 +41446,12 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "M23",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M23]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -42306,12 +41561,6 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
 					'image', "UI/SatelliteView/SectorImages/K18",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
@@ -42398,6 +41647,7 @@ return {
 					'display_name', T(649552238374, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M6]] "Старый порт"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
+					'Passability', "Land and Water",
 					'InitialSquads', {
 						"LegionErnie_Medium_Port_A",
 						"LegionExtra_Ernie_Gunners",
@@ -42414,10 +41664,13 @@ return {
 					'BlockTravel', set({
 	East = true,
 	North = false,
-	South = true,
+	South = false,
 	West = false,
 }),
 					'image', "Mod/FhNNYd/Images/Maps_Images/M6_OldBase.jpg",
+					'Port', true,
+					'PortLocked', true,
+					'PricePerTile', 10,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "M7",
@@ -42467,7 +41720,6 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
-					'BlockTravel', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -42495,12 +41747,6 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = true,
-}),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -42539,11 +41785,6 @@ return {
 						West = false,
 					},
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						South = true,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/L08",
 					'Events', {
 						PlaceObj('SE_OnEnterMapVisual', {
@@ -42598,11 +41839,7 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -42640,42 +41877,36 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "N17",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N17]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "N18",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N18]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "N19",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N19]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -42696,14 +41927,12 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "N20",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N20]] "River"),
+					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -42742,12 +41971,6 @@ return {
 					},
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -42843,12 +42066,6 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = true,
-						North = false,
-						South = false,
-						West = false,
-					},
 					'image', "UI/SatelliteView/SectorImages/J20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
@@ -42869,11 +42086,6 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						South = false,
-						West = true,
-					},
 					'image', "UI/SatelliteView/SectorImages/K20",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Farmland_Conflict",
@@ -42887,6 +42099,7 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -42901,12 +42114,7 @@ return {
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -42926,14 +42134,8 @@ return {
 					'display_name', T(857182189161, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N31]] "Farmland"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = true,
-						West = true,
-					},
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -42954,6 +42156,7 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -42980,7 +42183,6 @@ return {
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
-					'BlockTravel', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -43068,12 +42270,7 @@ return {
 					'InterestingSector', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -43308,7 +42505,6 @@ return {
 					'display_name', T(389634246053, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O20]] "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
 					'Roads', {
 						East = false,
@@ -43335,12 +42531,7 @@ return {
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = false,
-	West = false,
-}),
+					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -43426,6 +42617,7 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "East" ),
 					'image', "UI/SatelliteView/SectorImages/G12",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -43592,6 +42784,7 @@ return {
 					'Map', "LeWNkwP",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -43607,6 +42800,7 @@ return {
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "North" ),
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "O29",
@@ -43737,12 +42931,11 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "O9",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O9]] "Sea"),
 					'Side', "neutral",
 					'StickySide', true,
-					'Passability', "Water",
+					'TerrainType', "Highlands",
+					'Passability', "Blocked",
 					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -43786,12 +42979,6 @@ return {
 	West = false,
 }),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = false,
-	South = true,
-	West = false,
-}),
 					'image', "UI/SatelliteView/SectorImages/L11",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
@@ -43801,6 +42988,7 @@ return {
 					'Map', "ok3MSQ",
 					'modId', "FhNNYd",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -43836,12 +43024,6 @@ return {
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = false,
-						South = true,
-						West = true,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -44088,7 +43270,6 @@ return {
 					'display_name', T(294371204656, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P19]] "Заброшенный Аэродром"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Passability', "Land and Water",
 					'Militia', true,
 					'InterestingSector', true,
 					'MinFlareCarriers', 5,
@@ -44096,12 +43277,7 @@ return {
 					'RAndRAllowed', true,
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = true,
-	North = false,
-	South = false,
-	West = true,
-}),
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'CanBeUsedForArrival', true,
 					'DBSourceSector', true,
@@ -44160,11 +43336,6 @@ return {
 						"LegionDefenders_Entrenched_Easy",
 					},
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						North = false,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -44422,13 +43593,7 @@ return {
 					'display_name', T(389634246053, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P9]] "Jungle River Bank"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
-					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						South = true,
-						West = false,
-					},
 					'bidirectionalBlockApply', true,
 					'BlockTravel', {
 						East = false,
@@ -53272,7 +52437,7 @@ return {
 							}),
 							PlaceObj('SectorReplaceTargetSectors', {
 								TargetSectors = {
-									"L18",
+									"K32",
 									"I18",
 									"I19",
 									"P17",
@@ -54542,6 +53707,12 @@ return {
 							}),
 							PlaceObj('SectorSetPort', {
 								sector_id = "I5",
+							}),
+							PlaceObj('SectorSetPort', {
+								sector_id = "L1",
+							}),
+							PlaceObj('SectorSetPort', {
+								sector_id = "M6",
 							}),
 							PlaceObj('CustomCodeEffect', {
 								custom_code = "RevealAllSectors()",
@@ -63234,7 +62405,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrLEnfer",
-								Sector = "L18",
+								Sector = "K32",
 							}),
 						},
 						CompletionConditions = {
@@ -63274,7 +62445,7 @@ return {
 }),
 							}),
 						},
-						Text = T(579584781507, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: There is an experienced doctor at the <em><SectorName('L18')></em> who can provide valuable data"),
+						Text = T(579584781507, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: There is an experienced doctor at the <em><SectorName('K32')></em> who can provide valuable data"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -71819,7 +70990,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "C3",
+								Sector = "E8",
 							}),
 						},
 						HideConditions = {
@@ -71835,12 +71006,12 @@ return {
 								Vars = set( "graveyardtreasure" ),
 							}),
 						},
-						Text = T(507242519420, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Bill Carson</em> buried a treasure in a grave somewhere along the <em><SectorName('C3')></em>, and his last words were: \"Look for ice\""),
+						Text = T(507242519420, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Bill Carson</em> buried a treasure in a grave somewhere along the <em><SectorName('E8')></em>, and his last words were: \"Look for ice\""),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "C3",
+								Sector = "E8",
 							}),
 						},
 						CompletionConditions = {
@@ -71856,12 +71027,12 @@ return {
 								Vars = set( "foundgraveyardtreasure" ),
 							}),
 						},
-						Text = T(110981428256, --[[ModItemQuestsDef TreasureHunting Text]] "A hidden treasure was found in one of the graves in the <em><SectorName('C3')></em>"),
+						Text = T(110981428256, --[[ModItemQuestsDef TreasureHunting Text]] "A hidden treasure was found in one of the graves in the <em><SectorName('E8')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "C3",
+								Sector = "E8",
 							}),
 						},
 						HideConditions = {
@@ -72597,7 +71768,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"C3",
+									"E8",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -72636,7 +71807,7 @@ return {
 						ParamId = "TCE_graveyardchickenmove1",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"C3",
+							"E8",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -72648,7 +71819,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"C3",
+									"E8",
 								},
 							}),
 						},
@@ -72683,7 +71854,7 @@ return {
 						ParamId = "TCE_graveyardchickenmove2",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"C3",
+							"E8",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -72695,7 +71866,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"C3",
+									"E8",
 								},
 							}),
 						},
@@ -72730,7 +71901,7 @@ return {
 						ParamId = "TCE_graveyardchickenmove3",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"C3",
+							"E8",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -76748,7 +75919,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "A8",
+								Sector = "A15",
 							}),
 						},
 						HideConditions = {
@@ -76771,7 +75942,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "BiffNPC",
-								Sector = "A8",
+								Sector = "A15",
 							}),
 						},
 						HideConditions = {
@@ -76794,13 +75965,13 @@ return {
 }),
 							}),
 						},
-						Text = T(591688308624, --[[ModItemQuestsDef RescueBiff Text]] "<em>Biff Apscott</em> needs rescue at <em><SectorName('A8')></em>"),
+						Text = T(591688308624, --[[ModItemQuestsDef RescueBiff Text]] "<em>Biff Apscott</em> needs rescue at <em><SectorName('A15')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "BiffNPC",
-								Sector = "A8",
+								Sector = "A15",
 							}),
 						},
 						HideConditions = {
@@ -76821,7 +75992,7 @@ return {
 								Vars = set( "MajorAttackStarted" ),
 							}),
 						},
-						Text = T(615349961317, --[[ModItemQuestsDef RescueBiff Text]] "<em>Biff</em> needs help at <em><SectorName('A8')></em>"),
+						Text = T(615349961317, --[[ModItemQuestsDef RescueBiff Text]] "<em>Biff</em> needs help at <em><SectorName('A15')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						HideConditions = {
@@ -76865,7 +76036,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Biff",
-								Sector = "A8",
+								Sector = "A15",
 							}),
 						},
 						HideConditions = {
@@ -77028,7 +76199,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "A8",
+								Sector = "A15",
 							}),
 						},
 						CompletionConditions = {
@@ -77262,7 +76433,7 @@ return {
 								Squad = "SquadToAttackBif",
 								custom_quest_id = "SquadToAttackBif",
 								effect_target_sector_ids = {
-									"A8",
+									"A15",
 								},
 								reach_quest_id = "RescueBiff",
 								reach_quest_var = set( "MajorSquadReachedBiff" ),
@@ -77330,7 +76501,7 @@ return {
 							}),
 							PlaceObj('SectorEnterConflict', {
 								conflict_mode = false,
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('CityGrantLoyalty', {
 								Amount = -10,
@@ -77353,7 +76524,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('CheckOR', {
@@ -77390,14 +76561,14 @@ return {
 						ParamId = "TCE_AwareBiff",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -77431,14 +76602,14 @@ return {
 						ParamId = "TCE_ShouldSpawnChimurenga",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -77448,11 +76619,11 @@ return {
 						},
 						Effects = {
 							PlaceObj('SectorEnableAutoDeploy', {
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('SectorSetForceConflict', {
 								force = true,
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('SetTimer', {
 								Label = T(426370137227, --[[ModItemQuestsDef RescueBiff Label]] "Siege begins"),
@@ -77475,14 +76646,14 @@ return {
 						ParamId = "TCE_TriggerWave1",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('GroupIsDead', {
@@ -77492,7 +76663,7 @@ return {
 						Effects = {
 							PlaceObj('SectorSetForceConflict', {
 								force = true,
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('SetTimer', {
 								Label = T(519836353247, --[[ModItemQuestsDef RescueBiff Label]] "Next Wave"),
@@ -77508,14 +76679,14 @@ return {
 						ParamId = "TCE_TriggerWave2",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('GroupIsDead', {
@@ -77529,7 +76700,7 @@ return {
 						Effects = {
 							PlaceObj('SectorSetForceConflict', {
 								force = true,
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('SetTimer', {
 								Label = T(319107672555, --[[ModItemQuestsDef RescueBiff Label]] "Next Wave"),
@@ -77545,14 +76716,14 @@ return {
 						ParamId = "TCE_TriggerChimurengaWave",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -77578,14 +76749,14 @@ return {
 						ParamId = "TCE_ChimurengaHelpBiff",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('GroupIsDead', {
@@ -77612,7 +76783,7 @@ return {
 						Effects = {
 							PlaceObj('SectorSetForceConflict', {
 								force = true,
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('SetTimer', {
 								Label = T(805887361386, --[[ModItemQuestsDef RescueBiff Label]] "Next Wave"),
@@ -77628,14 +76799,14 @@ return {
 						ParamId = "TCE_TriggerWave3",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('GroupIsDead', {
@@ -77645,7 +76816,7 @@ return {
 						Effects = {
 							PlaceObj('SectorSetForceConflict', {
 								force = true,
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('SetTimer', {
 								Label = T(319107672555, --[[ModItemQuestsDef RescueBiff Label]] "Next Wave"),
@@ -77661,14 +76832,14 @@ return {
 						ParamId = "TCE_TriggerWave4",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('GroupIsDead', {
@@ -77684,7 +76855,7 @@ return {
 						Effects = {
 							PlaceObj('SectorSetForceConflict', {
 								force = true,
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('SetTimer', {
 								Label = T(118911784988, --[[ModItemQuestsDef RescueBiff Label]] "Final Wave"),
@@ -77700,14 +76871,14 @@ return {
 						ParamId = "TCE_TriggerWave5",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('GroupIsDead', {
@@ -77728,7 +76899,7 @@ return {
 						Effects = {
 							PlaceObj('SectorEnterConflict', {
 								conflict_mode = false,
-								sector_id = "A8",
+								sector_id = "A15",
 							}),
 							PlaceObj('QuestSetVariableBool', {
 								Prop = "SiegeCombatDone",
@@ -77768,14 +76939,14 @@ return {
 						ParamId = "TCE_SiegeCombatDone",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -77806,7 +76977,7 @@ return {
 						ParamId = "TCE_ChimurengaLeave",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -77824,12 +76995,12 @@ return {
 							PlaceObj('PlayerIsInSectors', {
 								Negate = true,
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('PlayerSquadPresentInSectors', {
 								Negate = true,
-								Sector = "A8",
+								Sector = "A15",
 							}),
 						},
 						Effects = {
@@ -77853,7 +77024,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 							PlaceObj('CheckOR', {
@@ -77951,7 +77122,7 @@ return {
 						ParamId = "TCE_BiffDead",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -77986,7 +77157,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"A8",
+									"A15",
 								},
 							}),
 						},
@@ -78003,7 +77174,7 @@ return {
 						ParamId = "TCE_BiffBattleBombard",
 						QuestId = "RescueBiff",
 						requiredSectors = {
-							"A8",
+							"A15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -79241,19 +78412,19 @@ return {
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "FraBaggz",
-								Sector = "C15",
+								Sector = "E21",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "MaBaggz",
-								Sector = "E5",
+								Sector = "B9",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "UncleBaggz",
-								Sector = "I13",
+								Sector = "P16",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "MrGattz",
-								Sector = "K20",
+								Sector = "N29",
 							}),
 						},
 						CompletionConditions = {
@@ -79280,19 +78451,19 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "FraBaggz",
-								Sector = "C15",
+								Sector = "E21",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "MaBaggz",
-								Sector = "E5",
+								Sector = "B9",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "UncleBaggz",
-								Sector = "I13",
+								Sector = "P16",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "MrGattz",
-								Sector = "K20",
+								Sector = "N29",
 							}),
 						},
 						CompletionConditions = {
@@ -79402,7 +78573,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "MrGattz",
-								Sector = "K20",
+								Sector = "N29",
 							}),
 						},
 						CompletionConditions = {
@@ -92844,7 +92015,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "L18",
+								Sector = "K32",
 							}),
 						},
 						HideConditions = {
@@ -92864,12 +92035,12 @@ return {
 }),
 							}),
 						},
-						Text = T(778181508123, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the <em><SectorName('L18')></em>"),
+						Text = T(778181508123, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the <em><SectorName('K32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "L18",
+								Sector = "K32",
 							}),
 						},
 						HideConditions = {
@@ -92887,13 +92058,13 @@ return {
 								Vars = set( "QuestLead" ),
 							}),
 						},
-						Text = T(471422397175, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the <em><SectorName('L18')></em>"),
+						Text = T(471422397175, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the <em><SectorName('K32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrLEnfer",
-								Sector = "L18",
+								Sector = "K32",
 							}),
 						},
 						CompletionConditions = {
@@ -92917,12 +92088,12 @@ return {
 								Vars = set( "DoctorMet" ),
 							}),
 						},
-						Text = T(966823756418, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the the <em><SectorName('L18')></em>, and <em>Dr. L'Enfer</em> seems to be involved"),
+						Text = T(966823756418, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the the <em><SectorName('K32')></em>, and <em>Dr. L'Enfer</em> seems to be involved"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "L18",
+								Sector = "K32",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								Sector = "L17",
@@ -92942,7 +92113,7 @@ return {
 								Vars = set( "Given" ),
 							}),
 						},
-						Text = T(317344197311, --[[ModItemQuestsDef TwinManors_copy Text]] "There has been a series of murders at the <em><SectorName('L18')></em> that culminated in a spectacular double murder during an amateur play of <em>\"Romeo and Juliet\"</em>"),
+						Text = T(317344197311, --[[ModItemQuestsDef TwinManors_copy Text]] "There has been a series of murders at the <em><SectorName('K32')></em> that culminated in a spectacular double murder during an amateur play of <em>\"Romeo and Juliet\"</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -93168,7 +92339,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrLEnfer",
-								Sector = "L18",
+								Sector = "K32",
 							}),
 						},
 						HideConditions = {
@@ -93191,7 +92362,7 @@ return {
 						AddInHistory = true,
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "L18",
+								Sector = "K32",
 							}),
 						},
 						HideConditions = {
@@ -93217,7 +92388,7 @@ return {
 							}),
 							PlaceObj('CombatIsActive', {}),
 						},
-						Text = T(664455317823, --[[ModItemQuestsDef TwinManors_copy Text]] "There is no other way but to <em>fight</em> the families at the <em><SectorName('L18')></em>"),
+						Text = T(664455317823, --[[ModItemQuestsDef TwinManors_copy Text]] "There is no other way but to <em>fight</em> the families at the <em><SectorName('K32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -93234,7 +92405,7 @@ return {
 								Vars = set( "DoctorDead", "DoctorExecution" ),
 							}),
 						},
-						Text = T(110569990109, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> <em>Dr. L'Enfer</em> was blamed for the murders at the <SectorName('L18')> and <em>executed</em>"),
+						Text = T(110569990109, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> <em>Dr. L'Enfer</em> was blamed for the murders at the <SectorName('K32')> and <em>executed</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -93257,7 +92428,7 @@ return {
 }),
 							}),
 						},
-						Text = T(153864599306, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> The shady <em>doctor</em> at the <SectorName('L18')> is dead"),
+						Text = T(153864599306, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> The shady <em>doctor</em> at the <SectorName('K32')> is dead"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -93276,7 +92447,7 @@ return {
 								Vars = set( "FamiliesDefeated" ),
 							}),
 						},
-						Text = T(377491970491, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> Defeated the murderous <em>Van Tassel</em> and <em>Le Domas</em> families at the <em><SectorName('L18')></em>"),
+						Text = T(377491970491, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> Defeated the murderous <em>Van Tassel</em> and <em>Le Domas</em> families at the <em><SectorName('K32')></em>"),
 					}),
 				},
 				QuestGroup = "Farmlands",
@@ -93285,7 +92456,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"L18",
+									"K32",
 								},
 							}),
 							PlaceObj('UnitIsAroundOtherUnit', {
@@ -93320,7 +92491,7 @@ return {
 						ParamId = "TCE_ApproachMurderScene",
 						QuestId = "TwinManors",
 						requiredSectors = {
-							"L18",
+							"K32",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -93377,7 +92548,7 @@ return {
 						},
 						Effects = {
 							PlaceObj('SectorSetHospital', {
-								sector_id = "L18",
+								sector_id = "K32",
 							}),
 						},
 						Once = true,
@@ -93470,7 +92641,7 @@ return {
 						Effects = {
 							PlaceObj('SectorSetHospital', {
 								enable = false,
-								sector_id = "L18",
+								sector_id = "K32",
 							}),
 							PlaceObj('ConditionalEffect', {
 								'Conditions', {
@@ -93607,7 +92778,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"L18",
+									"K32",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -93654,7 +92825,7 @@ return {
 						ParamId = "TCE_FamilyGathered",
 						QuestId = "TwinManors",
 						requiredSectors = {
-							"L18",
+							"K32",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -93842,7 +93013,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"L18",
+									"K32",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -93881,7 +93052,7 @@ return {
 						ParamId = "TCE_FamiliesDefeated",
 						QuestId = "TwinManors",
 						requiredSectors = {
-							"L18",
+							"K32",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -93898,14 +93069,14 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"L18",
+									"K32",
 								},
 							}),
 						},
 						Effects = {
 							PlaceObj('SectorEnterConflict', {
 								conflict_mode = false,
-								sector_id = "L18",
+								sector_id = "K32",
 							}),
 							PlaceObj('UnitSetConflictIgnore', {
 								ConflictIgnore = false,
@@ -93992,7 +93163,7 @@ return {
 						ParamId = "TCE_RemoveConflict",
 						QuestId = "TwinManors",
 						requiredSectors = {
-							"L18",
+							"K32",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -94011,7 +93182,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"L18",
+									"K32",
 								},
 							}),
 						},
@@ -94053,14 +93224,14 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "Village_Conflict",
 								MusicExploration = "Village_Complete",
-								SectorID = "L18",
+								SectorID = "K32",
 							}),
 						},
 						Once = true,
 						ParamId = "TCE_CompleteQuest",
 						QuestId = "TwinManors",
 						requiredSectors = {
-							"L18",
+							"K32",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -94112,7 +93283,7 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "Village_Conflict",
 								MusicExploration = "Sector_Failed",
-								SectorID = "L18",
+								SectorID = "K32",
 							}),
 						},
 						Once = true,
@@ -97294,7 +96465,6 @@ return {
 								QuestId = "Jazz_VillaCounterAttack",
 							}),
 							PlaceObj('ExecuteCode', {
-								SaveAsText = true,
 								FuncCode = "Mods.FhNNYd.env.Jazz_VillaCounterAttack_OnWave2()",
 							}),
 							PlaceObj('GroupAlert', {
@@ -97331,7 +96501,6 @@ return {
 								QuestId = "Jazz_VillaCounterAttack",
 							}),
 							PlaceObj('ExecuteCode', {
-								SaveAsText = true,
 								FuncCode = "Mods.FhNNYd.env.Jazz_VillaCounterAttack_PushAdvanceToEmma()",
 							}),
 						},

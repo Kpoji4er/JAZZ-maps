@@ -11,6 +11,6 @@ DefineClass.JazzQuestItem_MinesBox = {
 	DisplayNamePlural = T(372768478709, --[[ModItemInventoryItemCompositeDef JazzQuestItem_MinesBox DisplayNamePlural]] "Ящики с минами"),
 	Description = T(230383098782, --[[ModItemInventoryItemCompositeDef JazzQuestItem_MinesBox Description]] "ОСТОРОЖНО, НЕ РОНЯТЬ, НЕ ТРЯСТИ!!!"),
 	LargeItem = 1,
-	CanAppearInShop = false,
 	RestockWeight = 0,
 }
+
