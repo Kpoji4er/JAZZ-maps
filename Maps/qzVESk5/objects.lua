@@ -2459,6 +2459,25 @@ PlaceObj('WaypointMarker', {
 	'AllowedMask', 4294966497,
 	'ID', "5",
 }, nil, 1306716274)
+PlaceObj('GridMarker', {
+	'Pos', point(171000, 112200, 5600),
+	'Groups', {
+		"South",
+	},
+	'AllowedMask', 4294966497,
+	'Type', "Entrance",
+	'AreaWidth', 20,
+	'AreaHeight', 7,
+}, nil, 1590535124)
+PlaceObj('ExitZoneInteractable', {
+	'Pos', point(171333, 112466, 6293),
+	'Groups', {
+		"South",
+	},
+	'AllowedMask', 4294966497,
+	'AreaWidth', 20,
+	'AreaHeight', 7,
+}, nil, 1727350518)
 PlaceObj('WaypointMarker', {
 	'Pos', point(184200, 108600, 6300),
 	'Groups', {
@@ -2848,7 +2867,7 @@ PlaceObj('GridMarker', {
 	'AreaHeight', 20,
 }, nil, 1044751233)
 PlaceObj('ExitZoneInteractable', {
-	'Pos', point(237856, 127329, 6813),
+	'Pos', point(237696, 127333, 6813),
 	'Groups', {
 		"East",
 	},
@@ -11496,7 +11515,7 @@ PlaceObj('MachineGunEmplacement', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 782,
 	'ammo_template', "JAZZ_AMMO_50BMG_Basic",
-	'target_dist', 91200,
+	'target_dist', 16800,
 }, nil, 1870635959)
 PlaceObj('BunkerInterior_Locker_02', {
 	'Pos', point(136200, 95400),
@@ -55821,7 +55840,7 @@ PlaceObj('Hangar_Canvas_04', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 3477,
-	'AllowedMask', 0,
+	'AllowedMask', 64,
 }, nil, 1054228613)
 PlaceObj('HangarSmall_Roof_01', {
 	'ColorizationPalette', "",
@@ -56093,7 +56112,7 @@ PlaceObj('Hangar_Canvas_02', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 3477,
-	'AllowedMask', 0,
+	'AllowedMask', 64,
 }, nil, 1839218208)
 PlaceObj('HangarSmall_Wall_01', {
 	'ColorizationPalette', "",

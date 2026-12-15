@@ -902,6 +902,16 @@ PlaceObj('TrapSpawnMarker', {
 	'Pos', point(199800, 210600),
 	'AllowedMask', 4294966497,
 }, nil, 1406901590)
+PlaceObj('GridMarker', {
+	'Pos', point(205800, 209400),
+	'Groups', {
+		"South",
+	},
+	'AllowedMask', 4294966497,
+	'Type', "Entrance",
+	'AreaWidth', 7,
+	'AreaHeight', 14,
+}, nil, 1744577958)
 PlaceObj('TrapSpawnMarker', {
 	'Pos', point(199800, 217800),
 	'AllowedMask', 4294966497,

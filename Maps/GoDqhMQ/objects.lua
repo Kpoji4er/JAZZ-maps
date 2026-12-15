@@ -2356,16 +2356,6 @@ PlaceObj('GridMarker', {
 	'AreaHeight', 3,
 	'ArchetypesTriState', set( "Recon", "Soldier" ),
 }, nil, 1480191180)
-PlaceObj('ExitZoneInteractable', {
-	'Pos', point(187087, 27960, 9229),
-	'Angle', 10800,
-	'Groups', {
-		"North",
-	},
-	'AllowedMask', 4294966497,
-	'AreaWidth', 11,
-	'entity', "TravelMarker_02",
-}, nil, 1322559777)
 PlaceObj('UnitMarker', {
 	'Pos', point(145800, 66600, 9100),
 	'Angle', 5400,
@@ -2826,6 +2816,16 @@ PlaceObj('ExitZoneInteractable', {
 	'AreaWidth', 3,
 	'AreaHeight', 10,
 }, nil, 1314617840)
+PlaceObj('GridMarker', {
+	'Pos', point(259800, 205800, 6300),
+	'Groups', {
+		"East",
+	},
+	'AllowedMask', 4294966497,
+	'Type', "Entrance",
+	'AreaWidth', 5,
+	'AreaHeight', 15,
+}, nil, 1003767880)
 PlaceObj('UnitMarker', {
 	'Pos', point(253800, 228600, 6300),
 	'Angle', 10800,
@@ -2901,12 +2901,23 @@ PlaceObj('ContainerMarker', {
 		}),
 	},
 }, nil, 896942080)
-PlaceObj('ExitZoneInteractable', {
-	'Pos', point(166570, 280327, 13315),
+PlaceObj('GridMarker', {
+	'Pos', point(166200, 280200, 12600),
 	'Groups', {
 		"South",
 	},
 	'AllowedMask', 4294966497,
+	'Type', "Entrance",
+	'AreaWidth', 6,
+	'AreaHeight', 5,
+}, nil, 1688204939)
+PlaceObj('ExitZoneInteractable', {
+	'Pos', point(166305, 280083, 13315),
+	'Groups', {
+		"South",
+	},
+	'AllowedMask', 4294966497,
+	'AreaWidth', 6,
 	'entity', "TravelMarker_02",
 }, nil, 1175658043)
 PlaceObj('ContainerMarker', {

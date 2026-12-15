@@ -56,6 +56,7 @@ OPP = {"North": "South", "South": "North", "East": "West", "West": "East"}
 # Intentional one-way landing beaches: (land_sector, dir_to_sea) where
 # land -> sea is blocked by BlockTravel, while sea -> land stays open.
 ALLOWED_ONE_WAY_BLOCK_TRAVEL = {
+    ("K2", "West"),   # K1 -> K2 landing open; K2 -> K1 blocked (no port)
     ("M1", "South"),  # N1 -> M1 landing open; M1 -> N1 blocked (no port)
     ("M5", "South"),  # N5 -> M5 landing open; M5 -> N5 blocked (no port)
 }

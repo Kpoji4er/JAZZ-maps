@@ -2988,6 +2988,16 @@ PlaceObj('ExitZoneInteractable', {
 	'AllowedMask', 4294966497,
 	'AreaWidth', 50,
 }, nil, 1322559777)
+PlaceObj('ExitZoneInteractable', {
+	'Pos', point(219965, 98270, 20273),
+	'Angle', 10800,
+	'Groups', {
+		"East",
+	},
+	'AllowedMask', 4294966497,
+	'AreaWidth', 6,
+	'AreaHeight', 10,
+}, nil, 1327514268)
 PlaceObj('IntelMarker', {
 	'Pos', point(198600, 111000, 13300),
 	'AllowedMask', 4294966497,
@@ -2996,6 +3006,16 @@ PlaceObj('IntelMarker', {
 	'IntelAreaRadius', 3,
 	'IntelAreaText', T(628881040044, "Снайперская позиция"),
 }, nil, 1146788869)
+PlaceObj('GridMarker', {
+	'Pos', point(220200, 99000, 20300),
+	'Groups', {
+		"East",
+	},
+	'AllowedMask', 4294966497,
+	'Type', "Entrance",
+	'AreaWidth', 6,
+	'AreaHeight', 15,
+}, nil, 1700306363)
 PlaceObj('IntelMarker', {
 	'Pos', point(219000, 130200, 20300),
 	'AllowedMask', 4294966497,
@@ -89140,6 +89160,8 @@ p("TropicalRockAssembly_01",216385,93758,20209,19985,190,1392,717,3784,1024,"ter
 p("TropicalRockSharp_01",213016,95339,19441,10129,123,4282729797,2634,-341,3117,"terrainchunk",10,0,0,80,100,10,40,60,2228253)
 p("TropicalPlant_Grass_03",213139,97801,17479,14514,111,-110,-64,4094,2097173)
 p("TropicalRockAssembly_01",214232,97515,17471,7139,147,1024,"terrainchunk",10,0,0,68,100,10,40,60,2228293)
+p("TropicalRockSharp_01",216253,96583,20960,11561,63,4282729797,-3811,1477,256,"terrainchunk",10,0,0,80,100,10,40,60,2228253)
+p("TropicalRockSharp_01",216490,96339,20960,11668,63,4282729797,-4094,-94,63,"terrainchunk",10,0,0,80,100,10,40,60,2228253)
 p("DecBunker_ConcretePile_02",218178,91212,21114,20057,2308,171,3380,"terrainchunk",10,0,0,53,100,10,40,60,2228241)
 p("TropicalPlant_05_Sapling_01",220424,92165,7429,2097152)
 p("TropicalPlant_Grass_03",220806,92511,20055,3779,164,-111,192,4089,2097173)

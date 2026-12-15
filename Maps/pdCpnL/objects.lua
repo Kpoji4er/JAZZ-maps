@@ -281,18 +281,19 @@ PlaceObj('GridMarker', {
 	'Type', "Entrance",
 	'AreaWidth', 5,
 	'AreaHeight', 5,
-	'TriggerConditions', {
+	'TriggerConditions', {},
+	'EnabledConditions', {
 		PlaceObj('SectorHasIntel', {}),
 	},
 }, nil, 1102198658)
 PlaceObj('ExitZoneInteractable', {
 	'Pos', point(81493, 62620, 17464),
 	'Groups', {
-		"East",
 		"North",
 	},
 	'AllowedMask', 4294966497,
-	'TriggerConditions', {
+	'TriggerConditions', {},
+	'EnabledConditions', {
 		PlaceObj('SectorHasIntel', {}),
 	},
 }, nil, 1430184277)
@@ -4620,7 +4621,7 @@ PlaceObj('TropicalPlant_03_Tree_01', {
 	'AllowedMask', 4294967279,
 }, nil, 1718844245)
 PlaceObj('TropicalPlant_01_Tree_01', {
-	'Pos', point(126780, 32845, 7257),
+	'Pos', point(126776, 32863, 7257),
 	'Scale', 177,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -22574,7 +22575,7 @@ PlaceObj('TropicalPlant_03_Tree_01', {
 	'AllowedMask', 4294967279,
 }, nil, 1349455075)
 PlaceObj('TropicalPlant_04_Tree_02', {
-	'Pos', point(163917, 162699, 8350),
+	'Pos', point(163863, 162737, 8350),
 	'Angle', 2263,
 	'Scale', 93,
 	'Saturation', 0,
@@ -45329,7 +45330,7 @@ p("TropicalPlant_Grass_04",83311,59821,104,4)
 p("TropicalPlant_Grass_04",84830,61163,29,4)
 p("TropicalPlant_04_Sapling_04",85906,60158,34,4)
 p("TropicalPlant_Grass_04",81925,61765,22,4)
-p("TropicalPlant_04_Shrub_02",83461,62191,135,4)
+p("TropicalPlant_04_Shrub_02",83477,62200,135,4)
 p("TropicalPlant_Grass_02",83025,63055,76,4)
 p("TropicalPlant_Grass_02",82241,63787,105,4)
 p("TropicalPlant_04_Shrub_02",82131,64626,115,4)
@@ -59461,7 +59462,7 @@ p("TropicalPlant_Grass_03",171841,53857,63,4)
 p("TropicalPlant_Grass_04",170223,57067,34,4)
 p("TropicalPlant_Grass_03",170837,56911,102,4)
 p("TropicalPlant_Grass_04",171048,55935,83,4)
-p("TropicalPlant_Grass_03",171621,55868,141,4)
+p("TropicalPlant_Grass_03",171640,55844,141,4)
 p("TropicalPlant_Grass_01",165336,58904,135,4)
 p("TropicalPlant_Grass_02",164160,60088,39,4)
 p("TropicalPlant_Grass_03",164336,60836,13,4)
