@@ -23,6 +23,7 @@ Outputs (default to ``JAZZ Maps/.tmp/``):
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import sys
 from pathlib import Path
@@ -36,6 +37,7 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 import validate_sector_graph as vsg  # noqa: E402
+import audit_tactical_entrances as ate  # noqa: E402
 
 COLS = vsg.COLS
 ROWS = vsg.ROWS
@@ -116,12 +118,14 @@ def parse_extra_sector_meta(items_text: str) -> tuple[dict[str, dict], set[str]]
                 continue
             if not re.fullmatch(r"[A-P](?:[1-9]|[12][0-9]|3[0-2])", sid):
                 continue
+            m_tr = re.search(r"'TerrainType',\s*\"([^\"]+)\"", blk)
             info = {
                 "Mine": bool(re.search(r"'Mine',\s*true", blk)),
                 "Guardpost": bool(re.search(r"'Guardpost',\s*true", blk)),
                 "Hospital": bool(re.search(r"'Hospital',\s*true", blk)),
                 "RepairShop": bool(re.search(r"'RepairShop',\s*true", blk)),
                 "ShowCity": bool(re.search(r"'ShowCity',\s*true", blk)),
+                "TerrainType": m_tr.group(1) if m_tr else "Savanna",
             }
             extra[sid] = info
 
@@ -290,67 +294,117 @@ def draw_pill(
     return (x0, y0, x1, y1)
 
 
+def draw_tactical_marker(
+    draw: ImageDraw.ImageDraw,
+    cx: int,
+    cy: int,
+    direction: str,
+    status: str,
+) -> None:
+    """Draw a per-edge tactical ExitZone/Entrance indicator inside a sector cell."""
+    dark = (8, 12, 18, 245)
+    if status == "ok":
+        # Crisp mint-green diamond with dark casing
+        r = 9
+        pts = [(cx, cy - r), (cx + r, cy), (cx, cy + r), (cx - r, cy)]
+        pts_out = [(cx, cy - r - 2), (cx + r + 2, cy), (cx, cy + r + 2), (cx - r - 2, cy)]
+        draw.polygon(pts_out, fill=dark)
+        draw.polygon(pts, fill=(43, 255, 136, 250), outline=(220, 255, 235, 240))
+    elif status == "ok_sea":
+        # Sky-cyan filled circle for working sea landing Entrance
+        r = 8
+        draw.ellipse([cx - r - 2, cy - r - 2, cx + r + 2, cy + r + 2], fill=dark)
+        draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(45, 228, 255, 250), outline=(220, 250, 255, 240), width=2)
+    elif status in ("warn", "partial"):
+        # Vivid amber triangle pointing outward toward the border
+        draw_arrow(draw, cx, cy, direction, (255, 208, 38, 255), outline=dark, size=11)
+    elif status == "missing_sea":
+        # Bright orange hollow ring (sea landing without Entrance on that shore)
+        r = 9
+        draw.ellipse([cx - r - 2, cy - r - 2, cx + r + 2, cy + r + 2], fill=dark)
+        draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(45, 24, 6, 220), outline=(255, 145, 24, 255), width=4)
+    elif status == "missing":
+        # High-visibility crimson-magenta X inside dark halo (missing ExitZone / Entrance on open land edge)
+        r = 10
+        draw.ellipse([cx - r - 3, cy - r - 3, cx + r + 3, cy + r + 3], fill=(18, 6, 12, 235))
+        draw.line([(cx - r + 2, cy - r + 2), (cx + r - 2, cy + r - 2)], fill=(255, 36, 92, 255), width=5)
+        draw.line([(cx - r + 2, cy + r - 2), (cx + r - 2, cy - r + 2)], fill=(255, 36, 92, 255), width=5)
+    elif status == "extra":
+        # Subtle small gray ring (tactical ExitZone pointing into closed/blocked edge)
+        r = 5
+        draw.ellipse([cx - r - 1, cy - r - 1, cx + r + 1, cy + r + 1], fill=(12, 16, 22, 190))
+        draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(70, 80, 96, 175), outline=(185, 196, 214, 205), width=2)
+
+
 def render_legend(width: int, stats: dict) -> Image.Image:
     h = 300
     panel = Image.new("RGB", (width, h), (14, 18, 26))
     draw = ImageDraw.Draw(panel)
 
-    f_title = load_font(34, bold=True)
-    f_head = load_font(24, bold=True)
-    f_body = load_font(21, bold=False)
-    f_pill = load_font(18, bold=True)
+    f_title = load_font(30, bold=True)
+    f_head = load_font(22, bold=True)
+    f_body = load_font(19, bold=False)
+    f_pill = load_font(16, bold=True)
 
     # Top separator
     draw.line([(0, 0), (width, 0)], fill=(70, 90, 120), width=4)
 
     # Column layout across 8192 px (4 generous columns)
-    col_x = [40, 2080, 4180, 6220]
+    col_x = [40, 2140, 4220, 6240]
 
     # --- Column 1: Title + Live Stats ---
-    draw.text((col_x[0], 24), "GRAND CHIEN 3.0 — СХЕМА СЕКТОРОВ И ПЕРЕХОДОВ (JAZZ Maps)", fill=(245, 248, 255), font=f_title)
+    draw.text((col_x[0], 14), "GRAND CHIEN 3.0 — СЕКТОРЫ, ПЕРЕХОДЫ И ТАКТИЧЕСКИЕ ВХОДЫ", fill=(245, 248, 255), font=f_title)
     draw.text(
-        (col_x[0], 74),
+        (col_x[0], 54),
         f"Секторов: 512  |  Играбельных: {stats['playable']}  |  Water: {stats['water']}  |  Blocked: {stats['blocked']}  |  Подземелий (UG): {stats['ug']}",
         fill=(185, 200, 220),
         font=f_body,
     )
     draw.text(
-        (col_x[0], 112),
-        f"Этап 1 (Эрни + шорткаты): {stats['s1_fixed']} секторов  |  Этап 2 (материк + Чаячий + квесты): {stats['s2_fixed']} ключевых секторов (+симметрия дорог/барьеров)",
+        (col_x[0], 86),
+        f"Этап 1 (Эрни): {stats['s1_fixed']} сект.  |  Этап 2 (материк/Чаячий): {stats['s2_fixed']} ключевых  |  Недостижимых: {stats['unreach']} ({stats['unreach_list']})",
         fill=(80, 240, 130),
         font=f_body,
     )
     draw.text(
-        (col_x[0], 150),
-        f"Остаток под ручные филлеры: недостижимых={stats['unreach']} ({stats['unreach_list']})  |  мёртвых портов={stats['dead_ports']}  |  Water-на-суше={stats['water_on_land']}",
+        (col_x[0], 118),
+        f"Асимметрии: BlockTravel={stats['asym_bt']}  |  River={stats['asym_btr']}  |  Roads={stats['asym_roads']}  |  Битых дорог={stats['bad_roads']}  |  Мёртвых портов={stats['dead_ports']}",
         fill=(255, 170, 90),
         font=f_body,
     )
+    if stats.get("tac_enabled"):
+        draw.text(
+            (col_x[0], 150),
+            f"Тактические входы: авторских={stats['tac_authored']} (OK={stats['tac_clean']}, крит.={stats['tac_crit']}: нет карты={stats['tac_no_map']}, нет ExitZone={stats['tac_no_exit']}, нет UG={stats['tac_no_ug']})",
+            fill=(115, 245, 210),
+            font=f_body,
+        )
+        draw.text(
+            (col_x[0], 182),
+            f"Предупреждений: мор.высадка без Entrance={stats['tac_no_sea']}  |  Карт-болванок (EmptyMap): {stats['tac_placeholders']}",
+            fill=(255, 215, 110),
+            font=f_body,
+        )
     draw.text(
-        (col_x[0], 188),
-        f"Асимметрии границ: BlockTravel={stats['asym_bt']}  |  BlockTravelRiver={stats['asym_btr']}  |  Roads={stats['asym_roads']}  |  Битых дорог={stats['bad_roads']}  |  Лишних R+B={stats['redund_rb']}",
-        fill=(235, 130, 160),
-        font=f_body,
-    )
-    draw.text(
-        (col_x[0], 236),
-        "Источник: JAZZ Maps/items.lua (CampaignPreset HotDiamonds + ModItemSector overrides). Перегенерация: python docs/tools/render_sector_map.py",
+        (col_x[0], 216),
+        "Источник: JAZZ Maps/items.lua + Maps/*/objects.lua.  Перегенерация: python docs/tools/render_sector_map.py",
         fill=(125, 140, 165),
         font=f_body,
     )
 
     # --- Column 2: Sector Types & Highlights ---
-    draw.text((col_x[1], 24), "ТИПЫ И СТАТУСЫ СЕКТОРОВ", fill=(220, 232, 250), font=f_head)
+    draw.text((col_x[1], 14), "ТИПЫ И СТАТУСЫ СЕКТОРОВ", fill=(220, 232, 250), font=f_head)
     items_c2 = [
-        ("blocked", "Blocked (непроходимый — штриховка, рельеф 3.0 виден снизу)"),
+        ("blocked", "Blocked (непроходимый — штриховка, рельеф виден снизу)"),
         ("land_water", "Land and Water (бирюзовая рамка — берег / амфибийный)"),
         ("s1_fix", "Починено на Этапе 1 (изумрудная рамка + S1 FIX — Эрни)"),
-        ("s2_fix", "Починено на Этапе 2 (лаймовая рамка + S2 FIX — материк/Чаячий)"),
-        ("unreach", "Недостижимый сектор (пурпурная рамка + UNREACH — ждут филлеры)"),
+        ("s2_fix", "Починено на Этапе 2 (лаймовая рамка + S2 FIX — материк)"),
+        ("unreach", "Недостижимый сектор (пурпурная рамка + UNREACH)"),
+        ("no_map", "Нет папки карты на диске (красный пунктир + NO MAP!)"),
     ]
-    y = 68
+    y = 48
     for kind, label in items_c2:
-        sx0, sy0, sx1, sy1 = col_x[1], y, col_x[1] + 54, y + 32
+        sx0, sy0, sx1, sy1 = col_x[1], y, col_x[1] + 50, y + 26
         if kind == "blocked":
             draw.rectangle([sx0, sy0, sx1, sy1], fill=(55, 24, 28), outline=(220, 70, 70), width=2)
             draw.line([(sx0, sy1), (sx1, sy0)], fill=(220, 70, 70), width=2)
@@ -362,54 +416,69 @@ def render_legend(width: int, stats: dict) -> Image.Image:
             draw.rectangle([sx0, sy0, sx1, sy1], fill=(38, 62, 20), outline=(170, 240, 55), width=4)
         elif kind == "unreach":
             draw.rectangle([sx0, sy0, sx1, sy1], fill=(56, 20, 68), outline=(224, 64, 251), width=4)
-        draw.text((sx1 + 16, y + 3), label, fill=(225, 232, 242), font=f_body)
-        y += 43
+        elif kind == "no_map":
+            draw.rectangle([sx0, sy0, sx1, sy1], fill=(82, 12, 24), outline=(255, 36, 82), width=4)
+        draw.text((sx1 + 14, y + 2), label, fill=(225, 232, 242), font=f_body)
+        y += 33
 
     # --- Column 3: Transitions & Borders ---
-    draw.text((col_x[2], 24), "ДОСТУПНОСТЬ ПЕРЕХОДОВ (ГРАНИЦЫ)", fill=(220, 232, 250), font=f_head)
-    y = 68
-    # 1. Symmetric BlockTravel
-    draw.line([(col_x[2], y + 16), (col_x[2] + 58, y + 16)], fill=(255, 36, 36), width=9)
-    draw.text((col_x[2] + 74, y + 3), "BlockTravel (стена в обе стороны)", fill=(225, 232, 242), font=f_body)
-    y += 43
-    # 2. 1-way beach landing
-    draw.line([(col_x[2], y + 16), (col_x[2] + 58, y + 16)], fill=(255, 36, 36), width=6)
-    draw_arrow(draw, col_x[2] + 29, y + 16, "North", (50, 255, 106), size=12)
-    draw.text((col_x[2] + 74, y + 3), "Односторонний пляж высадки (N1→M1, N5→M5)", fill=(225, 232, 242), font=f_body)
-    y += 43
-    # 3. Buggy 1-way BlockTravel
-    draw.line([(col_x[2], y + 16), (col_x[2] + 58, y + 16)], fill=(255, 115, 0), width=7)
-    draw_arrow(draw, col_x[2] + 29, y + 16, "East", (255, 210, 40), size=11)
-    draw.text((col_x[2] + 74, y + 3), "Асимметричный BlockTravel (односторонняя стена — баг)", fill=(225, 232, 242), font=f_body)
-    y += 43
-    # 4. BlockTravelRiver
-    draw_dashed_line(draw, (col_x[2], y + 16), (col_x[2] + 58, y + 16), (0, 195, 255), width=7, dash=12, gap=6)
-    draw.text((col_x[2] + 74, y + 3), "BlockTravelRiver (речной барьер; со стрелкой = асимметрия)", fill=(225, 232, 242), font=f_body)
-    y += 43
-    # 5. Roads
-    draw.line([(col_x[2], y + 16), (col_x[2] + 58, y + 16)], fill=(255, 214, 60), width=9)
-    draw.text((col_x[2] + 74, y + 3), "Дорога (жёлтая перемычка; ✕ = битая в Water/Blocked)", fill=(225, 232, 242), font=f_body)
-    y += 40
-    # 6. Port sea exit
-    draw.line([(col_x[2], y + 14), (col_x[2] + 26, y + 14)], fill=(0, 245, 212), width=8)
-    draw_dashed_line(draw, (col_x[2] + 32, y + 14), (col_x[2] + 58, y + 14), (110, 235, 255), width=7, dash=8, gap=4)
-    draw.text((col_x[2] + 74, y + 1), "Выход порта в море (сплошной = открыт, пунктир = LOCK)", fill=(225, 232, 242), font=f_body)
+    draw.text((col_x[2], 14), "ДОСТУПНОСТЬ ПЕРЕХОДОВ (ГРАНИЦЫ)", fill=(220, 232, 250), font=f_head)
+    y = 48
+    draw.line([(col_x[2], y + 13), (col_x[2] + 54, y + 13)], fill=(255, 36, 36), width=8)
+    draw.text((col_x[2] + 68, y + 1), "BlockTravel (стена в обе стороны)", fill=(225, 232, 242), font=f_body)
+    y += 33
+    draw.line([(col_x[2], y + 13), (col_x[2] + 54, y + 13)], fill=(255, 36, 36), width=5)
+    draw_arrow(draw, col_x[2] + 27, y + 13, "North", (50, 255, 106), size=11)
+    draw.text((col_x[2] + 68, y + 1), "Односторонний пляж высадки (N1→M1, N5→M5)", fill=(225, 232, 242), font=f_body)
+    y += 33
+    draw.line([(col_x[2], y + 13), (col_x[2] + 54, y + 13)], fill=(255, 115, 0), width=6)
+    draw_arrow(draw, col_x[2] + 27, y + 13, "East", (255, 210, 40), size=10)
+    draw.text((col_x[2] + 68, y + 1), "Асимметричный BlockTravel (односторонняя стена)", fill=(225, 232, 242), font=f_body)
+    y += 33
+    draw_dashed_line(draw, (col_x[2], y + 13), (col_x[2] + 54, y + 13), (0, 195, 255), width=6, dash=11, gap=5)
+    draw.text((col_x[2] + 68, y + 1), "BlockTravelRiver (речной барьер)", fill=(225, 232, 242), font=f_body)
+    y += 33
+    draw.line([(col_x[2], y + 13), (col_x[2] + 54, y + 13)], fill=(255, 214, 60), width=8)
+    draw.text((col_x[2] + 68, y + 1), "Дорога (жёлтая перемычка; ✕ = битая)", fill=(225, 232, 242), font=f_body)
+    y += 33
+    draw.line([(col_x[2], y + 12), (col_x[2] + 24, y + 12)], fill=(0, 245, 212), width=7)
+    draw_dashed_line(draw, (col_x[2] + 30, y + 12), (col_x[2] + 54, y + 12), (110, 235, 255), width=6, dash=7, gap=4)
+    draw.text((col_x[2] + 68, y + 1), "Выход порта в море (сплошной = открыт, пунктир = LOCK)", fill=(225, 232, 242), font=f_body)
 
     # --- Column 4: Badges ---
-    draw.text((col_x[3], 24), "БЕЙДЖИ ОБЪЕКТОВ И СТАТУСОВ", fill=(220, 232, 250), font=f_head)
+    draw.text((col_x[3], 14), "БЕЙДЖИ ОБЪЕКТОВ И ТАКТИЧЕСКИХ ПРОВЕРОК", fill=(220, 232, 250), font=f_head)
     badges_spec = [
-        ("PORT", (0, 145, 175), "Открытый порт (выход в море)"),
-        ("PORT LOCK", (180, 120, 10), "Закрытый порт (открывается квестом)"),
-        ("DEAD PORT!", (200, 25, 35), "Флаг Port на суше без воды рядом"),
-        ("AIM", (35, 120, 215), "Точка прибытия AIM / Bobby Ray"),
-        ("MINE / OP", (165, 95, 20), "Шахта (MINE) / Аванпост (OP)"),
+        ("PORT / LOCK", (0, 145, 175), "Открытый / закрытый порт (квест)"),
+        ("AIM / MINE / OP", (165, 95, 20), "Высадка AIM / Шахта / Аванпост"),
+        ("TAC! / NO MAP!", (215, 24, 72), "Нет ExitZone/Entrance или папки карты"),
+        ("UG! / SEA! / 2DIR", (205, 118, 12), "Нет люка UG / мор. Entrance / мульти-вход"),
+        ("EMPTY", (82, 92, 112), "Карта-болванка (EmptyMap)"),
         ("HOSP / REP / UG", (95, 65, 175), "Госпиталь / Ремонт / Есть подземелье"),
     ]
-    y = 66
+    y = 48
     for tag, col, desc in badges_spec:
-        draw_pill(draw, col_x[3], y, tag, f_pill, bg=col, border=(255, 255, 255))
-        draw.text((col_x[3] + 190, y + 3), desc, fill=(225, 232, 242), font=f_body)
-        y += 37
+        draw_pill(draw, col_x[3], y, tag, f_pill, bg=col, border=(255, 255, 255), pad_x=6, pad_y=2)
+        draw.text((col_x[3] + 188, y + 1), desc, fill=(225, 232, 242), font=f_body)
+        y += 33
+
+    # --- Bottom full-width tactical markers legend strip ---
+    if stats.get("tac_enabled"):
+        draw.line([(40, 252), (width - 40, 252)], fill=(55, 72, 98), width=2)
+        draw.text((40, 264), "СЛОЙ ТАКТИЧЕСКИХ ВХОДОВ (внутри края сектора, из objects.lua):", fill=(155, 238, 220), font=f_head)
+        tx = 770
+        ty = 276
+        legend_tac = [
+            ("ok", "Сухопутн. ExitZone + Entrance OK"),
+            ("ok_sea", "Морская высадка Entrance OK"),
+            ("missing", "НЕТ ExitZone / Entrance на открытом переходе!"),
+            ("missing_sea", "Морская высадка без Entrance на берегу"),
+            ("warn", "MULTI_DIR / частичный вход"),
+            ("extra", "Лишний ExitZone в Blocked/Water"),
+        ]
+        for st, lbl in legend_tac:
+            draw_tactical_marker(draw, tx, ty, "North", st)
+            draw.text((tx + 18, ty - 11), lbl, fill=(230, 238, 248), font=f_body)
+            tx += int(draw.textlength(lbl, font=f_body)) + 58
 
     return panel
 
@@ -419,11 +488,16 @@ def main() -> int:
     default_mod_dir = Path(__file__).resolve().parents[2]
     parser.add_argument("--mod-dir", type=Path, default=default_mod_dir)
     parser.add_argument("--out-dir", type=Path, default=None)
+    parser.add_argument("--no-tactical", action="store_true", help="Skip tactical objects.lua entrances overlay")
+    parser.add_argument("--ja3-packs", type=Path, default=None, help="Optional path to vanilla JA3 Packs/Maps dir (or env JA3_MAPS_PACKS)")
     args = parser.parse_args()
 
     mod_dir = args.mod_dir.resolve()
     out_dir = (args.out_dir or (mod_dir / ".tmp")).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
+    ja3_packs = args.ja3_packs or (Path(os.environ["JA3_MAPS_PACKS"]) if os.environ.get("JA3_MAPS_PACKS") else None)
+    if ja3_packs is not None and not ja3_packs.is_dir():
+        ja3_packs = None
 
     items_path = mod_dir / "items.lua"
     map_path = mod_dir / "Images" / "GrandChien2.png"
@@ -432,6 +506,12 @@ def main() -> int:
     effective, campaign_sectors, mod_sectors, mod_duplicates, mod_missing_sat_obj = vsg.load_sectors(items_text)
     global_issues = vsg.check_global_graph(effective, campaign_sectors, mod_sectors, mod_duplicates, mod_missing_sat_obj)
     extra_meta, ug_grounds = parse_extra_sector_meta(items_text)
+
+    tac_results: dict[str, dict] = {}
+    tac_summary: dict | None = None
+    if not args.no_tactical:
+        tac_results = ate.audit_all_sectors(mod_dir, effective, ug_grounds=ug_grounds, ja3_packs_dir=ja3_packs)
+        tac_summary = ate.summarize_audit(tac_results)
 
     unreachable_set = set(global_issues["unreachable_with_unlocked_ports"])
     dead_port_set = set(global_issues["inland_dead_port"])
@@ -489,6 +569,11 @@ def main() -> int:
             if sid in unreachable_set:
                 fdraw.rectangle([x0 + 6, y0 + 6, x1 - 6, y1 - 6], fill=(170, 35, 220, 48))
                 draw_dashed_rect(fdraw, x0 + 7, y0 + 7, x1 - 7, y1 - 7, fill=(230, 80, 255, 245), width=5, dash=18, gap=9)
+
+            tr = tac_results.get(sid)
+            if tr and tr.get("origin") == "missing_map_folder":
+                fdraw.rectangle([x0 + 6, y0 + 6, x1 - 6, y1 - 6], fill=(160, 12, 34, 72))
+                draw_dashed_rect(fdraw, x0 + 7, y0 + 7, x1 - 7, y1 - 7, fill=(255, 36, 82, 250), width=5, dash=14, gap=8)
 
     # Layer 2: Base grid lines
     grid_layer = Image.new("RGBA", (img_w, img_h), (0, 0, 0, 0))
@@ -644,6 +729,34 @@ def main() -> int:
                         draw_edge_bar(is_vert, coord, span0, span1, side_off, (40, 225, 255, 240), width=7, dashed=True)
                         draw_arrow(edraw, mid_x + (16 if not is_vert else 0), mid_y + (16 if is_vert else 0), open_dir, (80, 235, 255, 250), size=12)
 
+    # Layer 3.5: Tactical entrances/exits from objects.lua (inset inside each playable cell)
+    tactical_layer = Image.new("RGBA", (img_w, img_h), (0, 0, 0, 0))
+    tacdraw = ImageDraw.Draw(tactical_layer)
+    if tac_results:
+        for r in range(ROWS):
+            y0, y1 = ys[r], ys[r + 1]
+            cy = (y0 + y1) // 2
+            for c in range(COLS):
+                x0, x1 = xs[c], xs[c + 1]
+                cx = (x0 + x1) // 2
+                sid = f"{LETTERS[r]}{c + 1}"
+                tr = tac_results.get(sid)
+                if not tr or not tr.get("sides"):
+                    continue
+                pos_map = {
+                    "North": (cx, y0 + 18),
+                    "East": (x1 - 18, cy),
+                    "South": (cx, y1 - 16),
+                    "West": (x0 + 18, cy),
+                }
+                for d, (mx, my) in pos_map.items():
+                    sd = tr["sides"].get(d)
+                    if not sd:
+                        continue
+                    st = sd["status"]
+                    if st != "closed":
+                        draw_tactical_marker(tacdraw, mx, my, d, st)
+
     # Layer 4: Text labels & POI badges
     text_layer = Image.new("RGBA", (img_w, img_h), (0, 0, 0, 0))
     tdraw = ImageDraw.Draw(text_layer)
@@ -687,6 +800,22 @@ def main() -> int:
 
             draw_pill(tdraw, x0 + 10, y0 + 10, sid, font_id, bg=id_bg, border=id_border, pad_x=8, pad_y=3)
 
+            # Compact Russian terrain tag under top-left ID pill on playable sectors
+            if p in ("Land", "Land and Water"):
+                terr_ru = {
+                    "Savanna": "САВ",
+                    "Jungle": "ДЖН",
+                    "Highlands": "ГОР",
+                    "Wasteland": "ПУС",
+                    "Farmland": "ПОЛ",
+                    "Swamp": "БОЛ",
+                    "Urban": "ГОРД",
+                }.get(meta.get("TerrainType", "Savanna"), "САВ")
+                draw_pill(
+                    tdraw, x0 + 10, y0 + 50, terr_ru, font_badge,
+                    bg=(18, 34, 48, 210), fg=(175, 232, 255, 245), border=(110, 190, 230, 170), pad_x=5, pad_y=2
+                )
+
             # Top-right stacked status & POI badges
             badges: list[tuple[str, tuple[int, int, int, int]]] = []
             if sid in STAGE1_FIXED_SECTORS:
@@ -695,6 +824,31 @@ def main() -> int:
                 badges.append(("S2 FIX", (92, 152, 22, 235)))
             if sid in unreachable_set:
                 badges.append(("UNREACH", (175, 25, 210, 240)))
+
+            tr = tac_results.get(sid)
+            if tr:
+                if tr.get("origin") == "missing_map_folder":
+                    badges.append(("NO MAP!", (220, 18, 56, 250)))
+                elif tr.get("is_placeholder"):
+                    if "NO_UG_EXIT" in tr.get("issues", []):
+                        badges.append(("UG!", (210, 75, 16, 240)))
+                    badges.append(("EMPTY", (78, 88, 108, 225)))
+                elif tr.get("format") != "unavailable":
+                    iss = tr.get("issues", [])
+                    has_surface_crit = any(
+                        sd["status"] in ("missing", "partial") for sd in tr.get("sides", {}).values()
+                    )
+                    has_ug_crit = "NO_UG_EXIT" in iss
+                    has_sea_warn = any(sd["status"] == "missing_sea" for sd in tr.get("sides", {}).values())
+                    has_multidir = any(x.startswith("MULTI_DIR(") for x in iss)
+                    if has_surface_crit:
+                        badges.append(("TAC!", (215, 22, 72, 245)))
+                    if has_ug_crit:
+                        badges.append(("UG!", (205, 82, 16, 240)))
+                    if has_multidir:
+                        badges.append(("2DIR", (200, 145, 12, 240)))
+                    if has_sea_warn and not has_surface_crit:
+                        badges.append(("SEA!", (215, 115, 14, 240)))
 
             if s["Port"]:
                 if sid in dead_port_set:
@@ -722,7 +876,7 @@ def main() -> int:
             if sid in ug_grounds:
                 badges.append(("UG", (115, 65, 200, 235)))
 
-            # Render up to 4 badges cleanly in top-right (two per row if needed)
+            # Render up to 6 badges cleanly in top-right (avoid North tactical icon around cell center)
             by = y0 + 10
             bx_right = x1 - 10
             row_h = 0
@@ -731,11 +885,12 @@ def main() -> int:
                 bb = tdraw.textbbox((0, 0), btxt, font=font_badge)
                 bw = (bb[2] - bb[0]) + 12
                 bh = (bb[3] - bb[1]) + 6
-                if idx > 0 and (cur_x - bw - 4) < (x0 + 102):
+                min_x_row = (x0 + 148) if (tac_results and by < y0 + 34) else (x0 + 102)
+                if idx > 0 and (cur_x - bw - 4) < min_x_row:
                     by += row_h + 4
                     cur_x = bx_right
                     row_h = 0
-                if by + bh > y1 - 74:
+                if by + bh > y1 - 88:
                     break
                 draw_pill(
                     tdraw, cur_x, by, btxt, font_badge,
@@ -744,43 +899,51 @@ def main() -> int:
                 cur_x -= bw + 4
                 row_h = max(row_h, bh)
 
-            # Bottom sector name bar
+            # Bottom sector name bar (shifted up slightly on playable cells with South tactical marker)
+            has_south_tac = bool(
+                tr and tr.get("sides", {}).get("South", {}).get("status", "closed") != "closed"
+            )
             dn = (s["display_name"] or "").strip()
-            generic_water = p == "Water" and dn in ("", "Sea", "River") and not s["Map"]
+            generic_water = p == "Water" and dn in ("", "Sea", "River", "Море", "Река") and not s["Map"]
             if p == "Blocked" and not dn:
                 draw_pill(
-                    tdraw, (x0 + x1) // 2 - 42, y1 - 36, "BLOCKED", font_sub,
+                    tdraw, (x0 + x1) // 2 - 30, y1 - 36, "БЛОК", font_sub,
                     bg=(45, 14, 18, 185), fg=(255, 150, 150, 230), pad_x=7, pad_y=2
                 )
             elif generic_water:
-                tag = dn.upper() if dn else "WATER"
+                tag = dn.upper() if dn else "ВОДА"
                 tw = int(tdraw.textlength(tag, font=font_badge))
                 tdraw.text(((x0 + x1 - tw) // 2, y1 - 30), tag, fill=(175, 225, 255, 165), font=font_badge)
             else:
                 label_text = dn if dn else (f"[{s['Map']}]" if s["Map"] else p)
+                is_empty_name = (label_text == "Пусто")
                 lines = wrap_text(tdraw, label_text, font_name, max_w=(x1 - x0 - 24), max_lines=2)
                 if lines:
                     line_h = 22
                     box_h = len(lines) * line_h + 10
-                    by1 = y1 - 10
+                    by1 = (y1 - 30) if has_south_tac else (y1 - 10)
                     by0 = by1 - box_h
                     tdraw.rounded_rectangle(
                         [x0 + 10, by0, x1 - 10, by1],
                         radius=6,
-                        fill=(10, 14, 22, 195),
-                        outline=(255, 255, 255, 85),
-                        width=1,
+                        fill=(48, 34, 8, 205) if is_empty_name else (10, 14, 22, 195),
+                        outline=(255, 200, 60, 220) if is_empty_name else (255, 255, 255, 85),
+                        width=2 if is_empty_name else 1,
                     )
                     ty = by0 + 4
                     for ln in lines:
                         lw = int(tdraw.textlength(ln, font=font_name))
                         tx = x0 + (x1 - x0 - lw) // 2
-                        tdraw.text((tx, ty), ln, fill=(248, 250, 255, 250), font=font_name)
+                        tdraw.text(
+                            (tx, ty), ln,
+                            fill=(255, 225, 110, 250) if is_empty_name else (248, 250, 255, 250),
+                            font=font_name,
+                        )
                         ty += line_h
 
     # Composite all layers
     composed = base
-    for layer in (fill_layer, grid_layer, edge_layer, text_layer):
+    for layer in (fill_layer, grid_layer, edge_layer, tactical_layer, text_layer):
         composed = Image.alpha_composite(composed, layer)
     map_rgb = composed.convert("RGB")
 
@@ -801,6 +964,15 @@ def main() -> int:
         "asym_roads": len(global_issues["asymmetric_roads"]),
         "bad_roads": len(global_issues["invalid_road_target"]),
         "redund_rb": len(global_issues["redundant_block_travel_river"]),
+        "tac_enabled": bool(tac_summary),
+        "tac_authored": tac_summary["authored"]["total"] if tac_summary else 0,
+        "tac_clean": tac_summary["authored"]["clean"] if tac_summary else 0,
+        "tac_crit": tac_summary["authored"]["critical"] if tac_summary else 0,
+        "tac_no_map": tac_summary["authored"]["missing_map_folder"] if tac_summary else 0,
+        "tac_no_exit": tac_summary["authored"]["missing_land_exit"] if tac_summary else 0,
+        "tac_no_ug": tac_summary["authored"]["missing_ug_exit"] if tac_summary else 0,
+        "tac_no_sea": tac_summary["authored"]["missing_sea_entr"] if tac_summary else 0,
+        "tac_placeholders": tac_summary["placeholders"]["total"] if tac_summary else 0,
     }
 
     legend = render_legend(img_w, stats)
