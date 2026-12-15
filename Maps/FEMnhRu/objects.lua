@@ -3654,6 +3654,16 @@ PlaceObj('WaypointMarker', {
 	'ID', "3",
 }, nil, 1233013487)
 PlaceObj('GridMarker', {
+	'Pos', point(177000, 187800, 5600),
+	'Groups', {
+		"West",
+	},
+	'AllowedMask', 4294966497,
+	'Type', "Entrance",
+	'AreaWidth', 20,
+	'AreaHeight', 7,
+}, nil, 1087695918)
+PlaceObj('GridMarker', {
 	'Pos', point(191400, 172200, 7700),
 	'Groups', {
 		"AL_Defender",

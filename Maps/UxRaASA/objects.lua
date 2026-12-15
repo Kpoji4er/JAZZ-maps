@@ -9,11 +9,75 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3625,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_189",
+	'Index', 3216,
+}, nil, 1002134333)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 106,
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_14",
+	'Index', 1318,
+}, nil, 1006052981)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 243,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_72",
+	'Index', 840,
+}, nil, 1011138631)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 3271,
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_22",
 	'Index', 1173,
 }, nil, 1013668762)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2640,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_113",
+	'Index', 2032,
+}, nil, 1024856644)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3461,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_133",
+	'Index', 39,
+}, nil, 1029332286)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 382,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_131",
+	'Index', 272,
+}, nil, 1031598083)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 382,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_129",
+	'Index', 2928,
+}, nil, 1032935793)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2634,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_127",
+	'Index', 1813,
+}, nil, 1033076231)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -25,6 +89,222 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3627,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_161",
+	'Index', 3692,
+}, nil, 1044994787)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 117,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_135",
+	'Index', 3818,
+}, nil, 1048036191)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2411,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_32",
+	'Index', 3987,
+}, nil, 1048401688)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1748,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_97",
+	'Index', 3819,
+}, nil, 1049387525)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 730,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_163",
+	'Index', 659,
+}, nil, 1050582898)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 163,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_92",
+	'Index', 490,
+}, nil, 1055084481)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1748,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_96",
+	'Index', 3391,
+}, nil, 1061155950)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3696,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_57",
+	'Index', 402,
+}, nil, 1061785785)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1881,
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_13",
+	'Index', 1437,
+}, nil, 1070703738)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_180",
+	'Index', 1464,
+}, nil, 1071674278)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2734,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_65",
+	'Index', 243,
+}, nil, 1075792860)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2607,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_158",
+	'Index', 2715,
+}, nil, 1076771642)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_8",
+	'Index', 1279,
+}, nil, 1081695108)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_105",
+	'Index', 731,
+}, nil, 1084916189)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1631,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_79",
+	'Index', 2516,
+}, nil, 1086812786)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2032,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_141",
+	'Index', 123,
+}, nil, 1088002046)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_6",
+	'Index', 2435,
+}, nil, 1092270425)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_76",
+	'Index', 1631,
+}, nil, 1094043483)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2013,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_60",
+	'Index', 2962,
+}, nil, 1094254084)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_4",
+	'Index', 3950,
+}, nil, 1095482596)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_7",
+	'Index', 809,
+}, nil, 1095840627)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4010,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_95",
+	'Index', 3542,
+}, nil, 1096572826)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1590,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_85",
+	'Index', 80,
+}, nil, 1099102359)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_9",
+	'Index', 744,
+}, nil, 1099776356)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3950,
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_3",
+	'Index', 3137,
+}, nil, 1105035093)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3783,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_75",
+	'Index', 2959,
+}, nil, 1106836888)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2734,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_66",
+	'Index', 3783,
+}, nil, 1106882172)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1643,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_49",
+	'Index', 485,
+}, nil, 1109325293)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 2817,
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_7",
@@ -33,11 +313,79 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_6",
+	'Index', 1300,
+}, nil, 1114251436)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 382,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_130",
+	'Index', 2268,
+}, nil, 1121344716)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3127,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_82",
+	'Index', 2373,
+}, nil, 1122990743)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_15",
+	'Index', 106,
+}, nil, 1139884875)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2573,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_149",
+	'Index', 1195,
+}, nil, 1146042876)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1748,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_98",
+	'Index', 2227,
+}, nil, 1146918555)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3625,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_190",
+	'Index', 102,
+}, nil, 1147442111)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_3",
+	'Index', 3455,
+}, nil, 1161206792)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 1832,
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_18",
 	'Index', 1594,
 }, nil, 1169278012)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_16",
+	'Index', 604,
+}, nil, 1175165032)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -56,10 +404,231 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4068,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_43",
+	'Index', 1495,
+}, nil, 1177158712)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_17",
 	'Index', 3271,
 }, nil, 1177596337)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_37",
+	'Index', 3889,
+}, nil, 1180119550)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3771,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_184",
+	'Index', 1833,
+}, nil, 1181127316)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 597,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_29",
+	'Index', 3837,
+}, nil, 1182941021)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_8",
+	'Index', 3912,
+}, nil, 1185238207)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1783,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_25",
+	'Index', 2411,
+}, nil, 1190764833)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3079,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_170",
+	'Index', 1347,
+}, nil, 1199405632)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3889,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_38",
+	'Index', 4068,
+}, nil, 1215616164)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1966,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_51",
+	'Index', 589,
+}, nil, 1216291653)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3079,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_168",
+	'Index', 732,
+}, nil, 1217920182)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2634,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_128",
+	'Index', 2921,
+}, nil, 1220474993)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3986,
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_21",
+	'Index', 3170,
+}, nil, 1220568481)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1093,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_166",
+	'Index', 4057,
+}, nil, 1225485693)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3889,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_39",
+	'Index', 2768,
+}, nil, 1227136201)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2922,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_68",
+	'Index', 3932,
+}, nil, 1230109267)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 136,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_33",
+	'Index', 1451,
+}, nil, 1232013578)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1951,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_176",
+	'Index', 2938,
+}, nil, 1233736795)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_12",
+	'Index', 1081,
+}, nil, 1237308102)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3628,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_150",
+	'Index', 2929,
+}, nil, 1242672019)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3696,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_58",
+	'Index', 3307,
+}, nil, 1249261815)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 243,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_70",
+	'Index', 1072,
+}, nil, 1254619605)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2832,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_153",
+	'Index', 2272,
+}, nil, 1269768898)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2007,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_108",
+	'Index', 2634,
+}, nil, 1272954183)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2292,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_187",
+	'Index', 2820,
+}, nil, 1274333462)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2195,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_171",
+	'Index', 487,
+}, nil, 1285567688)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 136,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_35",
+	'Index', 3519,
+}, nil, 1286927451)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 136,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_34",
+	'Index', 2017,
+}, nil, 1291207373)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3601,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_144",
+	'Index', 4039,
+}, nil, 1293537761)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -68,6 +637,78 @@ PlaceObj('Collection', {
 	'Name', "col_WaterPlaneWaves_13",
 	'Index', 3803,
 }, nil, 1295587046)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3628,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_151",
+	'Index', 3578,
+}, nil, 1302067525)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3696,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_59",
+	'Index', 3266,
+}, nil, 1302750385)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1762,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_121",
+	'Index', 1093,
+}, nil, 1303922977)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1464,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_181",
+	'Index', 2292,
+}, nil, 1309760221)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3783,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_73",
+	'Index', 2071,
+}, nil, 1313725097)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3783,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_74",
+	'Index', 556,
+}, nil, 1315219484)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3461,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_132",
+	'Index', 1069,
+}, nil, 1316010544)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3771,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_191",
+	'Index', 564,
+}, nil, 1321444265)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1475,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_140",
+	'Index', 537,
+}, nil, 1324192668)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -86,10 +727,231 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 472,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_116",
+	'Index', 3628,
+}, nil, 1335225593)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 490,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_100",
+	'Index', 632,
+}, nil, 1336703738)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2292,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_186",
+	'Index', 3875,
+}, nil, 1340317407)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2922,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_67",
+	'Index', 4040,
+}, nil, 1347247990)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2832,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_154",
+	'Index', 101,
+}, nil, 1355949712)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 163,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_90",
+	'Index', 4010,
+}, nil, 1360834686)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_11",
+	'Index', 2402,
+}, nil, 1364272234)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1643,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_48",
+	'Index', 1915,
+}, nil, 1375987527)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2411,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_30",
+	'Index', 2850,
+}, nil, 1378971291)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3127,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_81",
+	'Index', 2160,
+}, nil, 1387924124)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_12",
+	'Index', 1881,
+}, nil, 1397372849)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1631,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_78",
+	'Index', 1590,
+}, nil, 1397389422)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1762,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_122",
+	'Index', 3079,
+}, nil, 1401619981)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 163,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_91",
+	'Index', 1748,
+}, nil, 1401737628)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 597,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_27",
+	'Index', 3844,
+}, nil, 1408847914)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 731,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_117",
+	'Index', 2832,
+}, nil, 1413867183)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2768,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_46",
+	'Index', 128,
+}, nil, 1415281880)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_102",
+	'Index', 2007,
+}, nil, 1419638378)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 597,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_28",
+	'Index', 3185,
+}, nil, 1419744515)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2768,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_44",
+	'Index', 3981,
+}, nil, 1424325524)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_8",
 	'Index', 3177,
 }, nil, 1424791621)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2768,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_45",
+	'Index', 1653,
+}, nil, 1427887918)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2573,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_148",
+	'Index', 1033,
+}, nil, 1431482260)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2573,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_147",
+	'Index', 3880,
+}, nil, 1432790733)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1951,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_175",
+	'Index', 3315,
+}, nil, 1439073227)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1643,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_47",
+	'Index', 2291,
+}, nil, 1446789818)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4068,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_42",
+	'Index', 928,
+}, nil, 1448190102)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 731,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_119",
+	'Index', 3627,
+}, nil, 1457608505)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3127,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_80",
+	'Index', 720,
+}, nil, 1460883188)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -101,6 +963,78 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1966,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_53",
+	'Index', 2013,
+}, nil, 1481455934)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1951,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_178",
+	'Index', 1167,
+}, nil, 1494943846)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 604,
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_17",
+	'Index', 5,
+}, nil, 1495434206)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2734,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_64",
+	'Index', 2922,
+}, nil, 1496004117)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3627,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_160",
+	'Index', 3582,
+}, nil, 1496008597)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3752,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_124",
+	'Index', 1951,
+}, nil, 1500758143)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 589,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_54",
+	'Index', 3333,
+}, nil, 1502043268)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 731,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_118",
+	'Index', 2607,
+}, nil, 1504803009)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1464,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_182",
+	'Index', 3625,
+}, nil, 1506501141)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 3271,
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_23",
@@ -109,10 +1043,140 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 243,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_71",
+	'Index', 2281,
+}, nil, 1507496909)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4068,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_41",
+	'Index', 2502,
+}, nil, 1512430380)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_63",
+	'Index', 2734,
+}, nil, 1515237740)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1590,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_84",
+	'Index', 1661,
+}, nil, 1516970083)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_14",
+	'Index', 4069,
+}, nil, 1518559486)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1762,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_120",
+	'Index', 730,
+}, nil, 1518821746)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_106",
+	'Index', 1762,
+}, nil, 1520096668)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4010,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_93",
+	'Index', 1975,
+}, nil, 1523053139)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1475,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_139",
+	'Index', 1419,
+}, nil, 1530109567)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_4",
 	'Index', 2817,
 }, nil, 1530278864)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2013,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_62",
+	'Index', 1598,
+}, nil, 1538261866)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1631,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_77",
+	'Index', 3127,
+}, nil, 1544620721)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1464,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_183",
+	'Index', 3771,
+}, nil, 1555407137)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_5",
+	'Index', 1439,
+}, nil, 1559474189)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_36",
+	'Index', 1783,
+}, nil, 1562509852)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 472,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_114",
+	'Index', 3601,
+}, nil, 1563743962)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2634,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_126",
+	'Index', 3348,
+}, nil, 1570920732)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_10",
+	'Index', 1422,
+}, nil, 1581151951)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -124,11 +1188,56 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_107",
+	'Index', 3752,
+}, nil, 1591494748)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Shanty_WallShed_03",
+	'Index', 1765,
+}, nil, 1595019221)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2292,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_185",
+	'Index', 1777,
+}, nil, 1609510178)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2640,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_112",
+	'Index', 1475,
+}, nil, 1624345444)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 2817,
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_5",
 	'Index', 2350,
 }, nil, 1624853395)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_11",
+	'Index', 1074,
+}, nil, 1626925804)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3627,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_159",
+	'Index', 2293,
+}, nil, 1636771771)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -140,10 +1249,156 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2195,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_174",
+	'Index', 3421,
+}, nil, 1641618477)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 589,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_55",
+	'Index', 950,
+}, nil, 1643536073)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1966,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_52",
+	'Index', 3696,
+}, nil, 1644425413)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2516,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_86",
+	'Index', 1242,
+}, nil, 1646252340)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3461,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_134",
+	'Index', 2913,
+}, nil, 1649444998)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2032,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_143",
+	'Index', 694,
+}, nil, 1659669257)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_4",
+	'Index', 371,
+}, nil, 1662263270)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3601,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_146",
+	'Index', 3114,
+}, nil, 1664493479)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_20",
+	'Index', 3986,
+}, nil, 1668671003)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_50",
+	'Index', 1966,
+}, nil, 1673501635)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 490,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_99",
+	'Index', 1088,
+}, nil, 1675918066)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2640,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_111",
+	'Index', 117,
+}, nil, 1676003637)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1609,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_177",
+	'Index', 31,
+}, nil, 1677840932)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2607,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_156",
+	'Index', 3001,
+}, nil, 1679193732)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_01",
+	'Index', 642,
+}, nil, 1679607457)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2922,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_69",
+	'Index', 430,
+}, nil, 1687656574)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_9",
+	'Index', 491,
+}, nil, 1688178108)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3601,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_145",
+	'Index', 2048,
+}, nil, 1688741273)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_3",
 	'Index', 601,
 }, nil, 1701025316)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_2",
+	'Index', 1361,
+}, nil, 1712046880)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -155,11 +1410,112 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2007,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_110",
+	'Index', 3461,
+}, nil, 1713277742)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3889,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_40",
+	'Index', 1643,
+}, nil, 1716691542)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2516,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_88",
+	'Index', 3231,
+}, nil, 1717143334)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2007,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_109",
+	'Index', 382,
+}, nil, 1720503407)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 117,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_137",
+	'Index', 3381,
+}, nil, 1723995743)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 490,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_101",
+	'Index', 1839,
+}, nil, 1724980931)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 2817,
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_6",
 	'Index', 2803,
 }, nil, 1726649236)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_5",
+	'Index', 1134,
+}, nil, 1729161781)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1783,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_24",
+	'Index', 597,
+}, nil, 1731548379)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2032,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_142",
+	'Index', 2935,
+}, nil, 1741885874)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2832,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_155",
+	'Index', 513,
+}, nil, 1742168350)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_19",
+	'Index', 656,
+}, nil, 1743599754)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_103",
+	'Index', 2640,
+}, nil, 1748962271)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2411,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_31",
+	'Index', 2287,
+}, nil, 1751772529)
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -171,6 +1527,183 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2013,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_61",
+	'Index', 1675,
+}, nil, 1752697898)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_13",
+	'Index', 2432,
+}, nil, 1754402869)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 656,
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_18",
+	'Index', 3452,
+}, nil, 1755597085)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_89",
+	'Index', 163,
+}, nil, 1757774429)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1093,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_167",
+	'Index', 3812,
+}, nil, 1761161425)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_01",
+	'Index', 4017,
+}, nil, 1761830034)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3625,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_188",
+	'Index', 3155,
+}, nil, 1772994221)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1093,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_165",
+	'Index', 1912,
+}, nil, 1775059625)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_15",
+	'Index', 1620,
+}, nil, 1785600641)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 589,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_56",
+	'Index', 2559,
+}, nil, 1795413274)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4010,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_94",
+	'Index', 1353,
+}, nil, 1801787920)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_10",
+	'Index', 449,
+}, nil, 1805559806)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2195,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_179",
+	'Index', 1707,
+}, nil, 1820109512)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3752,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_125",
+	'Index', 2195,
+}, nil, 1821991343)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2516,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_87",
+	'Index', 3077,
+}, nil, 1831020243)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1609,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_172",
+	'Index', 1251,
+}, nil, 1832561951)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Edge_7",
+	'Index', 1032,
+}, nil, 1833727757)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 472,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_115",
+	'Index', 2573,
+}, nil, 1839640554)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_104",
+	'Index', 472,
+}, nil, 1840815948)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 730,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_164",
+	'Index', 637,
+}, nil, 1848757892)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3079,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_169",
+	'Index', 3882,
+}, nil, 1849688762)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3628,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_152",
+	'Index', 2005,
+}, nil, 1858720306)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1609,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_173",
+	'Index', 3115,
+}, nil, 1862058618)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 78,
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_14",
@@ -179,12 +1712,93 @@ PlaceObj('Collection', {
 PlaceObj('Collection', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 117,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_136",
+	'Index', 3845,
+}, nil, 1863035876)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1590,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_83",
+	'Index', 403,
+}, nil, 1863202819)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1475,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_138",
+	'Index', 683,
+}, nil, 1867787461)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3752,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_123",
+	'Index', 1609,
+}, nil, 1868510054)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'Name', "col_Mine_WoodenBeam_Vertical_2",
+	'Index', 2623,
+}, nil, 1874482412)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 730,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_162",
+	'Index', 2987,
+}, nil, 1881991000)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3771,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_192",
+	'Index', 743,
+}, nil, 1888541735)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1783,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_26",
+	'Index', 136,
+}, nil, 1889628063)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
 	'CollectionIndex', 1832,
 	'AllowedMask', 4294966497,
 	'Name', "col_WaterPlaneWaves_20",
 	'Index', 989,
 }, nil, 1898991436)
+PlaceObj('Collection', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2607,
+	'AllowedMask', 4294966497,
+	'Name', "col_WaterPlaneWaves_157",
+	'Index', 3056,
+}, nil, 1899542822)
 SetNextSyncHandle(2000000001)
+PlaceObj('GridMarker', {
+	'Pos', point(96600, 155400),
+	'Groups', {
+		"West",
+	},
+	'AllowedMask', 4294966497,
+	'Type', "Entrance",
+	'AreaWidth', 5,
+	'AreaHeight', 5,
+}, nil, 1783314148)
 PlaceObj('ExitZoneInteractable', {
 	'Pos', point(96843, 155365, 6950),
 	'Groups', {
@@ -192,13 +1806,16 @@ PlaceObj('ExitZoneInteractable', {
 	},
 	'AllowedMask', 4294966497,
 }, nil, 1496472809)
-PlaceObj('ExitZoneInteractable', {
-	'Pos', point(124282, 208290, 6946),
+PlaceObj('GridMarker', {
+	'Pos', point(160200, 106200),
 	'Groups', {
-		"South",
+		"North",
 	},
 	'AllowedMask', 4294966497,
-}, nil, 1175658043)
+	'Type', "Entrance",
+	'AreaWidth', 5,
+	'AreaHeight', 5,
+}, nil, 1104589172)
 PlaceObj('ExitZoneInteractable', {
 	'Pos', point(160629, 106511, 6948),
 	'Groups', {
@@ -1226,13 +2843,6 @@ PlaceObj('TropicalFillerPlants_08', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 0,
 }, nil, 1472475234)
-PlaceObj('TropicalPlant_01_Tree_02', {
-	'Pos', point(60835, 200128, 6950),
-	'Scale', 214,
-	'Saturation', 0,
-	'Gamma', RGBA(0, 0, 128, 255),
-	'AllowedMask', 4294967279,
-}, nil, 1545483378)
 PlaceObj('TropicalFillerPlants_02', {
 	'Pos', point(60863, 202126, 6950),
 	'Scale', 164,
@@ -1261,13 +2871,6 @@ PlaceObj('TropicalFillerPlants_04', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 0,
 }, nil, 1424112655)
-PlaceObj('TropicalPlant_01_Tree_01', {
-	'Pos', point(63533, 204434, 6950),
-	'Scale', 209,
-	'Saturation', 0,
-	'Gamma', RGBA(0, 0, 128, 255),
-	'AllowedMask', 4294967279,
-}, nil, 1019639449)
 PlaceObj('TropicalFillerPlants_08', {
 	'Pos', point(65107, 204310, 6950),
 	'Scale', 148,
@@ -2184,13 +3787,6 @@ PlaceObj('TropicalPlant_01_Tree_01', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 4294967279,
 }, nil, 1850073087)
-PlaceObj('TropicalFillerPlants_06', {
-	'Pos', point(88685, 171121, 6950),
-	'Scale', 207,
-	'Saturation', 0,
-	'Gamma', RGBA(0, 0, 128, 255),
-	'AllowedMask', 0,
-}, nil, 1125335271)
 PlaceObj('TropicalFillerPlants_08', {
 	'Pos', point(82198, 173385, 6950),
 	'Scale', 71,
@@ -2463,31 +4059,58 @@ PlaceObj('Mine_WoodenBeam_Vertical_05', {
 	'EditableColor1', RGBA(79, 71, 67, 255),
 	'EditableColor2', RGBA(79, 63, 50, 255),
 	'EditableColor3', RGBA(79, 63, 50, 255),
-	'Pos', point(121842, 148371),
+	'Pos', point(122530, 150083, 7055),
+	'Angle', 12603,
+	'Axis', point(-1099, -2790, 2790),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 782,
 }, nil, 1873235732)
-PlaceObj('Mine_WoodenBeam_Vertical_01', {
-	'ColorizationPalette', "",
-	'EditableColor1', RGBA(79, 71, 67, 255),
-	'EditableColor2', RGBA(79, 63, 50, 255),
-	'EditableColor3', RGBA(79, 63, 50, 255),
-	'Pos', point(122066, 149136),
-	'Saturation', 0,
-	'Gamma', RGBA(0, 0, 128, 255),
-	'AllowedMask', 782,
-}, nil, 1024703383)
 PlaceObj('Mine_WoodenBeam_Vertical_03', {
 	'ColorizationPalette', "",
 	'EditableColor1', RGBA(79, 71, 67, 255),
 	'EditableColor2', RGBA(79, 63, 50, 255),
 	'EditableColor3', RGBA(79, 63, 50, 255),
-	'Pos', point(122249, 151521),
+	'Pos', point(122339, 151504, 7000),
+	'Angle', 21136,
+	'Axis', point(4096, 0, 0),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 782,
 }, nil, 1803698092)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(122521, 150848, 7074),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1024703383)
+PlaceObj('Mine_WoodenBeam_Assembly_05', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(120614, 162738, 6942),
+	'Angle', 11334,
+	'Axis', point(656, -97, 4041),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1467337009)
+PlaceObj('Mine_WoodenBeam_Assembly_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(123316, 156793, 6822),
+	'Scale', 157,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1061750059)
 PlaceObj('TropicalFillerPlants_03', {
 	'Pos', point(128842, 167276, 6670),
 	'Scale', 157,
@@ -2502,6 +4125,955 @@ PlaceObj('TropicalFillerPlants_04', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 0,
 }, nil, 1337047269)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 176400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1072752873)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 176400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1234471773)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 176400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1723660282)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 176400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1168451364)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 176400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1428889107)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 177000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1209315370)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 177000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1018245430)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 177000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1474043852)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 177000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1559158583)
+PlaceObj('WallSlab', {
+	'Pos', point(127800, 176400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1024641506)
+PlaceObj('WallSlab', {
+	'Pos', point(127800, 176400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1651530822)
+PlaceObj('WallSlab', {
+	'Pos', point(127800, 176400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1239123543)
+PlaceObj('WallSlab', {
+	'Pos', point(127800, 176400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1811420374)
+PlaceObj('FloorSlab', {
+	'Pos', point(127800, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1074164618)
+PlaceObj('WallSlab', {
+	'Pos', point(129000, 176400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1245758039)
+PlaceObj('WallSlab', {
+	'Pos', point(129000, 176400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1766756313)
+PlaceObj('WallSlab', {
+	'Pos', point(129000, 176400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1088165283)
+PlaceObj('WallSlab', {
+	'Pos', point(129000, 176400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1483063929)
+PlaceObj('FloorSlab', {
+	'Pos', point(129000, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1640067223)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 178200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1137033939)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 178200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1639343240)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 178200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1840331489)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 178200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1617028903)
+PlaceObj('FloorSlab', {
+	'Pos', point(127800, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1843218923)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 179400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1759319509)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 179400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1519680610)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 179400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1029401742)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 179400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1235341899)
+PlaceObj('FloorSlab', {
+	'Pos', point(127800, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1688783946)
+PlaceObj('FloorSlab', {
+	'Pos', point(129000, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1566964713)
+PlaceObj('FloorSlab', {
+	'Pos', point(129000, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1784855414)
+PlaceObj('WallSlab', {
+	'Pos', point(130200, 176400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1562146868)
+PlaceObj('WallSlab', {
+	'Pos', point(130200, 176400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1159426288)
+PlaceObj('WallSlab', {
+	'Pos', point(130200, 176400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1876354476)
+PlaceObj('WallSlab', {
+	'Pos', point(130200, 176400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1100638949)
+PlaceObj('FloorSlab', {
+	'Pos', point(130200, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1328284999)
+PlaceObj('Room', {
+	'AllowedMask', 4294966497,
+	'box', box(127200, 176400, 7000, 132000, 183600, 9800),
+	'seed', 1345802767171604,
+	'position', point(127200, 176400, 7000),
+	'size', point(4, 6, 4),
+	'override_terrain_z', 6826,
+	'name', "Room 1297083488 copy12",
+	'wall_mat', "Wood",
+	'outer_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'inner_wall_mat', "Wood",
+	'inner_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'floor_mat', "WoodScaff",
+	'floor_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'spawned_floors', {o(1074164618),o(1843218923),o(1688783946),o(1632761064),o(1384669577),o(1784542441),o(1640067223),o(1566964713),o(1784855414),o(1357095741),o(1048454434),o(1313527124),o(1328284999),o(1385326112),o(1457637681),o(1535720858),o(1486320945),o(1121900865),o(1222208479),o(1475840895),o(1856359382),o(1797190959),o(1074468145),o(1033835998),},
+	'spawned_walls', {
+        East = {o(1490973610),o(1754956567),o(1870580407),o(1011005727),o(1172439743),o(1652826643),o(1010826201),o(1496807484),o(1602513989),o(1886986890),o(1564951228),o(1101344773),o(1658977789),o(1663009802),o(1594915976),o(1419010540),o(1821976307),o(1683493353),o(1228532814),o(1362534086),o(1374157634),o(1138864792),o(1368287992),o(1206944401),},
+        North = {o(1024641506),o(1651530822),o(1239123543),o(1811420374),o(1245758039),o(1766756313),o(1088165283),o(1483063929),o(1562146868),o(1159426288),o(1876354476),o(1100638949),o(1815144353),o(1316779708),o(1615069472),o(1295367707),},
+        South = {o(1052723196),o(1055889008),o(1326342615),o(1207821336),o(1394716396),o(1136218821),o(1657033027),o(1885094545),o(1505231917),o(1289874732),o(1545873953),o(1438949522),o(1434472173),o(1158986138),o(1602094454),o(1882347891),},
+        West = {o(1209315370),o(1018245430),o(1474043852),o(1559158583),o(1137033939),o(1639343240),o(1840331489),o(1617028903),o(1759319509),o(1519680610),o(1029401742),o(1235341899),o(1490977110),o(1459040803),o(1368750202),o(1353295899),o(1292022850),o(1207470734),o(1178643638),o(1016549929),o(1713146355),o(1621635663),o(1337315003),o(1330318670),},},
+	'spawned_corners', {
+        East = {o(1601628941),o(1520890337),o(1570514832),o(1455496852),o(1115732155),},
+        North = {o(1072752873),o(1234471773),o(1723660282),o(1168451364),o(1428889107),},
+        South = {o(1352766725),o(1075477709),o(1555295664),o(1203920338),o(1711776978),},
+        West = {o(1037830457),o(1236050708),o(1803324947),o(1010980494),o(1144448027),},},
+}, nil, 1758046941)
+PlaceObj('FloorSlab', {
+	'Pos', point(130200, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1385326112)
+PlaceObj('FloorSlab', {
+	'Pos', point(130200, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1457637681)
+PlaceObj('MilitaryCamp_Toilet', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(69, 58, 39, 255),
+	'EditableRoughness1', 81,
+	'EditableMetallic1', -66,
+	'EditableColor2', RGBA(48, 25, 14, 255),
+	'EditableRoughness2', 61,
+	'EditableMetallic2', 19,
+	'Pos', point(118200, 190200),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1114511018)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 180600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1490977110)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 180600, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1459040803)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 180600, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1368750202)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 180600, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1353295899)
+PlaceObj('FloorSlab', {
+	'Pos', point(127800, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1632761064)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 181800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1292022850)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 181800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1207470734)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 181800, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1178643638)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 181800, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1016549929)
+PlaceObj('FloorSlab', {
+	'Pos', point(127800, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1384669577)
+PlaceObj('FloorSlab', {
+	'Pos', point(129000, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1357095741)
+PlaceObj('FloorSlab', {
+	'Pos', point(129000, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1048454434)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 183000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1713146355)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 183000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1621635663)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 183000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1337315003)
+PlaceObj('WallSlab', {
+	'Pos', point(127200, 183000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1330318670)
+PlaceObj('FloorSlab', {
+	'Pos', point(127800, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1784542441)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 183600, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1037830457)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 183600, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1236050708)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 183600, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1803324947)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 183600, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1010980494)
+PlaceObj('RoomCorner', {
+	'Pos', point(127200, 183600, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1144448027)
+PlaceObj('WallSlab', {
+	'Pos', point(127800, 183600, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1052723196)
+PlaceObj('WallSlab', {
+	'Pos', point(127800, 183600, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1055889008)
+PlaceObj('WallSlab', {
+	'Pos', point(127800, 183600, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1326342615)
+PlaceObj('WallSlab', {
+	'Pos', point(127800, 183600, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1207821336)
+PlaceObj('FloorSlab', {
+	'Pos', point(129000, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 7,
+	'material', "WoodScaff",
+}, nil, 1313527124)
+PlaceObj('WallSlab', {
+	'Pos', point(129000, 183600, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1394716396)
+PlaceObj('WallSlab', {
+	'Pos', point(129000, 183600, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1136218821)
+PlaceObj('WallSlab', {
+	'Pos', point(129000, 183600, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1657033027)
+PlaceObj('WallSlab', {
+	'Pos', point(129000, 183600, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1885094545)
+PlaceObj('FloorSlab', {
+	'Pos', point(130200, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1535720858)
+PlaceObj('FloorSlab', {
+	'Pos', point(130200, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1486320945)
+PlaceObj('FloorSlab', {
+	'Pos', point(130200, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1121900865)
+PlaceObj('WallSlab', {
+	'Pos', point(130200, 183600, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1505231917)
+PlaceObj('WallSlab', {
+	'Pos', point(130200, 183600, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1289874732)
+PlaceObj('WallSlab', {
+	'Pos', point(130200, 183600, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1545873953)
+PlaceObj('WallSlab', {
+	'Pos', point(130200, 183600, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1438949522)
 PlaceObj('TropicalPlant_01_Tree_02', {
 	'Pos', point(67725, 199962, 6950),
 	'Scale', 116,
@@ -2530,13 +5102,6 @@ PlaceObj('TropicalFillerPlants_08', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 0,
 }, nil, 1790479221)
-PlaceObj('TropicalPlant_01_Tree_01', {
-	'Pos', point(67992, 201984, 6950),
-	'Scale', 214,
-	'Saturation', 0,
-	'Gamma', RGBA(0, 0, 128, 255),
-	'AllowedMask', 4294967279,
-}, nil, 1324289880)
 PlaceObj('TropicalFillerPlants_06', {
 	'Pos', point(71580, 198583, 6950),
 	'Scale', 183,
@@ -2551,13 +5116,6 @@ PlaceObj('TropicalFillerPlants_06', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 0,
 }, nil, 1063640596)
-PlaceObj('TropicalPlant_01_Tree_02', {
-	'Pos', point(72254, 200343, 6950),
-	'Scale', 141,
-	'Saturation', 0,
-	'Gamma', RGBA(0, 0, 128, 255),
-	'AllowedMask', 4294967279,
-}, nil, 1872603177)
 PlaceObj('TropicalPlant_01_Tree_02', {
 	'Pos', point(69701, 202461, 6950),
 	'Scale', 176,
@@ -2586,13 +5144,6 @@ PlaceObj('TropicalFillerPlants_06', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 0,
 }, nil, 1234812925)
-PlaceObj('TropicalPlant_01_Tree_02', {
-	'Pos', point(69560, 206287, 6950),
-	'Scale', 212,
-	'Saturation', 0,
-	'Gamma', RGBA(0, 0, 128, 255),
-	'AllowedMask', 4294967279,
-}, nil, 1709863335)
 PlaceObj('TropicalPlant_01_Tree_01', {
 	'Pos', point(75857, 197888, 6950),
 	'Scale', 87,
@@ -2663,6 +5214,742 @@ PlaceObj('TropicalFillerPlants_03', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 0,
 }, nil, 1480876713)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(110002, 204760, 6944),
+	'Angle', 19800,
+	'Scale', 73,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1383193633)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(111768, 203627, 6944),
+	'Angle', 19800,
+	'Scale', 107,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1806674013)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(114545, 204467, 6944),
+	'Angle', 19800,
+	'Scale', 168,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1060681626)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(108000, 208450, 6944),
+	'Angle', 19800,
+	'Scale', 171,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1599444552)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(108557, 206206, 6944),
+	'Angle', 19800,
+	'Scale', 99,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1214449312)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(109535, 207483, 6944),
+	'Angle', 19800,
+	'Scale', 104,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1117501415)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(109094, 210839, 6944),
+	'Angle', 19800,
+	'Scale', 158,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1322037189)
+PlaceObj('TropicalFillerPlants_05', {
+	'Pos', point(109487, 212879, 6944),
+	'Angle', 19800,
+	'Scale', 162,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1161412742)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(111567, 206730, 6944),
+	'Angle', 19800,
+	'Scale', 63,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1091784344)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(112304, 208311, 6944),
+	'Angle', 19800,
+	'Scale', 182,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1047224781)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(112664, 205450, 6944),
+	'Angle', 19800,
+	'Scale', 182,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1537456997)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(114251, 207847, 6944),
+	'Angle', 19800,
+	'Scale', 159,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1149030533)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(110946, 209589, 6944),
+	'Angle', 19800,
+	'Scale', 172,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1448665133)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(111566, 210989, 6944),
+	'Angle', 19800,
+	'Scale', 92,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1457444515)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(111581, 215930, 6944),
+	'Angle', 19800,
+	'Scale', 111,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1197360722)
+PlaceObj('TropicalFillerPlants_03', {
+	'Pos', point(113675, 214821, 6944),
+	'Angle', 19800,
+	'Scale', 114,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1572100354)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(114568, 216609, 6944),
+	'Angle', 19800,
+	'Scale', 94,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1483182195)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(117360, 200292, 6944),
+	'Angle', 19800,
+	'Scale', 199,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1204945555)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(115651, 201591, 6944),
+	'Angle', 19800,
+	'Scale', 117,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1677612248)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(118464, 201947, 6944),
+	'Angle', 19800,
+	'Scale', 117,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1815023595)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(116978, 202956, 6944),
+	'Angle', 19800,
+	'Scale', 121,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1803447805)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(118840, 199213, 6944),
+	'Angle', 19800,
+	'Scale', 66,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1506244872)
+PlaceObj('TropicalFillerPlants_05', {
+	'Pos', point(119705, 204447, 6944),
+	'Angle', 19800,
+	'Scale', 158,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1000403903)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(121118, 203009, 6944),
+	'Angle', 19800,
+	'Scale', 216,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1844145383)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(117134, 208334, 6944),
+	'Angle', 19800,
+	'Scale', 172,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1515217943)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(115396, 209359, 6944),
+	'Angle', 19800,
+	'Scale', 182,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1411558701)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(116257, 210996, 6944),
+	'Angle', 19800,
+	'Scale', 85,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1318163972)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(119130, 206535, 6944),
+	'Angle', 19800,
+	'Scale', 82,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1240022201)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(119722, 208500, 6944),
+	'Angle', 19800,
+	'Scale', 82,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1143540000)
+PlaceObj('TropicalFillerPlants_03', {
+	'Pos', point(120892, 205428, 6944),
+	'Angle', 19800,
+	'Scale', 207,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1010952739)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(121309, 207393, 6944),
+	'Angle', 19800,
+	'Scale', 217,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1544343846)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(120154, 212973, 6944),
+	'Angle', 19800,
+	'Scale', 104,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1821151583)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(121242, 210690, 6944),
+	'Angle', 19800,
+	'Scale', 172,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1458530433)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(122112, 209371, 6944),
+	'Angle', 19800,
+	'Scale', 94,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1556941648)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(122403, 212430, 6944),
+	'Angle', 19800,
+	'Scale', 110,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1347299333)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(123133, 206622, 6944),
+	'Angle', 19800,
+	'Scale', 113,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1890316310)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(125554, 209914, 6944),
+	'Angle', 19800,
+	'Scale', 216,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1789038603)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(126661, 212659, 6944),
+	'Angle', 19800,
+	'Scale', 80,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1165541215)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(115639, 213819, 6944),
+	'Angle', 19800,
+	'Scale', 79,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1739569649)
+PlaceObj('TropicalFillerPlants_03', {
+	'Pos', point(116271, 215497, 6944),
+	'Angle', 19800,
+	'Scale', 120,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1640816638)
+PlaceObj('TropicalFillerPlants_05', {
+	'Pos', point(118555, 214698, 6944),
+	'Angle', 19800,
+	'Scale', 133,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1392025070)
+PlaceObj('TropicalFillerPlants_03', {
+	'Pos', point(117794, 217408, 6944),
+	'Angle', 19800,
+	'Scale', 96,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1006227779)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(118714, 219191, 6944),
+	'Angle', 19800,
+	'Scale', 75,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1001738331)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(119329, 216729, 6944),
+	'Angle', 19800,
+	'Scale', 120,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1207832835)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(121567, 215051, 6944),
+	'Angle', 19800,
+	'Scale', 75,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1770188753)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(119986, 220841, 6944),
+	'Angle', 19800,
+	'Scale', 151,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1308781439)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(122035, 217563, 6944),
+	'Angle', 19800,
+	'Scale', 66,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1274383706)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(121304, 220356, 6944),
+	'Angle', 19800,
+	'Scale', 183,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1513816199)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(115272, 221339, 6944),
+	'Angle', 19800,
+	'Scale', 72,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1293198877)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(116042, 223103, 6944),
+	'Angle', 19800,
+	'Scale', 65,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1655043144)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(118195, 222411, 6944),
+	'Angle', 19800,
+	'Scale', 102,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1510267140)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(117449, 225022, 6944),
+	'Angle', 19800,
+	'Scale', 93,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1722869845)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(121042, 222746, 6944),
+	'Angle', 19800,
+	'Scale', 93,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1254576290)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(122868, 221703, 6944),
+	'Angle', 19800,
+	'Scale', 66,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1226768614)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(119899, 225861, 6944),
+	'Angle', 19800,
+	'Scale', 128,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1008917916)
+PlaceObj('TropicalFillerPlants_05', {
+	'Pos', point(123448, 213917, 6944),
+	'Angle', 19800,
+	'Scale', 90,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1548981332)
+PlaceObj('TropicalFillerPlants_03', {
+	'Pos', point(124390, 216049, 6944),
+	'Angle', 19800,
+	'Scale', 90,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1880500310)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(125557, 214825, 6944),
+	'Angle', 19800,
+	'Scale', 209,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1061688592)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(123447, 218956, 6944),
+	'Angle', 19800,
+	'Scale', 73,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1648291551)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(124661, 220662, 6944),
+	'Angle', 19800,
+	'Scale', 148,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1625811768)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(125526, 218088, 6944),
+	'Angle', 19800,
+	'Scale', 186,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1607604054)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(125828, 219713, 6944),
+	'Angle', 19800,
+	'Scale', 203,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1648377452)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(127675, 213450, 6944),
+	'Angle', 19800,
+	'Scale', 124,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1733430799)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(127187, 216642, 6944),
+	'Angle', 19800,
+	'Scale', 103,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1764626589)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(127687, 218503, 6944),
+	'Angle', 19800,
+	'Scale', 209,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1021172053)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(127393, 221123, 6944),
+	'Angle', 19800,
+	'Scale', 193,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1759367629)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(130626, 218992, 6944),
+	'Angle', 19800,
+	'Scale', 134,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1250269506)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(129060, 220663, 6944),
+	'Angle', 19800,
+	'Scale', 94,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1433701270)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(124095, 223986, 6944),
+	'Angle', 19800,
+	'Scale', 113,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1732934898)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(124142, 225180, 6944),
+	'Angle', 19800,
+	'Scale', 127,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1454445555)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(126934, 224675, 6944),
+	'Angle', 19800,
+	'Scale', 217,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1052770889)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(123206, 226679, 6944),
+	'Angle', 19800,
+	'Scale', 185,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1898243067)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(123554, 228384, 6944),
+	'Angle', 19800,
+	'Scale', 90,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1597904692)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(125363, 227028, 6944),
+	'Angle', 19800,
+	'Scale', 71,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1573644483)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(126935, 226317, 6944),
+	'Angle', 19800,
+	'Scale', 137,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1706685383)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(126182, 228906, 6944),
+	'Angle', 19800,
+	'Scale', 68,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1087261641)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(128022, 223784, 6944),
+	'Angle', 19800,
+	'Scale', 102,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1551265239)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(130890, 228836, 6944),
+	'Angle', 19800,
+	'Scale', 162,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1311454245)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(123647, 233032, 6944),
+	'Angle', 19800,
+	'Scale', 214,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1170918521)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(124671, 234749, 6944),
+	'Angle', 19800,
+	'Scale', 164,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1284733372)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(126441, 233853, 6944),
+	'Angle', 19800,
+	'Scale', 103,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1310410800)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(126384, 236276, 6944),
+	'Angle', 19800,
+	'Scale', 65,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1156103160)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(129531, 229444, 6944),
+	'Angle', 19800,
+	'Scale', 116,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1544883035)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(130774, 231061, 6944),
+	'Angle', 19800,
+	'Scale', 214,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1403770368)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(129266, 232381, 6944),
+	'Angle', 19800,
+	'Scale', 137,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1502119402)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(128137, 235413, 6944),
+	'Angle', 19800,
+	'Scale', 209,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1724348515)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(129438, 234518, 6944),
+	'Angle', 19800,
+	'Scale', 148,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1702890950)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(129418, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1813706627)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(119340, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1401451379)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(119340, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1086503768)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(129356, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1831708176)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(129356, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1884060510)
 PlaceObj('WaterPlaneWaves', {
 	'Pos', point(138748, 1225, 5409),
 	'Saturation', 0,
@@ -5904,6 +9191,34 @@ PlaceObj('RoomCorner', {
 	'material', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1718846547)
+PlaceObj('MilitaryCamp_Toilet', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(22, 66, 8, 255),
+	'EditableRoughness1', 105,
+	'EditableMetallic1', -84,
+	'EditableColor2', RGBA(48, 25, 14, 255),
+	'EditableRoughness2', 53,
+	'EditableMetallic2', 28,
+	'Pos', point(145800, 123000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1559703549)
+PlaceObj('MilitaryCamp_Toilet_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(52, 77, 53, 255),
+	'EditableRoughness1', 105,
+	'EditableMetallic1', -84,
+	'EditableColor2', RGBA(48, 25, 14, 255),
+	'EditableRoughness2', 53,
+	'EditableMetallic2', 28,
+	'Pos', point(145800, 124200),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1142905815)
 PlaceObj('RoomCorner', {
 	'Pos', point(146400, 129600, 9100),
 	'Angle', 10800,
@@ -6466,6 +9781,24 @@ PlaceObj('WaterPlaneWaves', {
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1342231894)
 PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3519,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1513897578)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2017,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1304244009)
+PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 21204, 5409),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -6484,6 +9817,96 @@ PlaceObj('WaterPlaneWaves', {
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1280428780)
 PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2017,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1338279317)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1451,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1423356815)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3519,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1394836880)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2017,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1381837165)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 485,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1231009897)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1915,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1770762925)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2017,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1510260493)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1451,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1252596690)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1915,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1369516542)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2291,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1272880434)
+PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 41162, 5409),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -6492,6 +9915,15 @@ PlaceObj('WaterPlaneWaves', {
 	'Passability', 0,
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1534167141)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1451,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1500516380)
 PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 51117, 5409),
 	'Saturation', 0,
@@ -6511,6 +9943,267 @@ PlaceObj('WaterPlaneWaves', {
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1310283825)
 PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3987,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1020653240)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3987,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1622293252)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1451,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1839510048)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2291,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1818608934)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3987,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1147632893)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3987,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1230812894)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1495,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1516663707)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1495,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1645028790)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 485,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1082237154)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1915,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1253038226)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1915,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1451066403)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2291,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1260387698)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1598,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1143795115)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1675,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1793653074)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1598,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1510370069)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1675,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1328403350)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1675,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1496054911)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2962,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1809292943)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1675,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1535961431)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2962,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1735154349)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2291,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1574835779)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1495,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1588943933)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1495,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1261185991)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2962,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1899455142)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2962,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1402025529)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3266,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1875790926)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3266,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1659742965)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3266,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1506006256)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3266,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1112015292)
+PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 71096, 5409),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -6529,6 +10222,24 @@ PlaceObj('WaterPlaneWaves', {
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1304192824)
 PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2287,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1474791228)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2287,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1803017322)
+PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 91054, 5409),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -6537,6 +10248,69 @@ PlaceObj('WaterPlaneWaves', {
 	'Passability', 0,
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1803446455)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2850,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1273775430)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2287,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1682154071)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2287,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1583601312)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 928,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1026589498)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 928,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1366277959)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2850,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1404542548)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2502,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1294031954)
 PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 101054, 5409),
 	'Saturation', 0,
@@ -6556,6 +10330,24 @@ PlaceObj('WaterPlaneWaves', {
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1502717035)
 PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2850,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1637398761)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3837,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1748611350)
+PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 120986, 5409),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -6573,6 +10365,285 @@ PlaceObj('WaterPlaneWaves', {
 	'Passability', 0,
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1552239422)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3837,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1480912556)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3185,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1305193971)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2850,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1824276765)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3837,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1851365402)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2502,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1704266566)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 128,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1219927186)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3837,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1118623586)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3185,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1078493282)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 128,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1796686250)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1653,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1614003867)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 928,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1843376500)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 928,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1853512176)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2502,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1839462561)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3307,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1326770579)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3307,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1828395478)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3307,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1301968116)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3307,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1114571491)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 402,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1007979424)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 402,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1010032805)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2502,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1157599409)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 128,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1403198259)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 128,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1496151388)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1653,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1170537021)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 402,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1269516330)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2559,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1118375790)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 402,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1459909000)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2559,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1765559141)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2559,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1082080671)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 950,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1786817474)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2559,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1741100357)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 950,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1320356719)
 PlaceObj('WallSlab', {
 	'Pos', point(146400, 131400, 9100),
 	'Angle', 10800,
@@ -6986,6 +11057,16 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1528650453)
+PlaceObj('TropicalPlant_Dead_03', {
+	'Pos', point(141528, 141642, 7998),
+	'Angle', 20618,
+	'Scale', 131,
+	'Axis', point(2108, -653, 3451),
+	'ColorModifier', RGBA(69, 58, 39, 255),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1648748943)
 PlaceObj('FloorSlab', {
 	'Pos', point(148200, 131400, 9100),
 	'Saturation', 0,
@@ -7616,16 +11697,3684 @@ PlaceObj('Mine_WoodenBeam_Assembly_05', {
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 782,
 }, nil, 1857903568)
-PlaceObj('Mine_WoodenBeam_Assembly_06', {
-	'ColorizationPalette', "",
-	'EditableColor1', RGBA(79, 71, 67, 255),
-	'EditableColor2', RGBA(79, 63, 50, 255),
-	'EditableColor3', RGBA(79, 63, 50, 255),
-	'Pos', point(151781, 148216, 9033),
+PlaceObj('World_HangingDeadTree', {
+	'Pos', point(133858, 167499),
+	'ColorModifier', RGBA(52, 45, 41, 255),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'AllowedMask', 782,
-}, nil, 1544771873)
+}, nil, 1503653510)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 175200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1812392766)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 175200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1421298959)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 175200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1673751821)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 175200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1223917417)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 175200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1489038742)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 175800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1324901838)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 175800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1600021525)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 175800, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1871276602)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 175800, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1771329779)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 175200, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1663502223)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 175200, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1882698648)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 175200, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1006115067)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 175200, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1059667686)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 175800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1147195470)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 175200, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1843659380)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 175200, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1217910105)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 175200, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1163093992)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 175200, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1697612546)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 175800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1381967452)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 175200, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1810531471)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 175200, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1165372545)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 175200, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1885846583)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 175200, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1204056898)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 175800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1291628207)
+PlaceObj('WallSlab', {
+	'Pos', point(131400, 176400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1815144353)
+PlaceObj('WallSlab', {
+	'Pos', point(131400, 176400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1316779708)
+PlaceObj('WallSlab', {
+	'Pos', point(131400, 176400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1615069472)
+PlaceObj('WallSlab', {
+	'Pos', point(131400, 176400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1295367707)
+PlaceObj('FloorSlab', {
+	'Pos', point(131400, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1222208479)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 176400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1601628941)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 176400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1520890337)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 176400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1570514832)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 176400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1115732155)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 176400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1455496852)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1490973610)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 177000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1496021609)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 177000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1301080623)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 177000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1754956567)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 177000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1317984972)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 177000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1870580407)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 177000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1011005727)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 177000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1804167436)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1062524907)
+PlaceObj('FloorSlab', {
+	'Pos', point(131400, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1475840895)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 178200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1131976509)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1172439743)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 178200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1123354816)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 178200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1652826643)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 178200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1010826201)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 178200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1245340373)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 178200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1150884852)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 178200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1496807484)
+PlaceObj('FloorSlab', {
+	'Pos', point(131400, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1856359382)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1602513989)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 179400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1694348192)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 179400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1041339064)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 179400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1886986890)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 179400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1564951228)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 179400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1665345372)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 179400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1101344773)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 179400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1461964235)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1381270196)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1726782850)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1320202103)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1515175807)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1424468100)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1812194850)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1068888550)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1488345393)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1741517114)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 180000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1803924030)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1488982228)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1580474394)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 180000, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1418462640)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 180000, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1552415487)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 180000, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1208041744)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 180000, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1298920593)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 180000, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1279418955)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 180000, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1324615016)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 180000, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1189239136)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 180000, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1346396820)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1844129540)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1059279071)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1203829369)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1746213940)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 180000, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1625029829)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 180000, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1868271632)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 180000, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1206396692)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 180000, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1634001924)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 180000, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1798806027)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 180000, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1830984219)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 180000, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1450383226)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 180000, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1751947546)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1271836320)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1727141241)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 180000, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1148540872)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 180000, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1607838929)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 180000, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1149213399)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 180000, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1698791868)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 180000, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1867036652)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 180000, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1878178619)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 180000, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1505135187)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 180000, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1775242445)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 175200, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1653188585)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 175200, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1325431714)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 175200, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1212078898)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 175200, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1425231137)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 175800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1335850327)
+PlaceObj('WallSlab', {
+	'Pos', point(137400, 175200, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1764346900)
+PlaceObj('WallSlab', {
+	'Pos', point(137400, 175200, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1189929601)
+PlaceObj('WallSlab', {
+	'Pos', point(137400, 175200, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1280991048)
+PlaceObj('WallSlab', {
+	'Pos', point(137400, 175200, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1301963586)
+PlaceObj('FloorSlab', {
+	'Pos', point(137400, 175800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1310965713)
+PlaceObj('WallSlab', {
+	'Pos', point(138600, 175200, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1688490907)
+PlaceObj('WallSlab', {
+	'Pos', point(138600, 175200, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1402495272)
+PlaceObj('WallSlab', {
+	'Pos', point(138600, 175200, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1443668565)
+PlaceObj('WallSlab', {
+	'Pos', point(138600, 175200, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1293889829)
+PlaceObj('FloorSlab', {
+	'Pos', point(138600, 175800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1258701774)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 175200, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1038959826)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 175200, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1389783515)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 175200, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1795689827)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 175200, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1136816143)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 175200, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1745828214)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 175800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1350526595)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 175800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1349889912)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 175800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1840609859)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 175800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1102113583)
+PlaceObj('Room', {
+	'AllowedMask', 4294966497,
+	'box', box(132000, 175200, 7000, 139200, 180000, 9800),
+	'seed', 1345802767171604,
+	'position', point(132000, 175200, 7000),
+	'size', point(6, 4, 4),
+	'override_terrain_z', 6826,
+	'name', "Room 1297083488 copy6",
+	'wall_mat', "Wood",
+	'outer_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'inner_wall_mat', "Wood",
+	'inner_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'floor_mat', "WoodScaff",
+	'floor_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'spawned_floors', {o(1147195470),o(1062524907),o(1488982228),o(1580474394),o(1381967452),o(1844129540),o(1203829369),o(1746213940),o(1291628207),o(1059279071),o(1271836320),o(1727141241),o(1335850327),o(1529788342),o(1822652673),o(1037792446),o(1310965713),o(1068005407),o(1896778598),o(1530096950),o(1258701774),o(1483524160),o(1682724907),o(1874903184),},
+	'spawned_walls', {
+        East = {o(1350526595),o(1349889912),o(1840609859),o(1102113583),o(1858388721),o(1556564869),o(1745644930),o(1273576777),o(1769809295),o(1890845223),o(1744202355),o(1232736894),o(1131290305),o(1235366114),o(1519093197),o(1674377934),},
+        North = {o(1663502223),o(1882698648),o(1006115067),o(1059667686),o(1843659380),o(1217910105),o(1163093992),o(1697612546),o(1810531471),o(1165372545),o(1885846583),o(1204056898),o(1653188585),o(1325431714),o(1212078898),o(1425231137),o(1764346900),o(1189929601),o(1280991048),o(1301963586),o(1688490907),o(1402495272),o(1443668565),o(1293889829),},
+        South = {o(1418462640),o(1208041744),o(1279418955),o(1346396820),o(1868271632),o(1634001924),o(1830984219),o(1450383226),o(1148540872),o(1149213399),o(1867036652),o(1775242445),o(1148216349),o(1730699085),o(1826739565),o(1699309857),o(1126421808),o(1190300748),o(1486978706),o(1160826481),o(1570810849),o(1399304907),o(1444923657),o(1539541898),},
+        West = {o(1324901838),o(1600021525),o(1871276602),o(1771329779),o(1496021609),o(1301080623),o(1317984972),o(1804167436),o(1131976509),o(1123354816),o(1245340373),o(1150884852),o(1694348192),o(1041339064),o(1665345372),o(1461964235),},},
+	'spawned_corners', {
+        East = {o(1038959826),o(1389783515),o(1795689827),o(1136816143),o(1745828214),},
+        North = {o(1812392766),o(1421298959),o(1673751821),o(1223917417),o(1489038742),},
+        South = {o(1125587475),o(1415234002),o(1173830493),o(1810844674),o(1038572579),},
+        West = {o(1726782850),o(1515175807),o(1812194850),o(1741517114),o(1488345393),},},
+}, nil, 1064556024)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1529788342)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1822652673)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1037792446)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 180000, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1106540837)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 180000, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1148216349)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 180000, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1434248842)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 180000, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1730699085)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 180000, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1546559177)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 180000, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1826739565)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 180000, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1576239324)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 180000, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1699309857)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 180000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1210428881)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 180000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1741669385)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 180000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1102999281)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 180000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1489036616)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 180000, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1603525433)
+PlaceObj('FloorSlab', {
+	'Pos', point(137400, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1068005407)
+PlaceObj('FloorSlab', {
+	'Pos', point(138600, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1483524160)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 177000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1858388721)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 177000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1556564869)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 177000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1745644930)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 177000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1273576777)
+PlaceObj('FloorSlab', {
+	'Pos', point(137400, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1896778598)
+PlaceObj('FloorSlab', {
+	'Pos', point(137400, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1530096950)
+PlaceObj('WallSlab', {
+	'Pos', point(137400, 180000, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1126421808)
+PlaceObj('WallSlab', {
+	'Pos', point(137400, 180000, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1190300748)
+PlaceObj('WallSlab', {
+	'Pos', point(137400, 180000, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1486978706)
+PlaceObj('WallSlab', {
+	'Pos', point(137400, 180000, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1160826481)
+PlaceObj('FloorSlab', {
+	'Pos', point(138600, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1682724907)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 178200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1769809295)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 178200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1890845223)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 178200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1744202355)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 178200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1232736894)
+PlaceObj('FloorSlab', {
+	'Pos', point(138600, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1874903184)
+PlaceObj('WallSlab', {
+	'Pos', point(138600, 180000, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1570810849)
+PlaceObj('WallSlab', {
+	'Pos', point(138600, 180000, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1399304907)
+PlaceObj('WallSlab', {
+	'Pos', point(138600, 180000, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1444923657)
+PlaceObj('WallSlab', {
+	'Pos', point(138600, 180000, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1539541898)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 179400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1131290305)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 179400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1235366114)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 179400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1519093197)
+PlaceObj('WallSlab', {
+	'Pos', point(139200, 179400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1674377934)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 180000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1125587475)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 180000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1415234002)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 180000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1173830493)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 180000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1038572579)
+PlaceObj('RoomCorner', {
+	'Pos', point(139200, 180000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1810844674)
+PlaceObj('FloorSlab', {
+	'Pos', point(131400, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1797190959)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1658977789)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 180600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1698841819)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 180600, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1303629643)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 180600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1663009802)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 180600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1594915976)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 180600, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1625532089)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 180600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1419010540)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 180600, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1436701982)
+PlaceObj('FloorSlab', {
+	'Pos', point(131400, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1074468145)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 181800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1551009548)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1821976307)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 181800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1349763444)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 181800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1683493353)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 181800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1228532814)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 181800, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1415145968)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 181800, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1257630285)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 181800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1362534086)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1153254728)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1130592573)
+PlaceObj('FloorSlab', {
+	'Pos', point(131400, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1033835998)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 183000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1162524004)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1374157634)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 183000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1138864792)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 183000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1222058318)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 183000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1368287992)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 183000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1812738146)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 183000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1206944401)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 183000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1866861055)
+PlaceObj('WallSlab', {
+	'Pos', point(131400, 183600, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1434472173)
+PlaceObj('WallSlab', {
+	'Pos', point(131400, 183600, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1158986138)
+PlaceObj('WallSlab', {
+	'Pos', point(131400, 183600, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1602094454)
+PlaceObj('WallSlab', {
+	'Pos', point(131400, 183600, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1882347891)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 183600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1352766725)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 183600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1075477709)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 183600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1555295664)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 183600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1203920338)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 183600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1711776978)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 184200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1710393981)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 184200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1514427067)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 184200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1331241390)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 184200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1889944298)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1688687530)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1251495900)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1437870024)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1743816957)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1007103959)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1695597165)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1834242461)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1280494371)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1269972829)
+PlaceObj('Room', {
+	'AllowedMask', 4294966497,
+	'box', box(132000, 180000, 7000, 136800, 187200, 9800),
+	'seed', 1345802767171604,
+	'position', point(132000, 180000, 7000),
+	'size', point(4, 6, 4),
+	'override_terrain_z', 6826,
+	'name', "Room 1297083488 copy11",
+	'wall_mat', "Wood",
+	'outer_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'inner_wall_mat', "Wood",
+	'inner_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'floor_mat', "WoodScaff",
+	'floor_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'spawned_floors', {o(1153254728),o(1130592573),o(1688687530),o(1251495900),o(1429219241),o(1411999007),o(1437870024),o(1743816957),o(1834242461),o(1280494371),o(1530853540),o(1163563849),o(1007103959),o(1695597165),o(1269972829),o(1876908535),o(1545481632),o(1466101867),o(1668202080),o(1032015807),o(1895673726),o(1254670919),o(1697467330),o(1772528263),},
+	'spawned_walls', {
+        East = {o(1791249728),o(1733379563),o(1303352593),o(1898880464),o(1574687028),o(1501876418),o(1648401172),o(1397269645),o(1265700488),o(1605590344),o(1174266498),o(1508725324),o(1384422660),o(1361844114),o(1200726512),o(1485600623),o(1430117540),o(1080725918),o(1490424523),o(1429218111),o(1030484790),o(1279508964),o(1499684961),o(1751053284),},
+        North = {o(1552415487),o(1298920593),o(1324615016),o(1189239136),o(1625029829),o(1206396692),o(1798806027),o(1751947546),o(1607838929),o(1698791868),o(1878178619),o(1505135187),o(1106540837),o(1434248842),o(1546559177),o(1576239324),},
+        South = {o(1006228217),o(1621660126),o(1790179316),o(1327249631),o(1431588161),o(1433153266),o(1282695739),o(1090544347),o(1435764826),o(1272162386),o(1746615629),o(1590035157),o(1779619907),o(1464339930),o(1792699985),o(1815523618),},
+        West = {o(1698841819),o(1303629643),o(1625532089),o(1436701982),o(1551009548),o(1349763444),o(1415145968),o(1257630285),o(1162524004),o(1222058318),o(1812738146),o(1866861055),o(1710393981),o(1514427067),o(1331241390),o(1889944298),o(1618507234),o(1664631201),o(1611449753),o(1444133798),o(1247222435),o(1852453250),o(1163207607),o(1664650918),},},
+	'spawned_corners', {
+        East = {o(1210428881),o(1741669385),o(1102999281),o(1489036616),o(1603525433),},
+        North = {o(1381270196),o(1320202103),o(1424468100),o(1803924030),o(1068888550),},
+        South = {o(1058366032),o(1158597813),o(1708822339),o(1809310395),o(1680858581),},
+        West = {o(1777282804),o(1881869416),o(1850437341),o(1650133421),o(1657238021),},},
+}, nil, 1843208595)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1876908535)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 185400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1618507234)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 185400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1664631201)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 185400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1611449753)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 185400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1444133798)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1429219241)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 186600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1247222435)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 186600, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1852453250)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 186600, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1163207607)
+PlaceObj('WallSlab', {
+	'Pos', point(132000, 186600, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1664650918)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1777282804)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1881869416)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1850437341)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1650133421)
+PlaceObj('RoomCorner', {
+	'Pos', point(132000, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1657238021)
+PlaceObj('FloorSlab', {
+	'Pos', point(132600, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1411999007)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1006228217)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1621660126)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1790179316)
+PlaceObj('WallSlab', {
+	'Pos', point(132600, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1327249631)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1530853540)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1545481632)
+PlaceObj('FloorSlab', {
+	'Pos', point(133800, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1163563849)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1431588161)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1433153266)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1282695739)
+PlaceObj('WallSlab', {
+	'Pos', point(133800, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1090544347)
+PlaceObj('FloorSlab', {
+	'Pos', point(135000, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1466101867)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1435764826)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1272162386)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1746615629)
+PlaceObj('WallSlab', {
+	'Pos', point(135000, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1590035157)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1668202080)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 180600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1791249728)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 180600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1733379563)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 180600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1303352593)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 180600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1898880464)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1032015807)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 181800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1574687028)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 181800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1501876418)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 181800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1648401172)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 181800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1397269645)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1895673726)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1265700488)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 183000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1605590344)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 183000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1174266498)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 183000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1508725324)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1254670919)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1384422660)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 184200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1361844114)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 184200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1200726512)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 184200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1485600623)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1697467330)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1430117540)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 185400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1080725918)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 185400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1490424523)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 185400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1429218111)
+PlaceObj('FloorSlab', {
+	'Pos', point(136200, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1772528263)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1779619907)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1464339930)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1792699985)
+PlaceObj('WallSlab', {
+	'Pos', point(136200, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1815523618)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1030484790)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 186600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1279508964)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 186600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1499684961)
+PlaceObj('WallSlab', {
+	'Pos', point(136800, 186600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1751053284)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 187200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1058366032)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 187200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1158597813)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 187200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1708822339)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 187200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1680858581)
+PlaceObj('RoomCorner', {
+	'Pos', point(136800, 187200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1809310395)
+PlaceObj('TropicalPlant_Dead_03', {
+	'Pos', point(143477, 182958, 6722),
+	'Angle', 409,
+	'Axis', point(4096, 0, 0),
+	'ColorModifier', RGBA(69, 58, 39, 255),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1709310644)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(146943, 180417, 6936),
+	'Scale', 203,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1596280638)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(163145, 171227, 6936),
+	'Angle', 1467,
+	'Scale', 207,
+	'Axis', point(-2411, -1175, 3096),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1760239474)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(152388, 186247, 6671),
+	'Angle', 19071,
+	'Scale', 186,
+	'Axis', point(2761, -2115, 2162),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1447058507)
+PlaceObj('TropicalFillerPlants_04', {
+	'Pos', point(152751, 186136, 6670),
+	'Angle', 20230,
+	'Scale', 186,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1261437931)
+PlaceObj('TropicalPlant_01_Tree_01', {
+	'Pos', point(151997, 187479, 6301),
+	'Scale', 168,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1836862966)
+PlaceObj('Cinematic_Map', {
+	'Pos', point(166082, 154110, 7629),
+	'Angle', 14792,
+	'ColorModifier', RGBA(52, 45, 41, 255),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1378510994)
+PlaceObj('World_WoodenBox_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(87, 67, 42, 255),
+	'EditableColor2', RGBA(33, 28, 22, 255),
+	'EditableColor3', RGBA(16, 7, 1, 255),
+	'Pos', point(166072, 154146, 6928),
+	'Angle', 21109,
+	'Scale', 60,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1138233869)
+PlaceObj('Vehicle_PickupTruck', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(28, 30, 21, 255),
+	'EditableColor2', RGBA(88, 61, 35, 255),
+	'EditableColor3', RGBA(64, 56, 46, 255),
+	'Pos', point(168488, 155260, 6846),
+	'Angle', 9900,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1325428688)
+PlaceObj('Shanty_CardboardBox_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(98, 91, 80, 255),
+	'EditableColor3', RGBA(131, 115, 106, 255),
+	'Pos', point(169552, 154750, 7735),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1283129269)
+PlaceObj('Shanty_CardboardBox_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(98, 91, 80, 255),
+	'EditableColor3', RGBA(131, 115, 106, 255),
+	'Pos', point(169954, 155057, 7733),
+	'Angle', 17601,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1713759752)
+PlaceObj('Shanty_CardboardBox_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(154, 137, 100, 255),
+	'EditableColor3', RGBA(131, 115, 106, 255),
+	'Pos', point(170080, 154474, 7733),
+	'Angle', 7410,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1129524132)
 PlaceObj('RoomCorner', {
 	'Pos', point(171600, 157200, 7000),
 	'Angle', 10800,
@@ -7740,20 +15489,35 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 1,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1111277851)
+PlaceObj('Door_Shanty_Single_05', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(78, 72, 72, 255),
+	'EditableColor2', RGBA(60, 38, 8, 255),
+	'EditableColor3', RGBA(182, 58, 52, 255),
+	'EditableMetallic3', 87,
+	'Pos', point(171600, 159000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 5,
+	'material', "Shanty",
+	'HitPoints', 25,
+}, nil, 1863629665)
 PlaceObj('WallSlab', {
 	'Pos', point(171600, 159000, 7700),
 	'Angle', 10800,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -7766,7 +15530,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 1,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -7786,6 +15550,12 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1326451705)
+PlaceObj('Mine_WoodenBeam_Vertical_02', {
+	'Pos', point(171390, 159765),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1897226380)
 PlaceObj('WallSlab', {
 	'Pos', point(171600, 160200, 7000),
 	'Angle', 10800,
@@ -8057,20 +15827,39 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1405332929)
+PlaceObj('Window_Planks_Single_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(171600, 163800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 3,
+	'height', 2,
+}, nil, 1868337488)
 PlaceObj('WallSlab', {
 	'Pos', point(171600, 163800, 8400),
 	'Angle', 10800,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8090,6 +15879,28 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1875701599)
+PlaceObj('World_WoodenBox_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(87, 67, 42, 255),
+	'EditableColor2', RGBA(33, 28, 22, 255),
+	'EditableColor3', RGBA(16, 7, 1, 255),
+	'Pos', point(175626, 149299, 6912),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1869557779)
+PlaceObj('World_WoodenBox_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(87, 67, 42, 255),
+	'EditableColor2', RGBA(33, 28, 22, 255),
+	'EditableColor3', RGBA(16, 7, 1, 255),
+	'Pos', point(175791, 150397, 6912),
+	'Angle', 21109,
+	'Scale', 60,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1524467310)
 PlaceObj('RoomCorner', {
 	'Pos', point(176400, 148800, 7000),
 	'Angle', 10800,
@@ -8394,13 +16205,32 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1714216822)
+PlaceObj('Window_Planks_Single_04', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(179400, 148800, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 4,
+	'height', 2,
+}, nil, 1147023549)
 PlaceObj('WallSlab', {
 	'Pos', point(179400, 148800, 7700),
 	'Angle', 16200,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8413,7 +16243,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8466,7 +16296,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 1,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8479,7 +16309,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8492,7 +16322,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8505,7 +16335,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8521,13 +16351,33 @@ PlaceObj('FloorSlab', {
 	'subvariant', 3,
 	'material', "WoodScaff",
 }, nil, 1202844041)
+PlaceObj('TallDoor_Warehouse_Triple_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(52, 77, 53, 255),
+	'EditableRoughness1', -34,
+	'EditableMetallic1', 78,
+	'EditableColor2', RGBA(60, 38, 8, 255),
+	'EditableRoughness2', -66,
+	'EditableMetallic2', 28,
+	'EditableColor3', RGBA(38, 4, 4, 255),
+	'EditableRoughness3', 83,
+	'Pos', point(176400, 153000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 2,
+	'material', "Warehouse",
+	'width', 3,
+	'height', 4,
+}, nil, 1323096160)
 PlaceObj('WallSlab', {
 	'Pos', point(176400, 153000, 7000),
 	'Angle', 10800,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 1,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8540,7 +16390,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 1,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8553,7 +16403,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8566,7 +16416,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8588,7 +16438,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8601,7 +16451,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8614,7 +16464,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8627,7 +16477,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8841,13 +16691,32 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1120959827)
+PlaceObj('Window_Planks_Single_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(173400, 157200, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 3,
+	'height', 2,
+}, nil, 1244685177)
 PlaceObj('WallSlab', {
 	'Pos', point(173400, 157200, 7700),
 	'Angle', 16200,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8860,7 +16729,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -8942,6 +16811,12 @@ PlaceObj('Room', {
 		'EditableColor2', RGBA(52, 45, 41, 255),
 		'EditableColor3', RGBA(0, 0, 0, 255),
 	}),
+	'spawned_doors', {
+        East = {o(1219342142),},
+        South = {o(1329144873),},
+        West = {o(1863629665),},},
+	'spawned_windows', {
+        North = {o(1244685177),},},
 	'spawned_floors', {o(1205919633),o(1825131226),o(1378335384),o(1395531250),o(1866258688),o(1454600849),o(1611301205),o(1058738170),o(1425725887),o(1556255757),o(1017779288),o(1128026125),o(1396592480),o(1081397515),o(1231433842),o(1055372251),},
 	'spawned_walls', {
         East = {o(1276199201),o(1263444782),o(1545213169),o(1190293592),o(1665179327),o(1550917520),o(1053669349),o(1356573520),o(1681030763),o(1207497939),o(1756944254),o(1597789851),o(1420415966),o(1505713921),o(1104422575),o(1494331564),},
@@ -9418,6 +17293,17 @@ PlaceObj('FloorSlab', {
 	'subvariant', 4,
 	'material', "WoodScaff",
 }, nil, 1055372251)
+PlaceObj('Door_Planks_Single_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(220, 140, 28, 255),
+	'Pos', point(174600, 162000, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 2,
+	'HitPoints', 25,
+}, nil, 1329144873)
 PlaceObj('WallSlab', {
 	'Pos', point(174600, 162000, 7000),
 	'Angle', 16200,
@@ -9437,7 +17323,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 1,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -9451,7 +17337,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -9491,7 +17377,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -10332,6 +18218,17 @@ PlaceObj('FloorSlab', {
 	'subvariant', 2,
 	'material', "WoodScaff",
 }, nil, 1750215168)
+PlaceObj('Door_Planks_Single_04', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(69, 58, 39, 255),
+	'Pos', point(179400, 157200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 4,
+	'HitPoints', 25,
+}, nil, 1022645501)
 PlaceObj('WallSlab', {
 	'Pos', point(179400, 157200, 7000),
 	'Angle', 5400,
@@ -10351,7 +18248,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -10365,7 +18262,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -10405,7 +18302,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 1,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -10476,13 +18373,23 @@ PlaceObj('FloorSlab', {
 	'subvariant', 4,
 	'material', "WoodScaff",
 }, nil, 1396469919)
+PlaceObj('Door_Planks_Single_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(220, 140, 28, 255),
+	'Pos', point(176400, 160200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 3,
+	'HitPoints', 25,
+}, nil, 1219342142)
 PlaceObj('WallSlab', {
 	'Pos', point(176400, 160200, 7000),
 	'Angle', 10800,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -10520,7 +18427,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -10534,7 +18441,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 3,
 	'material', "Wood",
 	'variant', "IndoorIndoor",
@@ -11066,6 +18973,9 @@ PlaceObj('Room', {
 		'EditableColor2', RGBA(52, 45, 41, 255),
 		'EditableColor3', RGBA(0, 0, 0, 255),
 	}),
+	'spawned_doors', {},
+	'spawned_windows', {
+        South = {o(1150546067),},},
 	'spawned_floors', {o(1390230930),o(1014928405),o(1588779379),o(1613705636),o(1356759459),o(1398754882),o(1338533796),o(1641977591),o(1106758086),o(1161888410),o(1794889320),o(1191299861),o(1518881262),o(1396469919),o(1263710389),o(1271309025),o(1826344399),o(1823849994),o(1774116429),o(1679439318),o(1760418964),o(1527541462),o(1560716434),o(1032290849),},
 	'spawned_walls', {
         East = {o(1168985417),o(1777365646),o(1303830048),o(1113349219),o(1167347087),o(1542593657),o(1055710117),o(1395850128),o(1801454891),o(1616823144),o(1134064015),o(1504206383),o(1238805623),o(1300516803),o(1566183323),o(1406452178),o(1592703633),o(1597744446),o(1055732182),o(1649515449),o(1225512936),o(1641268318),o(1891138636),o(1365207457),},
@@ -11374,20 +19284,39 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1510104772)
+PlaceObj('Window_Planks_Single_05', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(183000, 148800, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 5,
+	'height', 2,
+}, nil, 1808649674)
 PlaceObj('WallSlab', {
 	'Pos', point(183000, 148800, 8400),
 	'Angle', 16200,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -11933,6 +19862,11 @@ PlaceObj('Room', {
 		'EditableColor2', RGBA(52, 45, 41, 255),
 		'EditableColor3', RGBA(0, 0, 0, 255),
 	}),
+	'spawned_doors', {
+        South = {o(1022645501),},
+        West = {o(1323096160),},},
+	'spawned_windows', {
+        North = {o(1147023549),o(1808649674),},},
 	'spawned_floors', {o(1675811681),o(1306137283),o(1202844041),o(1765899917),o(1406028469),o(1804132243),o(1844721308),o(1655088719),o(1791974829),o(1494030905),o(1543665513),o(1736064930),o(1361907697),o(1747200962),o(1499768938),o(1283564503),o(1874534421),o(1784701518),o(1309403492),o(1098709802),o(1750215168),o(1060899401),o(1544013403),o(1279738106),o(1891934620),o(1741808632),o(1281719781),o(1708878776),o(1605015152),o(1327403468),o(1297629894),o(1663514086),o(1107623391),o(1888495952),o(1189797665),o(1201749430),o(1373376097),o(1719690476),o(1060218820),o(1432021673),o(1583364635),o(1293871060),o(1298683069),o(1238812529),o(1219236532),o(1067906123),o(1339516550),o(1809898955),o(1804732896),o(1718895456),o(1351380746),o(1412813251),o(1233015690),o(1433859979),o(1355252672),o(1042136806),o(1209991885),o(1609131179),o(1664607795),o(1079929304),o(1427599278),o(1121931899),o(1753080978),o(1738371319),o(1555971347),o(1333726423),o(1676324046),o(1619716225),o(1451338504),o(1416364215),o(1651012444),o(1560578100),o(1549817609),o(1521152146),o(1271904324),o(1753529453),o(1675591139),o(1550885078),o(1270367864),o(1280642840),o(1412966845),o(1811640315),o(1289713955),o(1541355365),},
 	'spawned_walls', {
         East = {o(1089828950),o(1279277108),o(1670722910),o(1126503728),o(1055803160),o(1554872851),o(1279190703),o(1363199130),o(1152005913),o(1205077961),o(1680909381),o(1339511172),o(1412876188),o(1682833195),o(1632120324),o(1201125795),o(1477703711),o(1050066904),o(1853665147),o(1315915372),o(1805712565),o(1006361809),o(1355554392),o(1875501087),o(1077130614),o(1154103446),o(1332475007),o(1257535724),},
@@ -11963,6 +19897,19 @@ PlaceObj('FloorSlab', {
 	'subvariant', 1,
 	'material', "none",
 }, nil, 1692743634)
+PlaceObj('Mine_WoodenBeam_Assembly_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(183260, 153654, 7281),
+	'Angle', 7018,
+	'Scale', 126,
+	'Axis', point(2510, -2288, 2288),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1357866542)
 PlaceObj('FloorSlab', {
 	'Pos', point(183000, 154200, 7000),
 	'Saturation', 0,
@@ -12412,6 +20359,18 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Planks",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1128769587)
+PlaceObj('Village_Boat_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(81, 45, 57, 255),
+	'EditableColor2', RGBA(220, 140, 28, 255),
+	'EditableColor3', RGBA(22, 66, 8, 255),
+	'Pos', point(185088, 152518, 6467),
+	'Angle', 20345,
+	'Axis', point(-3792, -1275, 878),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1667255911)
 PlaceObj('FloorSlab', {
 	'Pos', point(185400, 151800, 7000),
 	'Saturation', 0,
@@ -12917,6 +20876,13 @@ PlaceObj('RoomCorner', {
 	'material', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1376246222)
+PlaceObj('Marketplace_TableFish_01', {
+	'Pos', point(181800, 156600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1175592657)
 PlaceObj('FloorSlab', {
 	'Pos', point(181800, 156600, 7000),
 	'Saturation', 0,
@@ -13035,6 +21001,17 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1113349219)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(181182, 158288, 5634),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 809,
+	'AllowedMask', 782,
+}, nil, 1541850067)
 PlaceObj('FloorSlab', {
 	'Pos', point(180600, 159000, 7000),
 	'Saturation', 0,
@@ -13092,6 +21069,17 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1395850128)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(181182, 159500, 5634),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 809,
+	'AllowedMask', 782,
+}, nil, 1570763556)
 PlaceObj('FloorSlab', {
 	'Pos', point(183000, 156600, 7000),
 	'Saturation', 0,
@@ -13271,6 +21259,17 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1504206383)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(181182, 160658, 5634),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2435,
+	'AllowedMask', 782,
+}, nil, 1731981810)
 PlaceObj('FloorSlab', {
 	'Pos', point(180600, 161400, 7000),
 	'Saturation', 0,
@@ -13337,6 +21336,17 @@ PlaceObj('FloorSlab', {
 	'subvariant', 1,
 	'material', "WoodScaff",
 }, nil, 1560716434)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(181182, 161870, 5634),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2435,
+	'AllowedMask', 782,
+}, nil, 1814841328)
 PlaceObj('WallSlab', {
 	'Pos', point(181200, 162600, 7000),
 	'Saturation', 0,
@@ -13394,6 +21404,17 @@ PlaceObj('FloorSlab', {
 	'subvariant', 2,
 	'material', "WoodScaff",
 }, nil, 1032290849)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(181182, 163089, 5634),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1134,
+	'AllowedMask', 782,
+}, nil, 1777557935)
 PlaceObj('WallSlab', {
 	'Pos', point(181200, 163800, 7000),
 	'Saturation', 0,
@@ -14191,6 +22212,18 @@ PlaceObj('FloorSlab', {
 	'subvariant', 2,
 	'material', "WoodScaff",
 }, nil, 1811640315)
+PlaceObj('Mine_WoodenBeam_Assembly_05', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(190324, 154114, 6333),
+	'Angle', 6872,
+	'Axis', point(2633, -2218, 2218),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1389398419)
 PlaceObj('WallSlab', {
 	'Pos', point(190200, 154800, 7000),
 	'Angle', 5400,
@@ -14568,6 +22601,18 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1875501087)
+PlaceObj('Mine_WoodenBeam_Assembly_05', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(193910, 154001, 5750),
+	'Angle', 6928,
+	'Axis', point(2586, -2246, 2246),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1358086010)
 PlaceObj('FloorSlab', {
 	'Pos', point(189000, 156600, 7000),
 	'Saturation', 0,
@@ -14798,6 +22843,13 @@ PlaceObj('WaterPlaneWaves', {
 	'Passability', 0,
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1395495079)
+PlaceObj('TropicalPlant_02_Tree_02', {
+	'Pos', point(163979, 171198, 6900),
+	'Scale', 147,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1138246778)
 PlaceObj('WallSlab', {
 	'Pos', point(171600, 165000, 7000),
 	'Angle', 10800,
@@ -14993,6 +23045,10 @@ PlaceObj('Room', {
 		'EditableColor2', RGBA(52, 45, 41, 255),
 		'EditableColor3', RGBA(0, 0, 0, 255),
 	}),
+	'spawned_doors', {
+        South = {o(1381184939),},},
+	'spawned_windows', {
+        West = {o(1868337488),},},
 	'spawned_floors', {o(1296426538),o(1819408375),o(1146643934),o(1079911558),o(1424865986),o(1375030289),o(1566917709),o(1425253506),o(1092068558),o(1263349498),o(1699843469),o(1292944538),o(1244511376),o(1075713371),o(1251191703),o(1215625199),},
 	'spawned_walls', {
         East = {o(1505122667),o(1545449995),o(1462458097),o(1142255152),o(1637500069),o(1265505947),o(1192961495),o(1777971525),o(1386991701),o(1638289883),o(1702183452),o(1145640652),o(1413390581),o(1480812591),o(1481803200),o(1126644657),},
@@ -15136,6 +23192,18 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1385607034)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(174044, 166704, 5634),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1074,
+	'AllowedMask', 782,
+}, nil, 1129055785)
 PlaceObj('FloorSlab', {
 	'Pos', point(174600, 165000, 7000),
 	'Saturation', 0,
@@ -15163,13 +23231,28 @@ PlaceObj('FloorSlab', {
 	'subvariant', 4,
 	'material', "WoodScaff",
 }, nil, 1292944538)
+PlaceObj('Door_Shanty_Single_05', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(78, 72, 72, 255),
+	'EditableColor2', RGBA(60, 38, 8, 255),
+	'EditableColor3', RGBA(182, 58, 52, 255),
+	'EditableMetallic3', 87,
+	'Pos', point(174600, 166800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 5,
+	'material', "Shanty",
+	'HitPoints', 25,
+}, nil, 1381184939)
 PlaceObj('WallSlab', {
 	'Pos', point(174600, 166800, 7000),
 	'Angle', 5400,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -15182,7 +23265,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -15195,7 +23278,7 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 4,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -15215,6 +23298,31 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1770105142)
+PlaceObj('StairSlab', {
+	'Pos', point(174600, 167400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 4,
+	'colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(52, 45, 41, 255),
+		'EditableColor2', RGBA(69, 58, 39, 255),
+		'EditableColor3', RGBA(52, 45, 41, 255),
+	}),
+}, nil, 1674372284)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175256, 166704, 5634),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1074,
+	'AllowedMask', 782,
+}, nil, 1269587067)
 PlaceObj('FloorSlab', {
 	'Pos', point(175800, 166200, 7000),
 	'Saturation', 0,
@@ -15276,6 +23384,18 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1148903314)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176430, 164278, 5634),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 491,
+	'AllowedMask', 782,
+}, nil, 1292978485)
 PlaceObj('RoomCorner', {
 	'Pos', point(176400, 164400, 7000),
 	'Saturation', 0,
@@ -15424,6 +23544,29 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1145640652)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176340, 165467, 5634),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1422,
+	'AllowedMask', 782,
+}, nil, 1357802157)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(177642, 164278, 5634),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 491,
+	'AllowedMask', 782,
+}, nil, 1010335981)
 PlaceObj('WallSlab', {
 	'Pos', point(176400, 166200, 7000),
 	'Saturation', 0,
@@ -15472,6 +23615,17 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1126644657)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176340, 166679, 5634),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1422,
+	'AllowedMask', 782,
+}, nil, 1524700526)
 PlaceObj('RoomCorner', {
 	'Pos', point(176400, 166800, 7000),
 	'Saturation', 0,
@@ -15575,6 +23729,18 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1376034315)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(178850, 164278, 5634),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3912,
+	'AllowedMask', 782,
+}, nil, 1196778074)
 PlaceObj('WallSlab', {
 	'Pos', point(179400, 164400, 7000),
 	'Angle', 5400,
@@ -15594,20 +23760,39 @@ PlaceObj('WallSlab', {
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 1,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1010320595)
+PlaceObj('Window_Planks_Single_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(179400, 164400, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 2,
+	'height', 2,
+}, nil, 1150546067)
 PlaceObj('WallSlab', {
 	'Pos', point(179400, 164400, 8400),
 	'Angle', 5400,
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
 	'Warped', true,
-	'AllowedMask', 4294967279,
+	'AllowedMask', 16,
 	'subvariant', 2,
 	'material', "Wood",
 	'variant', "OutdoorIndoor",
@@ -15627,6 +23812,5447 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1046023958)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(180062, 164278, 5634),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3912,
+	'AllowedMask', 782,
+}, nil, 1328316245)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 184800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1890833153)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 184800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1803245569)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 184800, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1210068799)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 184800, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1204407539)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 184800, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1868154026)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 185400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1521179893)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 185400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1879367925)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 185400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1037547833)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 185400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1019380020)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 186600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1569339648)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 186600, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1371853623)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 186600, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1162279331)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 186600, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1516374512)
+PlaceObj('Shanty_WoodenPile_01', {
+	'Pos', point(165000, 187800),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1898117386)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 187800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1434365277)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 187800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1526278205)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 187800, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1172488887)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 187800, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1039569499)
+PlaceObj('WallSlab', {
+	'Pos', point(166200, 184800, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1502081001)
+PlaceObj('WallSlab', {
+	'Pos', point(166200, 184800, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1810643164)
+PlaceObj('WallSlab', {
+	'Pos', point(166200, 184800, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1501217457)
+PlaceObj('WallSlab', {
+	'Pos', point(166200, 184800, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1133117213)
+PlaceObj('FloorSlab', {
+	'Pos', point(166200, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1742078400)
+PlaceObj('WallSlab', {
+	'Pos', point(167400, 184800, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1368180512)
+PlaceObj('WallSlab', {
+	'Pos', point(167400, 184800, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1327405137)
+PlaceObj('Window_Planks_Single_05', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(167400, 184800, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 5,
+	'height', 2,
+}, nil, 1804944133)
+PlaceObj('WallSlab', {
+	'Pos', point(167400, 184800, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1101750619)
+PlaceObj('WallSlab', {
+	'Pos', point(167400, 184800, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1899428640)
+PlaceObj('FloorSlab', {
+	'Pos', point(167400, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1277983868)
+PlaceObj('FloorSlab', {
+	'Pos', point(166200, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1020256138)
+PlaceObj('FloorSlab', {
+	'Pos', point(166200, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1366073485)
+PlaceObj('FloorSlab', {
+	'Pos', point(167400, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1232377538)
+PlaceObj('FloorSlab', {
+	'Pos', point(167400, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1090051518)
+PlaceObj('Room', {
+	'AllowedMask', 4294966497,
+	'box', box(165600, 184800, 7000, 169200, 190800, 9800),
+	'seed', 1345802767171604,
+	'position', point(165600, 184800, 7000),
+	'size', point(3, 5, 4),
+	'override_terrain_z', 6826,
+	'name', "Room 1297083488 copy9",
+	'wall_mat', "Wood",
+	'outer_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'inner_wall_mat', "Wood",
+	'inner_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'floor_mat', "WoodScaff",
+	'floor_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'spawned_doors', {
+        East = {o(1711982492),},
+        West = {o(1853452733),},},
+	'spawned_windows', {
+        North = {o(1804944133),},},
+	'spawned_floors', {o(1742078400),o(1020256138),o(1366073485),o(1195788936),o(1783241445),o(1277983868),o(1232377538),o(1090051518),o(1228277480),o(1767640195),o(1898790708),o(1752957217),o(1010274366),o(1421377205),o(1113409093),},
+	'spawned_walls', {
+        East = {o(1526656072),o(1527150002),o(1467804413),o(1608152993),o(1028503007),o(1381354842),o(1848184192),o(1553151990),o(1646873463),o(1144801102),o(1772867423),o(1348638581),o(1139731530),o(1192929878),o(1516873957),o(1770666503),o(1001097737),o(1720195256),o(1040499762),o(1320030331),},
+        North = {o(1502081001),o(1810643164),o(1501217457),o(1133117213),o(1368180512),o(1327405137),o(1101750619),o(1899428640),o(1815189222),o(1575377755),o(1033643592),o(1639097042),},
+        South = {o(1376503618),o(1784903824),o(1697668396),o(1787673324),o(1249132984),o(1082540436),o(1247445172),o(1087672475),o(1743398782),o(1753074540),o(1695202419),o(1351450807),},
+        West = {o(1521179893),o(1879367925),o(1037547833),o(1019380020),o(1569339648),o(1371853623),o(1162279331),o(1516374512),o(1434365277),o(1526278205),o(1172488887),o(1039569499),o(1282985050),o(1456307505),o(1835628683),o(1284146023),o(1573768436),o(1399823783),o(1321714487),o(1745302650),},},
+	'spawned_corners', {
+        East = {o(1352915947),o(1863236908),o(1194283633),o(1163090299),o(1127710431),},
+        North = {o(1890833153),o(1803245569),o(1210068799),o(1868154026),o(1204407539),},
+        South = {o(1355167925),o(1682530956),o(1639040695),o(1600547884),o(1040822494),},
+        West = {o(1662514110),o(1896357329),o(1162222701),o(1499536254),o(1624760062),},},
+}, nil, 1494858710)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 182400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1538352728)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 182400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1119289703)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 182400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1365609171)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 182400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1023385851)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 182400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1716559088)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(169185, 182546, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1816158380)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 183000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1539346492)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 183000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1147668359)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 183000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1812096769)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 183000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1195921388)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 182400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1676210155)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 182400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1009306191)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 182400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1457101733)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 182400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1674564078)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1247190686)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 184200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1239369564)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 184200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1075077547)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 184200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1356718663)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 184200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1533127113)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1357478598)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(170467, 182546, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1466499569)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 182400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1007965700)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 182400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1308365197)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 182400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1306984034)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 182400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1229929857)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1405429314)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1582392531)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(171935, 182546, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4017,
+	'AllowedMask', 782,
+}, nil, 1880259087)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 184800, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1815189222)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 184800, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1575377755)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 184800, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1033643592)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 184800, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1639097042)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1898790708)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 184800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1352915947)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 184800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1863236908)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 184800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1194283633)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 184800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1127710431)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 184800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1163090299)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1526656072)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 185400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1778035436)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 185400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1221378779)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 185400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1527150002)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 185400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1467804413)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 185400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1673084284)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 185400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1207754119)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 185400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1608152993)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1496569101)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1752957217)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1010274366)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1028503007)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 186600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1558171419)
+PlaceObj('Door_Shanty_Single_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(78, 72, 72, 255),
+	'EditableColor2', RGBA(60, 38, 8, 255),
+	'EditableColor3', RGBA(22, 66, 8, 255),
+	'Pos', point(169200, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'material', "Shanty",
+	'HitPoints', 25,
+}, nil, 1711982492)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 186600, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1185799049)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 186600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1381354842)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 186600, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1803950321)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 186600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1848184192)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 186600, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1536842997)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 186600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1553151990)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1894729221)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 187800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1312799914)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1646873463)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 187800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1144801102)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 187800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1737300328)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 187800, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1661185524)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 187800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1772867423)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 187800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1348638581)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 187800, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1771345958)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 188400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1755122958)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 188400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1201839741)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 188400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1666242069)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 188400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1107292482)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 188400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1141415215)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1100427951)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 188400, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1168678373)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 188400, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1027161636)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 188400, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1250949292)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 188400, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1400025320)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(170467, 185360, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1699336230)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1662501609)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(171935, 185360, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2623,
+	'AllowedMask', 782,
+}, nil, 1229892872)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1369353712)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(170467, 188296, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3950,
+	'AllowedMask', 782,
+}, nil, 1875885113)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1279028620)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 188400, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1394011696)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 188400, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1661541336)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 188400, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1257803413)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 188400, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1507527858)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(171935, 188296, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3137,
+	'AllowedMask', 782,
+}, nil, 1234280158)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 189000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1282985050)
+PlaceObj('Door_Planks_Single_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(48, 25, 14, 255),
+	'Pos', point(165600, 189000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 3,
+	'HitPoints', 25,
+}, nil, 1853452733)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 189000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1456307505)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 189000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1835628683)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 189000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1284146023)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 190200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1573768436)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 190200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1399823783)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 190200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1321714487)
+PlaceObj('WallSlab', {
+	'Pos', point(165600, 190200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1745302650)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 190800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1662514110)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 190800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1896357329)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 190800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1162222701)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 190800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1499536254)
+PlaceObj('RoomCorner', {
+	'Pos', point(165600, 190800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1624760062)
+PlaceObj('FloorSlab', {
+	'Pos', point(166200, 189000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1195788936)
+PlaceObj('FloorSlab', {
+	'Pos', point(166200, 190200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1783241445)
+PlaceObj('FloorSlab', {
+	'Pos', point(167400, 189000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1228277480)
+PlaceObj('FloorSlab', {
+	'Pos', point(167400, 190200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1767640195)
+PlaceObj('WallSlab', {
+	'Pos', point(166200, 190800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1376503618)
+PlaceObj('WallSlab', {
+	'Pos', point(166200, 190800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1784903824)
+PlaceObj('WallSlab', {
+	'Pos', point(166200, 190800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1697668396)
+PlaceObj('WallSlab', {
+	'Pos', point(166200, 190800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1787673324)
+PlaceObj('WallSlab', {
+	'Pos', point(167400, 190800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1249132984)
+PlaceObj('WallSlab', {
+	'Pos', point(167400, 190800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1082540436)
+PlaceObj('WallSlab', {
+	'Pos', point(167400, 190800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1247445172)
+PlaceObj('WallSlab', {
+	'Pos', point(167400, 190800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1087672475)
+PlaceObj('StairSlab', {
+	'Pos', point(167400, 196200, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 3,
+	'colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(52, 45, 41, 255),
+		'EditableColor2', RGBA(69, 58, 39, 255),
+		'EditableColor3', RGBA(52, 45, 41, 255),
+	}),
+}, nil, 1771950011)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 189000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1421377205)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 190200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1113409093)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 189000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1139731530)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 189000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1192929878)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 189000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1516873957)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 189000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1770666503)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 190200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1001097737)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 190200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1720195256)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 190200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1040499762)
+PlaceObj('WallSlab', {
+	'Pos', point(169200, 190200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1320030331)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 190800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1743398782)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 190800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1753074540)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 190800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1695202419)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 190800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1351450807)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 190800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1355167925)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 190800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1682530956)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 190800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1639040695)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 190800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1040822494)
+PlaceObj('RoomCorner', {
+	'Pos', point(169200, 190800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1600547884)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 194400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1125125336)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 194400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1132405944)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 194400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1467802336)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 194400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1038566120)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 194400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1541106269)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1338457647)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1498495965)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1271150748)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 194400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1313476171)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1055499035)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1700651101)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1822707889)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 194400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1145030717)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 195000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1311378267)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 195000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1295123884)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 195000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1646311113)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 195000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1468973593)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 195000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1072821998)
+PlaceObj('Door_Shanty_Single_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(78, 72, 72, 255),
+	'EditableColor2', RGBA(60, 38, 8, 255),
+	'EditableColor3', RGBA(22, 66, 8, 255),
+	'Pos', point(168000, 196200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 2,
+	'material', "Shanty",
+	'HitPoints', 25,
+}, nil, 1171316040)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 196200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1640924361)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 196200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1772270689)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 196200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1418485812)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 196200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1402159269)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 196200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1379325772)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 195000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1351638617)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 196200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1315014160)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1738442231)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1647453592)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1561935806)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 194400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1676441343)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 195000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1898949740)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 196200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1496811275)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 182400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1249123573)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 182400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1560791601)
+PlaceObj('Window_Planks_Single_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(172200, 182400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 2,
+	'height', 2,
+}, nil, 1607102244)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 182400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1429794833)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 182400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1012336402)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1025267919)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1589051603)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(173217, 182546, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4017,
+	'AllowedMask', 782,
+}, nil, 1164496995)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 182400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1285110268)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 182400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1124890930)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 182400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1113395385)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 182400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1346931936)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1022125210)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1383239626)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 182400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1268066911)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 182400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1738835379)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 182400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1027281446)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 182400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1524822428)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175044, 182546, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1424789201)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1854362310)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1076204007)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 182400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1432922319)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 182400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1446039004)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 182400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1685844790)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 182400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1010365033)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1060970160)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1307697848)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1062959060)
+PlaceObj('Room', {
+	'AllowedMask', 4294966497,
+	'box', box(169200, 182400, 7000, 176400, 188400, 9800),
+	'seed', 1345802767171604,
+	'position', point(169200, 182400, 7000),
+	'size', point(6, 5, 4),
+	'override_terrain_z', 6826,
+	'name', "Room 1297083488 copy7",
+	'wall_mat', "Wood",
+	'outer_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'inner_wall_mat', "Wood",
+	'inner_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'floor_mat', "WoodScaff",
+	'floor_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'spawned_doors', {
+        East = {o(1813141048),},},
+	'spawned_windows', {
+        North = {o(1607102244),},},
+	'spawned_floors', {o(1247190686),o(1357478598),o(1496569101),o(1894729221),o(1100427951),o(1405429314),o(1582392531),o(1662501609),o(1369353712),o(1279028620),o(1025267919),o(1589051603),o(1062959060),o(1163885023),o(1223508210),o(1022125210),o(1383239626),o(1785976005),o(1076838648),o(1206049745),o(1854362310),o(1076204007),o(1885470313),o(1468269654),o(1698309559),o(1060970160),o(1307697848),o(1615967812),o(1705377229),o(1038069093),},
+	'spawned_walls', {
+        East = {o(1393622979),o(1246373146),o(1264723489),o(1477171455),o(1194237199),o(1823096234),o(1571360261),o(1393044907),o(1608832336),o(1457391566),o(1861616675),o(1456433656),o(1502840947),o(1799441076),o(1768091585),o(1369020339),o(1855763022),o(1488953884),o(1207165845),o(1052254274),},
+        North = {o(1676210155),o(1009306191),o(1457101733),o(1674564078),o(1007965700),o(1308365197),o(1306984034),o(1229929857),o(1249123573),o(1560791601),o(1429794833),o(1012336402),o(1285110268),o(1124890930),o(1113395385),o(1346931936),o(1268066911),o(1738835379),o(1027281446),o(1524822428),o(1432922319),o(1446039004),o(1685844790),o(1010365033),},
+        South = {o(1168678373),o(1027161636),o(1250949292),o(1400025320),o(1394011696),o(1661541336),o(1257803413),o(1507527858),o(1249408315),o(1696496993),o(1662457529),o(1596969185),o(1459435891),o(1770368951),o(1606800499),o(1530013293),o(1461966119),o(1357165408),o(1576573482),o(1647099113),o(1778595111),o(1728740116),o(1080182298),o(1264898518),},
+        West = {o(1539346492),o(1147668359),o(1812096769),o(1195921388),o(1239369564),o(1075077547),o(1356718663),o(1533127113),o(1778035436),o(1221378779),o(1673084284),o(1207754119),o(1558171419),o(1185799049),o(1803950321),o(1536842997),o(1312799914),o(1737300328),o(1661185524),o(1771345958),},},
+	'spawned_corners', {
+        East = {o(1274627633),o(1512619589),o(1859910488),o(1788816057),o(1854675699),},
+        North = {o(1538352728),o(1119289703),o(1365609171),o(1716559088),o(1023385851),},
+        South = {o(1668027404),o(1024960827),o(1084340520),o(1052968255),o(1819653081),},
+        West = {o(1755122958),o(1201839741),o(1666242069),o(1141415215),o(1107292482),},},
+}, nil, 1863347053)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(173217, 185360, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2623,
+	'AllowedMask', 782,
+}, nil, 1471966185)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1785976005)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1163885023)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1223508210)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 188400, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1249408315)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 188400, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1696496993)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 188400, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1662457529)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 188400, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1596969185)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1076838648)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1206049745)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(173217, 188296, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3137,
+	'AllowedMask', 782,
+}, nil, 1031054304)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 188400, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1459435891)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 188400, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1770368951)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 188400, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1606800499)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 188400, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1530013293)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1885470313)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175044, 185360, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1517143095)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1615967812)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1468269654)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1698309559)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 188400, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1461966119)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 188400, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1357165408)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 188400, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1576573482)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 188400, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1647099113)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175044, 188296, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3950,
+	'AllowedMask', 782,
+}, nil, 1765436828)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1705377229)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1038069093)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 188400, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1778595111)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 188400, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1728740116)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 188400, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1080182298)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 188400, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1264898518)
+PlaceObj('Roof_Sticks_Decor_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(62, 49, 35, 255),
+	'EditableColor2', RGBA(62, 49, 35, 255),
+	'EditableColor3', RGBA(62, 49, 35, 255),
+	'Pos', point(176814, 181250, 6019),
+	'Angle', 19198,
+	'Axis', point(1192, -418, 3896),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1470637663)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176326, 182546, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1230705160)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 182400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1274627633)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 182400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1512619589)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 182400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1859910488)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 182400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1788816057)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 182400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1854675699)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 183000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1393622979)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 183000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1246373146)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 183000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1264723489)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 183000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1477171455)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 183600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1730013520)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 183600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1830604410)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 183600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1641949857)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 183600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1435109682)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 183600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1675097914)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1194237199)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 184200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1250803539)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 184200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1276035277)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 184200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1823096234)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 184200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1571360261)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 184200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1670969234)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 184200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1190432030)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 184200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1393044907)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 183600, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1184672616)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 183600, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1837574119)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 183600, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1351365450)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 183600, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1336730620)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1190219376)
+PlaceObj('Shanty_WoodenFence_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(57, 43, 28, 255),
+	'EditableColor2', RGBA(57, 43, 28, 255),
+	'EditableColor3', RGBA(57, 43, 28, 255),
+	'Pos', point(178051, 183615, 7399),
+	'Angle', 10800,
+	'Scale', 83,
+	'Axis', point(-2896, 0, 2896),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1194433919)
+PlaceObj('Shanty_WoodenFence_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(57, 43, 28, 255),
+	'EditableColor2', RGBA(57, 43, 28, 255),
+	'EditableColor3', RGBA(57, 43, 28, 255),
+	'Pos', point(178048, 183628, 7434),
+	'Angle', 10799,
+	'Scale', 80,
+	'Axis', point(2896, 0, 2896),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1273882021)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178750, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1464,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1043235048)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 183600, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1119288328)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 183600, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1815496188)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 183600, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1172622987)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 183600, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1505765372)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1446208366)
+PlaceObj('Shanty_WallDecorPlanks_01', {
+	'Pos', point(178594, 184138, 7000),
+	'Angle', 20401,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1225074198)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 183600, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1016712153)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 183600, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1794125799)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 183600, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1416846348)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 183600, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1083116885)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1100124753)
+PlaceObj('Shanty_WallShed_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(48, 25, 14, 255),
+	'EditableRoughness1', 69,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', -69,
+	'EditableMetallic2', 72,
+	'EditableColor3', RGBA(48, 25, 14, 255),
+	'EditableRoughness3', 67,
+	'Pos', point(176338, 184829, 6999),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1765,
+	'AllowedMask', 782,
+}, nil, 1726400134)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176326, 185360, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1341175504)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 185400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1183484227)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1608832336)
+PlaceObj('Door_Shanty_Single_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(78, 72, 72, 255),
+	'EditableColor2', RGBA(60, 38, 8, 255),
+	'EditableColor3', RGBA(22, 66, 8, 255),
+	'Pos', point(176400, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'material', "Shanty",
+	'HitPoints', 25,
+}, nil, 1813141048)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 185400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1176116558)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 185400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1457391566)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 185400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1139451932)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 185400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1861616675)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 185400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1456433656)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 185400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1466378111)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1106117073)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1502840947)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 186600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1641206503)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 186600, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1089725649)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 186600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1799441076)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 186600, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1350600546)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 186600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1768091585)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 186600, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1165889295)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 186600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1369020339)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 187200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1489640314)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 187200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1880672350)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 187200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1565692970)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 187200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1540663785)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 187200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1862049360)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1002339097)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1742445521)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1351966859)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1802962878)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1188224643)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 187800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1855763022)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 187800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1488953884)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 187800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1207165845)
+PlaceObj('WallSlab', {
+	'Pos', point(176400, 187800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1052254274)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176326, 188296, 5583),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3950,
+	'AllowedMask', 782,
+}, nil, 1525357921)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 188400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1668027404)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 188400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1024960827)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 188400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1084340520)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 188400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1052968255)
+PlaceObj('RoomCorner', {
+	'Pos', point(176400, 188400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1819653081)
+PlaceObj('StairSlab', {
+	'Pos', point(177000, 187800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 5,
+	'colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(52, 45, 41, 255),
+		'EditableColor2', RGBA(69, 58, 39, 255),
+		'EditableColor3', RGBA(52, 45, 41, 255),
+	}),
+}, nil, 1332211989)
+PlaceObj('Shanty_WoodenFence_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(57, 43, 28, 255),
+	'EditableColor2', RGBA(57, 43, 28, 255),
+	'EditableColor3', RGBA(57, 43, 28, 255),
+	'Pos', point(177845, 187173, 7399),
+	'Angle', 5401,
+	'Scale', 83,
+	'Axis', point(0, 4095, 0),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1160731337)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1845298737)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1262816982)
+PlaceObj('Scaffolding_Wall_01', {
+	'Pos', point(179880, 185535, 6944),
+	'Angle', 6268,
+	'Axis', point(-1831, 3173, 1831),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1124192923)
+PlaceObj('Room', {
+	'AllowedMask', 4294966497,
+	'box', box(176400, 183600, 7000, 183600, 187200, 9800),
+	'seed', 1345802767171604,
+	'position', point(176400, 183600, 7000),
+	'size', point(6, 3, 4),
+	'override_terrain_z', 6826,
+	'name', "Room 1297083488 copy8",
+	'wall_mat', "Wood",
+	'outer_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'inner_wall_mat', "Wood",
+	'inner_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'north_wall_mat', "none",
+	'south_wall_mat', "none",
+	'east_wall_mat', "none",
+	'floor_mat', "WoodScaff",
+	'floor_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'spawned_doors', {},
+	'spawned_floors', {o(1190219376),o(1106117073),o(1002339097),o(1446208366),o(1845298737),o(1644344959),o(1100124753),o(1262816982),o(1068424967),o(1406961619),o(1899809620),o(1560187483),o(1568381544),o(1508638822),o(1734179585),o(1156849653),o(1767930932),o(1750423462),},
+	'spawned_walls', {
+        East = {o(1012398022),o(1084745549),o(1681357035),o(1048950742),o(1130559083),o(1447949791),o(1340086219),o(1476867415),o(1536158584),o(1880145026),o(1475581703),o(1756353235),},
+        North = {o(1184672616),o(1837574119),o(1351365450),o(1336730620),o(1119288328),o(1815496188),o(1172622987),o(1505765372),o(1016712153),o(1794125799),o(1416846348),o(1083116885),o(1726898792),o(1125045572),o(1739069159),o(1262128985),o(1622287946),o(1017188955),o(1689948660),o(1286814873),o(1679986963),o(1641486483),o(1148010087),o(1842361184),},
+        South = {o(1742445521),o(1351966859),o(1802962878),o(1188224643),o(1769248461),o(1462489377),o(1581288500),o(1093810361),o(1282646698),o(1738144947),o(1078181032),o(1428746109),o(1832103249),o(1383966121),o(1742798682),o(1204682279),o(1210282873),o(1581830245),o(1374611788),o(1363343803),o(1711443302),o(1354953515),o(1795050369),o(1703062117),},
+        West = {o(1250803539),o(1276035277),o(1670969234),o(1190432030),o(1183484227),o(1176116558),o(1139451932),o(1466378111),o(1641206503),o(1089725649),o(1350600546),o(1165889295),},},
+	'spawned_corners', {
+        East = {o(1887846850),o(1457539122),o(1328808833),o(1883109713),o(1841261448),},
+        North = {o(1730013520),o(1830604410),o(1641949857),o(1435109682),o(1675097914),},
+        South = {o(1892457198),o(1200949307),o(1828952796),o(1207454955),o(1793005005),},
+        West = {o(1489640314),o(1880672350),o(1565692970),o(1540663785),o(1862049360),},},
+}, nil, 1770262506)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1644344959)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1769248461)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1462489377)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1581288500)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1093810361)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1068424967)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1282646698)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1738144947)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1078181032)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1428746109)
+PlaceObj('StairSlab', {
+	'Pos', point(175800, 189000, 6300),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 5,
+	'colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(52, 45, 41, 255),
+		'EditableColor2', RGBA(69, 58, 39, 255),
+		'EditableColor3', RGBA(52, 45, 41, 255),
+	}),
+}, nil, 1242043632)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1473099705)
+PlaceObj('Window_Planks_Single_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(172200, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 3,
+	'height', 2,
+}, nil, 1297586923)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1638975375)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1761986296)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 194400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1000347691)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1766687836)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1850633335)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1647593115)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 194400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1759747379)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 6300),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1368184701)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1704520206)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1765878051)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1300433496)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1846042618)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1230822578)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1396465374)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1685246656)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1261171530)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 194400, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1376804997)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 195000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1208822686)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 196200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1019497745)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 195000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1302534416)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 195000, 6300),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1369787921)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 195000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1180132012)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 195000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1712753954)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 195000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1259936226)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 195000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1441930781)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 195000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1258730837)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 195000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1361024620)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 195000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1099356469)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 196200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1783581092)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 196200, 6300),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1495073224)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 196200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1548839792)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 196200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1591045351)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 196200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1694949436)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 196200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1839134084)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 196200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1658883304)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 196200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1831880525)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 196200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1561021521)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(174105, 194523, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3986,
+	'AllowedMask', 782,
+}, nil, 1778306715)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 194400, 6300),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1105185093)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1711770446)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1665417319)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1713190899)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175573, 194523, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3170,
+	'AllowedMask', 782,
+}, nil, 1699784720)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 194400, 6300),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1293758232)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1840867796)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1273286054)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1155683987)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 195000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1796711155)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(174105, 196381, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 656,
+	'AllowedMask', 782,
+}, nil, 1572895530)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 196200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1181690426)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 195000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1797803844)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175573, 196381, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3452,
+	'AllowedMask', 782,
+}, nil, 1348678288)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 196200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1288646311)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 189000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+	'colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+}, nil, 1098700742)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178750, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1464,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1600618957)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176855, 194523, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3170,
+	'AllowedMask', 782,
+}, nil, 1868837749)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 194400, 6300),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1767978926)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1549606584)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1664849277)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1078820613)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 195000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 6,
+	'material', "WoodScaff",
+}, nil, 1282809469)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176855, 196381, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3452,
+	'AllowedMask', 782,
+}, nil, 1018072957)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 196200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1806746545)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 194400, 6300),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1758986018)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1662513192)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1207803556)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1638207268)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(178682, 194523, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3986,
+	'AllowedMask', 782,
+}, nil, 1746554708)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 194400, 6300),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1200529579)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1037481350)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1515648092)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1026797784)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(179964, 194523, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3986,
+	'AllowedMask', 782,
+}, nil, 1586554801)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 194400, 6300),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1166425257)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 194400, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1405642531)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 194400, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1017096835)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1078446989)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 194400, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1347284667)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 195000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1260373005)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 196200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1020543181)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(178682, 196381, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 656,
+	'AllowedMask', 782,
+}, nil, 1583173486)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 195000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1390752479)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 195000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1240986509)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 195000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1412404088)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 195000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1739180225)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 195000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1601845117)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 196200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1897288999)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(179964, 196381, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 656,
+	'AllowedMask', 782,
+}, nil, 1611704667)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 196200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1672802872)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 196200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1428714851)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 196200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1846364558)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 196200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1431059957)
 PlaceObj('WallSlab', {
 	'Pos', point(180600, 164400, 7000),
 	'Angle', 5400,
@@ -15679,6 +29305,17 @@ PlaceObj('WallSlab', {
 	'indoor_material_1', "Wood",
 	'forceInvulnerableBecauseOfGameRules', false,
 }, nil, 1311796863)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(181182, 164301, 5634),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1134,
+	'AllowedMask', 782,
+}, nil, 1072090334)
 PlaceObj('RoomCorner', {
 	'Pos', point(181200, 164400, 7000),
 	'Saturation', 0,
@@ -15731,6 +29368,3760 @@ PlaceObj('RoomCorner', {
 	'isPlug', true,
 }, nil, 1800930349)
 PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 102,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1450795584)
+PlaceObj('WallSlab', {
+	'Pos', point(180600, 183600, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1726898792)
+PlaceObj('WallSlab', {
+	'Pos', point(180600, 183600, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1125045572)
+PlaceObj('WallSlab', {
+	'Pos', point(180600, 183600, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1739069159)
+PlaceObj('WallSlab', {
+	'Pos', point(180600, 183600, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1262128985)
+PlaceObj('FloorSlab', {
+	'Pos', point(180600, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1406961619)
+PlaceObj('Shanty_WoodenFence_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(57, 43, 28, 255),
+	'EditableColor2', RGBA(57, 43, 28, 255),
+	'EditableColor3', RGBA(57, 43, 28, 255),
+	'Pos', point(181046, 183615, 7399),
+	'Angle', 10800,
+	'Scale', 83,
+	'Axis', point(-2896, 0, 2896),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1782521369)
+PlaceObj('WallSlab', {
+	'Pos', point(181800, 183600, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1622287946)
+PlaceObj('WallSlab', {
+	'Pos', point(181800, 183600, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1017188955)
+PlaceObj('WallSlab', {
+	'Pos', point(181800, 183600, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1689948660)
+PlaceObj('WallSlab', {
+	'Pos', point(181800, 183600, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1286814873)
+PlaceObj('FloorSlab', {
+	'Pos', point(181800, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1568381544)
+PlaceObj('Shanty_WoodenFence_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(57, 43, 28, 255),
+	'EditableColor2', RGBA(57, 43, 28, 255),
+	'EditableColor3', RGBA(57, 43, 28, 255),
+	'Pos', point(182513, 183615, 6700),
+	'Angle', 11450,
+	'Scale', 83,
+	'Axis', point(-2302, 342, 3370),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1320624804)
+PlaceObj('WallSlab', {
+	'Pos', point(183000, 183600, 7000),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1679986963)
+PlaceObj('WallSlab', {
+	'Pos', point(183000, 183600, 7700),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1641486483)
+PlaceObj('WallSlab', {
+	'Pos', point(183000, 183600, 8400),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1148010087)
+PlaceObj('WallSlab', {
+	'Pos', point(183000, 183600, 9100),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1842361184)
+PlaceObj('FloorSlab', {
+	'Pos', point(183000, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1156849653)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 183600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1887846850)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 183600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1457539122)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 183600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1328808833)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 183600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1841261448)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 183600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1883109713)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 184200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1012398022)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 184200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1084745549)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 184200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1681357035)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 184200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1048950742)
+PlaceObj('FloorSlab', {
+	'Pos', point(180600, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1899809620)
+PlaceObj('FloorSlab', {
+	'Pos', point(181800, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1508638822)
+PlaceObj('Shanty_PlasticChair_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(7, 35, 108, 255),
+	'EditableRoughness1', 70,
+	'Pos', point(182145, 186218, 7000),
+	'Angle', 7125,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1752753030)
+PlaceObj('FloorSlab', {
+	'Pos', point(180600, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1560187483)
+PlaceObj('WallSlab', {
+	'Pos', point(180600, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1832103249)
+PlaceObj('WallSlab', {
+	'Pos', point(180600, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1383966121)
+PlaceObj('WallSlab', {
+	'Pos', point(180600, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1742798682)
+PlaceObj('WallSlab', {
+	'Pos', point(180600, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1204682279)
+PlaceObj('Shanty_WoodenFence_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(57, 43, 28, 255),
+	'EditableColor2', RGBA(57, 43, 28, 255),
+	'EditableColor3', RGBA(57, 43, 28, 255),
+	'Pos', point(180843, 187160, 7434),
+	'Angle', 16199,
+	'Scale', 80,
+	'Axis', point(0, 4095, 0),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1685295600)
+PlaceObj('Shanty_PlasticChair_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(7, 35, 108, 255),
+	'EditableRoughness1', 70,
+	'Pos', point(181379, 186769, 7000),
+	'Angle', 20438,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1676718569)
+PlaceObj('FloorSlab', {
+	'Pos', point(181800, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1734179585)
+PlaceObj('WallSlab', {
+	'Pos', point(181800, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1210282873)
+PlaceObj('WallSlab', {
+	'Pos', point(181800, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1581830245)
+PlaceObj('WallSlab', {
+	'Pos', point(181800, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1374611788)
+PlaceObj('WallSlab', {
+	'Pos', point(181800, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1363343803)
+PlaceObj('Shanty_WallDecorTin_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(52, 77, 53, 255),
+	'EditableRoughness1', -58,
+	'EditableMetallic1', 72,
+	'EditableColor2', RGBA(7, 35, 108, 255),
+	'EditableRoughness2', -57,
+	'EditableMetallic2', 73,
+	'EditableColor3', RGBA(48, 25, 14, 255),
+	'EditableRoughness3', 81,
+	'EditableMetallic3', 8,
+	'Pos', point(182745, 184735, 7000),
+	'Angle', 17300,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1361559514)
+PlaceObj('Shanty_BucketPlastic_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(81, 45, 57, 255),
+	'Pos', point(182510, 185402, 7000),
+	'Angle', 2472,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1580357074)
+PlaceObj('Shanty_BucketPlastic_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(61, 122, 153, 255),
+	'Pos', point(182587, 185904, 6994),
+	'Angle', 9930,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1073600482)
+PlaceObj('FloorSlab', {
+	'Pos', point(183000, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1767930932)
+PlaceObj('Shanty_PlasticBarrel_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(69, 58, 39, 255),
+	'EditableColor2', RGBA(7, 35, 108, 255),
+	'EditableColor3', RGBA(48, 25, 14, 255),
+	'Pos', point(182971, 185554, 7000),
+	'Angle', 2938,
+	'Scale', 71,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1040321514)
+PlaceObj('Shanty_BucketPlastic_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(81, 45, 57, 255),
+	'Pos', point(183067, 186020, 7000),
+	'Angle', 3143,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1470487369)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 185400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1130559083)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 185400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1447949791)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 185400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1340086219)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 185400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1476867415)
+PlaceObj('FloorSlab', {
+	'Pos', point(183000, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1750423462)
+PlaceObj('Shanty_WallDecorTin_04', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(52, 77, 53, 255),
+	'EditableRoughness1', -58,
+	'EditableMetallic1', 72,
+	'EditableColor2', RGBA(7, 35, 108, 255),
+	'EditableRoughness2', -57,
+	'EditableMetallic2', 73,
+	'EditableColor3', RGBA(48, 25, 14, 255),
+	'EditableRoughness3', 81,
+	'EditableMetallic3', 8,
+	'Pos', point(183084, 186837, 7000),
+	'Angle', 2227,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1575838475)
+PlaceObj('WallSlab', {
+	'Pos', point(183000, 187200, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1711443302)
+PlaceObj('WallSlab', {
+	'Pos', point(183000, 187200, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1354953515)
+PlaceObj('WallSlab', {
+	'Pos', point(183000, 187200, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1795050369)
+PlaceObj('WallSlab', {
+	'Pos', point(183000, 187200, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1703062117)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 186600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1536158584)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 186600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1880145026)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 186600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1475581703)
+PlaceObj('WallSlab', {
+	'Pos', point(183600, 186600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "none",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1756353235)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 187200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1892457198)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 187200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1200949307)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 187200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1828952796)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 187200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1207454955)
+PlaceObj('RoomCorner', {
+	'Pos', point(183600, 187200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'material', "none",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1793005005)
+PlaceObj('Mine_WoodenBeam_Assembly_06', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(185162, 185528, 4343),
+	'Angle', 20299,
+	'Axis', point(0, 4096, 0),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1706185838)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 102,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1489085428)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3216,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1503948923)
+PlaceObj('TropicalFillerPlants_03', {
+	'Pos', point(131580, 221497, 6944),
+	'Angle', 19800,
+	'Scale', 131,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1363198864)
+PlaceObj('TropicalFillerPlants_05', {
+	'Pos', point(132527, 222918, 6944),
+	'Angle', 19800,
+	'Scale', 75,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1279264648)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(133809, 225204, 6944),
+	'Angle', 19800,
+	'Scale', 196,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1209900607)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(132180, 226322, 6944),
+	'Angle', 19800,
+	'Scale', 183,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1085962521)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(133644, 227509, 6944),
+	'Angle', 19800,
+	'Scale', 141,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1398977676)
+PlaceObj('Shanty_Barrel_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(29, 55, 120, 255),
+	'EditableColor2', RGBA(25, 20, 17, 255),
+	'EditableColor3', RGBA(51, 33, 11, 255),
+	'Pos', point(162222, 205528),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1563601419)
+PlaceObj('Shanty_Barrel_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(29, 55, 120, 255),
+	'EditableColor2', RGBA(25, 20, 17, 255),
+	'EditableColor3', RGBA(51, 33, 11, 255),
+	'Pos', point(162154, 206147),
+	'Angle', 16998,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1813185855)
+PlaceObj('TropicalPlant_01_Tree_02', {
+	'Pos', point(132492, 230620, 6944),
+	'Angle', 19800,
+	'Scale', 176,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+}, nil, 1559421882)
+PlaceObj('TropicalFillerPlants_02', {
+	'Pos', point(133985, 229522, 6944),
+	'Angle', 19800,
+	'Scale', 197,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1793210324)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(133268, 232906, 6944),
+	'Angle', 19800,
+	'Scale', 66,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1845429589)
+PlaceObj('TropicalFillerPlants_08', {
+	'Pos', point(131456, 233699, 6944),
+	'Angle', 19800,
+	'Scale', 175,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1817872941)
+PlaceObj('TropicalFillerPlants_06', {
+	'Pos', point(135485, 230745, 6944),
+	'Angle', 19800,
+	'Scale', 173,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1373778338)
+PlaceObj('TropicalFillerPlants_01', {
+	'Pos', point(137198, 230044, 6944),
+	'Angle', 19800,
+	'Scale', 97,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1600410687)
+PlaceObj('TropicalFillerPlants_03', {
+	'Pos', point(137636, 232253, 6181),
+	'Angle', 19373,
+	'Scale', 220,
+	'Axis', point(2071, -1206, 3322),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, 1646775100)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(139289, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1332289060)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(139289, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1695140219)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(139289, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1037736215)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(149075, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1491661212)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(149162, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1325126759)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(158964, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1495640885)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(159051, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1481850199)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(149162, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1182706751)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(149162, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1670570702)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(159051, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1778948831)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(159051, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1091858778)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 197400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1325818117)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 197400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1198904486)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 197400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1742046082)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 197400, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1372299557)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 197400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1669050968)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 198600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1506397723)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 198600, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1418598979)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 198600, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1193945651)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 198600, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1866288596)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 198600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1516063139)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 197400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1817200585)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 198600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1336683430)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 199800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1316873046)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 199800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1824460756)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 199800, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1010079014)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 199800, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1532834218)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1305581759)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1875615527)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 197400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1038432535)
+PlaceObj('Room', {
+	'AllowedMask', 4294966497,
+	'box', box(168000, 194400, 7000, 174000, 202800, 9800),
+	'seed', 1345802767171604,
+	'position', point(168000, 194400, 7000),
+	'size', point(5, 7, 4),
+	'override_terrain_z', 6826,
+	'name', "Room 1297083488 copy10",
+	'wall_mat', "Wood",
+	'outer_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'inner_wall_mat', "Wood",
+	'inner_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'floor_mat', "WoodScaff",
+	'floor_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'spawned_doors', {
+        East = {o(1331679193),},
+        West = {o(1171316040),},},
+	'spawned_windows', {
+        North = {o(1297586923),},
+        West = {o(1662988653),},},
+	'spawned_floors', {o(1072821998),o(1379325772),o(1669050968),o(1516063139),o(1305581759),o(1421678702),o(1500574705),o(1351638617),o(1315014160),o(1817200585),o(1336683430),o(1875615527),o(1288388187),o(1790248978),o(1898949740),o(1496811275),o(1038432535),o(1564574829),o(1336549247),o(1003549633),o(1243287476),o(1208822686),o(1019497745),o(1119403188),o(1476329648),o(1684001891),o(1698564301),o(1273478758),o(1302534416),o(1783581092),o(1334097434),o(1429064892),o(1858045995),o(1015755633),o(1806834161),},
+	'spawned_walls', {
+        East = {o(1712753954),o(1441930781),o(1361024620),o(1099356469),o(1591045351),o(1694949436),o(1831880525),o(1561021521),o(1395707379),o(1592833678),o(1855243792),o(1788262285),o(1518207022),o(1403178717),o(1717871538),o(1775561299),o(1655370637),o(1288129461),o(1796471804),o(1047852602),o(1610075312),o(1747653432),o(1130084638),o(1526222473),o(1577474427),o(1015465332),o(1441904365),o(1072032239),},
+        North = {o(1338457647),o(1498495965),o(1271150748),o(1313476171),o(1055499035),o(1700651101),o(1822707889),o(1145030717),o(1738442231),o(1647453592),o(1561935806),o(1676441343),o(1473099705),o(1638975375),o(1761986296),o(1000347691),o(1766687836),o(1850633335),o(1647593115),o(1759747379),},
+        South = {o(1577740922),o(1143889656),o(1006986646),o(1594870530),o(1559842960),o(1473628983),o(1420102205),o(1486205209),o(1233739683),o(1308707768),o(1079730291),o(1675663874),o(1766389982),o(1207600764),o(1370802294),o(1635072215),o(1419352678),o(1684325008),o(1224182486),o(1311441714),},
+        West = {o(1311378267),o(1295123884),o(1646311113),o(1468973593),o(1640924361),o(1772270689),o(1418485812),o(1402159269),o(1325818117),o(1198904486),o(1742046082),o(1372299557),o(1506397723),o(1418598979),o(1193945651),o(1866288596),o(1316873046),o(1824460756),o(1010079014),o(1532834218),o(1327077190),o(1566832320),o(1604669859),o(1805465064),o(1578810126),o(1714288519),o(1678390933),o(1469083918),},},
+	'spawned_corners', {
+        East = {o(1704520206),o(1846042618),o(1685246656),o(1261171530),o(1376804997),},
+        North = {o(1125125336),o(1132405944),o(1467802336),o(1038566120),o(1541106269),},
+        South = {o(1001566779),o(1264934539),o(1040267979),o(1129761632),o(1254153580),},
+        West = {o(1438432616),o(1571687376),o(1086185477),o(1245586056),o(1258781514),},},
+}, nil, 1034109421)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 198600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1564574829)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1336549247)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 201000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1327077190)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 201000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1566832320)
+PlaceObj('Window_Planks_Single_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(168000, 201000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'height', 2,
+}, nil, 1662988653)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 201000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1604669859)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 201000, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1805465064)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 201000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1421678702)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 202200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1578810126)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 202200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1714288519)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 202200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1678390933)
+PlaceObj('WallSlab', {
+	'Pos', point(168000, 202200, 9100),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1469083918)
+PlaceObj('FloorSlab', {
+	'Pos', point(168600, 202200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1500574705)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 201000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1288388187)
+PlaceObj('FloorSlab', {
+	'Pos', point(169800, 202200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1790248978)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1438432616)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1571687376)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1086185477)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 202800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1245586056)
+PlaceObj('RoomCorner', {
+	'Pos', point(168000, 202800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1258781514)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1577740922)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1143889656)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1006986646)
+PlaceObj('WallSlab', {
+	'Pos', point(168600, 202800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1594870530)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1559842960)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1473628983)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1420102205)
+PlaceObj('WallSlab', {
+	'Pos', point(169800, 202800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1486205209)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 201000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1003549633)
+PlaceObj('FloorSlab', {
+	'Pos', point(171000, 202200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1243287476)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1233739683)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1308707768)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1079730291)
+PlaceObj('WallSlab', {
+	'Pos', point(171000, 202800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1675663874)
+PlaceObj('Shanty_WoodenFence_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(57, 43, 28, 255),
+	'EditableColor2', RGBA(57, 43, 28, 255),
+	'EditableColor3', RGBA(57, 43, 28, 255),
+	'Pos', point(164063, 205823, 7805),
+	'Angle', 12790,
+	'Scale', 116,
+	'Axis', point(-2765, 2764, 1219),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1734274818)
+PlaceObj('Shanty_WoodenFence_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(57, 43, 28, 255),
+	'EditableColor2', RGBA(57, 43, 28, 255),
+	'EditableColor3', RGBA(57, 43, 28, 255),
+	'Pos', point(164422, 205823, 8255),
+	'Angle', 12175,
+	'Scale', 116,
+	'Axis', point(-2836, 2836, 829),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1569734330)
+PlaceObj('TreeAttach_VineTrunk_02', {
+	'Pos', point(164541, 206296),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, nil)
+PlaceObj('MilitaryCamp_Toilet_02', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(48, 25, 14, 255),
+	'EditableColor2', RGBA(7, 35, 108, 255),
+	'EditableRoughness2', -70,
+	'EditableMetallic2', 79,
+	'Pos', point(165000, 205800),
+	'Angle', 16200,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1126393503)
+PlaceObj('TreeAttach_VineGround_04', {
+	'Pos', point(165468, 206151),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 0,
+}, nil, nil)
+PlaceObj('CoastalPlant_01_Tree_04', {
+	'Pos', point(164804, 209860),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1112437856)
+PlaceObj('CoastalPlant_01_Tree_03', {
+	'Pos', point(169873, 205301),
+	'Angle', 5856,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1771318964)
+PlaceObj('CoastalPlant_01_Tree_01', {
+	'Pos', point(169489, 205983),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1304824037)
+PlaceObj('CoastalPlant_01_Tree_02', {
+	'Pos', point(170537, 205627),
+	'Angle', 6412,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1120343056)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 197400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1119403188)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 198600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1476329648)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 197400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1334097434)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 197400, 6300),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1616012627)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 197400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1395707379)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 197400, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1496099378)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 197400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1592833678)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 197400, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1654686383)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 197400, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1336956053)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 197400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1855243792)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 197400, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1788262285)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 198600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1429064892)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 198600, 6300),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1489429752)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 198600, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1061146394)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 198600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1518207022)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 198600, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1121214429)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 198600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1403178717)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 198600, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1594628429)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 198600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1717871538)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 198600, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1775561299)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1684001891)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1858045995)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 199800, 6300),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1704484808)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 199800, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1007079042)
+PlaceObj('Door_Shanty_Single_05', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(78, 72, 72, 255),
+	'EditableColor2', RGBA(60, 38, 8, 255),
+	'EditableColor3', RGBA(22, 66, 8, 255),
+	'Pos', point(174000, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 5,
+	'material', "Shanty",
+	'HitPoints', 25,
+}, nil, 1331679193)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1655370637)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 199800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1288129461)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 199800, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1445964147)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 199800, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1166962283)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 199800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1796471804)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 199800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1047852602)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 197400, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1210286066)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(174105, 198450, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 604,
+	'AllowedMask', 782,
+}, nil, 1769955767)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 198600, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1847335657)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 197400, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1630998854)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175573, 198450, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 5,
+	'AllowedMask', 782,
+}, nil, 1032312382)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 198600, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1678240644)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 199800, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1270813925)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 199800, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1350236942)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 201000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1698564301)
+PlaceObj('FloorSlab', {
+	'Pos', point(172200, 202200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1273478758)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 201000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1015755633)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 201000, 6300),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1333259723)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 201000, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1427557363)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 201000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1610075312)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 201000, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1712509160)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 201000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1747653432)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 201000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1130084638)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 201000, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1884988534)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 201000, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1526222473)
+PlaceObj('FloorSlab', {
+	'Pos', point(173400, 202200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1806834161)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 202200, 6300),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1485433892)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 202200, 7000),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1442825402)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 202200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1577474427)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 202200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1015465332)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 202200, 7700),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1848638497)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 202200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1441904365)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 202200, 8400),
+	'Angle', 10800,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "IndoorIndoor",
+	'indoor_material_1', "Wood",
+	'indoor_material_2', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1875901140)
+PlaceObj('WallSlab', {
+	'Pos', point(174000, 202200, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1072032239)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1766389982)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1207600764)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1370802294)
+PlaceObj('WallSlab', {
+	'Pos', point(172200, 202800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1635072215)
+PlaceObj('TropicalPlant_02_Tree_01', {
+	'Pos', point(172184, 203614, 6188),
+	'Scale', 135,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+}, nil, 1332214056)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1419352678)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1684325008)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1224182486)
+PlaceObj('WallSlab', {
+	'Pos', point(173400, 202800, 9100),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1311441714)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 6300),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1440090749)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1001566779)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1209958616)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1264934539)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1561014174)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1040267979)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1114139348)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1736344816)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1129761632)
+PlaceObj('RoomCorner', {
+	'Pos', point(174000, 202800, 9100),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1254153580)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(174105, 200840, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 106,
+	'AllowedMask', 782,
+}, nil, 1282347276)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 201000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1246526657)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(174105, 202675, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1881,
+	'AllowedMask', 782,
+}, nil, 1414884835)
+PlaceObj('FloorSlab', {
+	'Pos', point(174600, 202200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1301499214)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175573, 200840, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1318,
+	'AllowedMask', 782,
+}, nil, 1305045972)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 201000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1359460792)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(175573, 202675, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1437,
+	'AllowedMask', 782,
+}, nil, 1192089552)
+PlaceObj('FloorSlab', {
+	'Pos', point(175800, 202200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1719813123)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 202800, 6300),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1416478838)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1867796974)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1496126385)
+PlaceObj('WallSlab', {
+	'Pos', point(174600, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1107876819)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 202800, 6300),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1136287732)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1072821789)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1296300560)
+PlaceObj('WallSlab', {
+	'Pos', point(175800, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1323917335)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 197400, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1143129461)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176855, 198450, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 5,
+	'AllowedMask', 782,
+}, nil, 1138602646)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 198600, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1022245281)
+PlaceObj('Room', {
+	'AllowedMask', 4294966497,
+	'box', box(174000, 194400, 6300, 180000, 202800, 9100),
+	'seed', 1345802767171604,
+	'position', point(174000, 194400, 6300),
+	'size', point(5, 7, 4),
+	'override_terrain_z', 6826,
+	'name', "Room 1297083488 copy5",
+	'wall_mat', "Wood",
+	'outer_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'inner_wall_mat', "Wood",
+	'inner_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'floor_mat', "WoodScaff",
+	'floor_colors', PlaceObj('ColorizationPropSet', {
+		'EditableColor1', RGBA(69, 58, 39, 255),
+		'EditableColor2', RGBA(52, 45, 41, 255),
+		'EditableColor3', RGBA(0, 0, 0, 255),
+	}),
+	'spawned_windows', {
+        East = {o(1509155429),o(1197345232),},},
+	'spawned_floors', {o(1796711155),o(1181690426),o(1210286066),o(1847335657),o(1270813925),o(1246526657),o(1301499214),o(1797803844),o(1288646311),o(1630998854),o(1678240644),o(1350236942),o(1359460792),o(1719813123),o(1282809469),o(1806746545),o(1143129461),o(1022245281),o(1624896756),o(1613824238),o(1055527516),o(1260373005),o(1020543181),o(1325739475),o(1779305797),o(1678582664),o(1031453228),o(1226715098),o(1390752479),o(1897288999),o(1500331651),o(1760199689),o(1715359036),o(1345118642),o(1863960475),},
+	'spawned_walls', {
+        East = {o(1240986509),o(1412404088),o(1739180225),o(1601845117),o(1672802872),o(1428714851),o(1846364558),o(1431059957),o(1756836151),o(1456411030),o(1250099687),o(1025465989),o(1740698654),o(1016770296),o(1243903626),o(1501942043),o(1768651028),o(1550155464),o(1230891807),o(1113114098),o(1220056225),o(1512158544),o(1780727388),o(1683410553),o(1848767259),o(1805272908),o(1480665782),o(1074669478),},
+        North = {o(1105185093),o(1711770446),o(1665417319),o(1713190899),o(1293758232),o(1840867796),o(1273286054),o(1155683987),o(1767978926),o(1549606584),o(1664849277),o(1078820613),o(1758986018),o(1662513192),o(1207803556),o(1638207268),o(1200529579),o(1037481350),o(1515648092),o(1026797784),},
+        South = {o(1416478838),o(1867796974),o(1496126385),o(1107876819),o(1136287732),o(1072821789),o(1296300560),o(1323917335),o(1671855654),o(1037876882),o(1550234420),o(1734355362),o(1724981958),o(1677135385),o(1410163722),o(1208011145),o(1515415463),o(1395998986),o(1288347906),o(1123132588),},
+        West = {o(1369787921),o(1180132012),o(1259936226),o(1258730837),o(1495073224),o(1548839792),o(1839134084),o(1658883304),o(1616012627),o(1496099378),o(1654686383),o(1336956053),o(1489429752),o(1061146394),o(1121214429),o(1594628429),o(1704484808),o(1007079042),o(1445964147),o(1166962283),o(1333259723),o(1427557363),o(1712509160),o(1884988534),o(1485433892),o(1442825402),o(1848638497),o(1875901140),},},
+	'spawned_corners', {
+        East = {o(1166425257),o(1405642531),o(1017096835),o(1078446989),o(1347284667),},
+        North = {o(1368184701),o(1765878051),o(1300433496),o(1230822578),o(1396465374),},
+        South = {o(1811970016),o(1665455436),o(1390766514),o(1686806276),o(1406481904),},
+        West = {o(1440090749),o(1209958616),o(1561014174),o(1736344816),o(1114139348),},},
+}, nil, 1805156868)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 199800, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1624896756)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 197400, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1325739475)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 198600, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1779305797)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(178682, 198450, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 604,
+	'AllowedMask', 782,
+}, nil, 1621555442)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 197400, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1500331651)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 197400, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1756836151)
+PlaceObj('Window_Planks_Single_03', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(180000, 197400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'subvariant', 3,
+	'height', 2,
+}, nil, 1197345232)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 197400, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1456411030)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 197400, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1250099687)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 197400, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1025465989)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 198600, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1760199689)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(179964, 198450, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 604,
+	'AllowedMask', 782,
+}, nil, 1772500149)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 198600, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1740698654)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 198600, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1016770296)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 198600, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1243903626)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 198600, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1501942043)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 199800, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "WoodScaff",
+}, nil, 1678582664)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 199800, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1715359036)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 199800, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1768651028)
+PlaceObj('Window_Planks_Single_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(32, 35, 47, 255),
+	'EditableRoughness1', 75,
+	'EditableMetallic1', -35,
+	'EditableColor2', RGBA(69, 58, 39, 255),
+	'EditableRoughness2', 72,
+	'EditableMetallic2', -28,
+	'EditableColor3', RGBA(60, 38, 8, 255),
+	'EditableRoughness3', 73,
+	'EditableMetallic3', -26,
+	'Pos', point(180000, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 782,
+	'height', 2,
+}, nil, 1509155429)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 199800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1550155464)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 199800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1230891807)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 199800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1113114098)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176855, 200840, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1318,
+	'AllowedMask', 782,
+}, nil, 1546279279)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 201000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1613824238)
+PlaceObj('FloorSlab', {
+	'Pos', point(177000, 202200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1055527516)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(176855, 202675, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1437,
+	'AllowedMask', 782,
+}, nil, 1486555589)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 202800, 6300),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1671855654)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1037876882)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1550234420)
+PlaceObj('WallSlab', {
+	'Pos', point(177000, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1734355362)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 201000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1031453228)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(178682, 200840, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 106,
+	'AllowedMask', 782,
+}, nil, 1257720074)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178750, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1464,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1532701052)
+PlaceObj('FloorSlab', {
+	'Pos', point(178200, 202200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "WoodScaff",
+}, nil, 1226715098)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(178682, 202675, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1881,
+	'AllowedMask', 782,
+}, nil, 1520949700)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 201000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "WoodScaff",
+}, nil, 1345118642)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(179964, 200840, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 106,
+	'AllowedMask', 782,
+}, nil, 1353710987)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 201000, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1220056225)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 201000, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1512158544)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 201000, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1780727388)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 201000, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1683410553)
+PlaceObj('FloorSlab', {
+	'Pos', point(179400, 202200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "WoodScaff",
+}, nil, 1863960475)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 202200, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1848767259)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 202200, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1805272908)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 202200, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1480665782)
+PlaceObj('WallSlab', {
+	'Pos', point(180000, 202200, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1074669478)
+PlaceObj('Mine_WoodenBeam_Vertical_01', {
+	'ColorizationPalette', "",
+	'EditableColor1', RGBA(79, 71, 67, 255),
+	'EditableColor2', RGBA(79, 63, 50, 255),
+	'EditableColor3', RGBA(79, 63, 50, 255),
+	'Pos', point(179964, 202675, 4877),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1881,
+	'AllowedMask', 782,
+}, nil, 1012956108)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 202800, 6300),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1724981958)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1677135385)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1410163722)
+PlaceObj('WallSlab', {
+	'Pos', point(178200, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1208011145)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 202800, 6300),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 4,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1515415463)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 202800, 7000),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1395998986)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 202800, 7700),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 3,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1288347906)
+PlaceObj('WallSlab', {
+	'Pos', point(179400, 202800, 8400),
+	'Angle', 5400,
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 2,
+	'material', "Wood",
+	'variant', "OutdoorIndoor",
+	'indoor_material_1', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1123132588)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 202800, 6300),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1811970016)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 202800, 7000),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1665455436)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 202800, 7700),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 2,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1390766514)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 202800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 4294967279,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+	'isPlug', true,
+}, nil, 1406481904)
+PlaceObj('RoomCorner', {
+	'Pos', point(180000, 202800, 8400),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'Warped', true,
+	'AllowedMask', 16,
+	'subvariant', 1,
+	'material', "Wood",
+	'forceInvulnerableBecauseOfGameRules', false,
+}, nil, 1686806276)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178750, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1464,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1328456266)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178750, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1464,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1592336448)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3216,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1432163749)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3155,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1280988496)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3155,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1844389762)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(168861, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1820300276)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(168948, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1663503435)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178750, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1033934982)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178837, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1466926051)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(168948, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1120909664)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(168948, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1360333145)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178837, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1423859133)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178837, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1787524976)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2820,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1582292217)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2820,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1126885185)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3875,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1106104077)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3875,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1771821513)
+PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 140965, 5409),
 	'Saturation', 0,
 	'Gamma', RGBA(0, 0, 128, 255),
@@ -15739,6 +33130,15 @@ PlaceObj('WaterPlaneWaves', {
 	'Passability', 0,
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1608785623)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3185,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1700085324)
 PlaceObj('WaterPlaneWaves', {
 	'Pos', point(198667, 150923, 5409),
 	'Saturation', 0,
@@ -15757,6 +33157,3511 @@ PlaceObj('WaterPlaneWaves', {
 	'Passability', 0,
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1826919576)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3844,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1616804178)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3844,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1481437078)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3185,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1479087516)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1653,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1085430689)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3844,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1736181539)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3844,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1171686619)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3981,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1540333502)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3981,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1013044500)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 102,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1850820824)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2913,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1042433385)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 102,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1799876222)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3216,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1523941263)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2913,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1297540369)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 39,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1560207058)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2913,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1586964537)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 694,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1821281738)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2913,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1679474396)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 39,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1178282559)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 694,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1232807822)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2935,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1106295723)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1653,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1041093047)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3981,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1509300703)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3981,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1437615224)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 950,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1294165074)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 950,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1577965432)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3333,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1606498975)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3333,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1086440015)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3333,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1801126183)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3333,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1590685112)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 694,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1240638303)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 694,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1415812740)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2935,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1043368888)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2005,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1317947448)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2005,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1099723675)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2005,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1221951099)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3578,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1344637050)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2005,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1548833699)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3578,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1731028499)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3216,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1770592101)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3155,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1569808791)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 39,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1323376322)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1069,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1780412537)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3155,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1753530720)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1069,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1557178679)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 39,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1758668013)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1069,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1619784874)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2935,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1726083037)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 123,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1733683616)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1069,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1659304791)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 123,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1513311776)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2820,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1839200624)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2820,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1004763931)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 272,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1695687063)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 272,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1500364427)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3875,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1321048289)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3875,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1811000069)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2268,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1054689256)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2268,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1469535244)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 272,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1411508524)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 272,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1464491341)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 537,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1876456684)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 537,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1505210910)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2268,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1374588351)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2268,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1042972088)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1419,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1464913753)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1419,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1188690131)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2935,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1437300783)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 123,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1250580630)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 123,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1198773640)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3578,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1680261257)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2929,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1342141230)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3578,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1071261999)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2929,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1397945946)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2929,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1176133238)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2929,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1331550252)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 537,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1471703408)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 537,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1556014135)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1419,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1685599989)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1419,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1327968830)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1195,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1756194622)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1195,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1372878606)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1195,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1223688844)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1195,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1596873505)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1033,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1141313973)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1033,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1328329370)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1033,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1539696951)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1033,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1071011777)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(109336, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1705697687)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(109336, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1780160184)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(109336, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1563279817)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(119340, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1315063319)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(129356, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1191197335)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(119340, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1545819161)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(119340, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1313261735)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(129356, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1663750674)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(129356, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1338011985)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(109336, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1477220930)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(119340, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1233147761)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(129356, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1665248896)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(139289, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1257787929)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(139289, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1869100857)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(139289, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1852770206)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(149162, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1362625864)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(159051, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1120367837)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(149162, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1024367124)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(149162, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1318332154)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(159051, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1138781747)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(159051, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1860870703)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(139289, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1506975235)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(149162, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1158251471)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(159051, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1090425901)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(168948, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1634872504)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178837, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1848942298)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(168948, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1417029363)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(168948, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1316285290)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178837, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1667418704)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178837, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1086271409)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1777,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1764886337)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1777,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1773521980)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1833,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1536941894)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(168948, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1157484573)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(178837, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1211214160)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1833,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1407980645)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 743,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1547158437)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 743,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1082149916)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 564,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1875748149)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(188701, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 564,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1856359852)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1777,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1086053493)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2928,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1027621210)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1777,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1831769949)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1833,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1797745913)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2928,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1612251169)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2921,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1056809983)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2928,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1009368850)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 683,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1710474620)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2928,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1586166216)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2921,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1540859813)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 683,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1851784641)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3381,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1743719988)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1833,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1137214108)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 743,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1048322371)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2921,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1685337172)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1813,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1847390398)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 743,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1667027215)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1813,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1035673695)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2921,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1830633434)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1813,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1238339469)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3381,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1861375093)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3845,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1578841806)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1813,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1216544280)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3845,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1086175489)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 683,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1691299858)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 683,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1778532828)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3381,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1822863513)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3880,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1681788813)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3880,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1025002538)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3880,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1161458970)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3114,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1233564035)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3880,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1426213744)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3114,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1175884098)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3381,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1154530625)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3845,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1847858834)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3845,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1392836531)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3114,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1894840782)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2048,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1788370028)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3114,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1362510678)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2048,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1721474166)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2048,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1351789120)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2048,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1677371489)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 564,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1871718406)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(198701, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 564,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1816017420)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3348,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1178645364)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3348,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1720908097)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3348,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1605149282)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3348,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1090781005)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3818,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1877409108)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3818,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1623575540)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3818,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1127053392)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3818,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1774406540)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4039,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1327489983)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4039,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1551361557)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4039,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1206124157)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4039,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1788736337)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2959,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1378520286)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 556,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1233359431)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2959,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1264954263)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 556,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1720686654)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 556,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1476025520)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2071,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1238154602)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 556,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1012360334)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2071,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1351407001)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3231,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1798115657)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3077,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1266227565)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3077,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1061668876)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1242,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1082061972)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2071,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1715063592)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2071,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1875946473)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 840,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1840892428)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 840,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1342709176)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 840,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1086056258)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 840,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1144106592)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1242,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1328050544)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 80,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1505545638)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 80,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1684682655)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3231,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1132842369)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3077,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1088104629)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1839,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1114447668)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 632,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1476862127)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3077,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1043554680)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1242,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1079333776)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 632,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1553012423)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1088,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1757368354)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 1225, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1839,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1797263560)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 11204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 632,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1052956915)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 21204, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 632,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1601360683)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 31162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1088,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1178915813)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1242,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1824807023)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1088,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1621053318)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 80,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1064179091)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 80,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1306877352)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2227,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1309696057)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2227,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1302635818)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 41162, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1088,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1621673253)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 51117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2227,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1899731349)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 61117, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2227,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1219797719)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2281,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1273664245)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2281,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1816030141)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2281,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1201013333)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2281,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1650421608)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1072,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1493827278)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1072,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1484834847)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1661,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1133854718)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1661,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1101539732)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 403,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1022484948)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1072,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1352920942)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 430,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1545619530)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1072,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1654992273)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 430,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1057756028)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 430,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1606570698)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3932,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1674871724)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 430,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1067601231)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3932,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1772799689)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 403,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1309901463)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2373,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1239688348)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2373,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1709210031)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2160,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1594791072)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1661,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1765965317)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1661,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1647207559)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3819,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1685338914)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3819,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1005014167)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 403,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1327669351)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3391,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1478528490)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 71096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3819,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1652881788)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 81096, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3819,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1543114198)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 91054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3391,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1219516346)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 403,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1829093789)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2373,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1163025683)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3391,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1194348760)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3542,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1822117505)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2373,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1797456341)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2160,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1502522869)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3542,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1388233861)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1353,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1154371162)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 101054, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3391,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1745411839)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 110986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3542,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1129352796)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 120986, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3542,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1662697300)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 130965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1353,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1337348413)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3932,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1441597289)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3932,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1396214544)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4040,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1486466582)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4040,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1712455495)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4040,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1790658720)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4040,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1044955701)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2160,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1561980892)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 720,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1436880822)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 720,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1094127176)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3692,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1501777601)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3692,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1311280796)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3692,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1784967862)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3582,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1128138207)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3692,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1142782818)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3582,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1415013346)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1347,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1139831705)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1347,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1147358486)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3882,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1831075332)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2160,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1124278229)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1353,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1305110375)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 720,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1437931158)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 720,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1529120214)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1975,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1352699599)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1975,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1347452619)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 140965, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1353,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1341375367)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 150923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1975,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1550555683)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 160923, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1975,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1689656148)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1347,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1434853544)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 487,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1463064212)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1347,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1707699309)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3882,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1354282909)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 487,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1869205866)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1707,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1248811213)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 170745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 487,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1050123132)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 180745, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 487,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1448432006)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 190724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1707,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1268317652)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3582,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1667908248)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2293,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1099193274)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3582,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1489059839)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2293,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1456957737)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2293,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1275366028)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2293,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1486307274)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3882,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1786316023)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 732,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1726412552)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 732,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1593330045)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2715,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1806929312)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2715,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1132511684)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2715,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1484485832)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2715,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1192804015)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3056,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1519794001)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3056,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1070212904)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3056,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1720097404)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3056,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1772927123)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3812,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1784985327)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3812,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1726745166)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4057,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1186940450)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4057,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1054672614)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3882,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1243215263)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 732,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1704337543)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1707,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1543136557)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3421,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1617353787)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 732,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1870591055)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3421,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1150905893)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 200724, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1707,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1374244812)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 210682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3421,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1468752030)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 220682, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3421,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1562567138)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3812,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1008613782)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3812,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1812409262)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1167,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1220604843)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1167,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1896442605)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4057,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1162763926)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 4057,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1506711791)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2938,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1753896500)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2938,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1201902807)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 230637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1167,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1191079747)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 240637, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1167,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1178762686)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 250616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2938,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1028873486)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 260616, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2938,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1083533234)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3001,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1115334797)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3001,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1367880944)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3001,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1825171992)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 513,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1196774670)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3001,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1782704036)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 513,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1280047066)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1912,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1774839265)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1912,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1158103480)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 637,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1115043606)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 513,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1714607185)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 101,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1194546637)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 513,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1813405014)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 101,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1395883630)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 101,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1508827959)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 101,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1529959171)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 637,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1839086905)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 659,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1823233550)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 659,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1594834992)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1912,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1803996814)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3315,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1246728196)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1912,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1456838209)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 637,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1742504027)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3315,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1225962413)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 31,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1188400664)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 270574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3315,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1140013039)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 280574, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3315,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1262550732)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 290506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 31,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1375283760)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 637,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1146914682)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 659,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1416701973)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 31,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1762989627)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3115,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1673795221)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 659,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1514640462)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3115,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1388794507)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 300506, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 31,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1581832135)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 310485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3115,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1595563842)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 320485, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3115,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1595941423)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2272,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1720616113)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2272,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1259409581)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2272,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1866220118)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2272,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1801011500)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2987,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1788289943)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2987,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1129256681)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2987,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1569572700)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2987,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1693531595)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1251,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1032784014)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1251,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1546922661)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 330443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1251,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1310553613)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, 340443, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1251,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1408682947)
 PlaceObj('WaterPlaneWaves', {
 	'Pos', point(128748, -8775, 5409),
 	'Saturation', 0,
@@ -15829,6 +36734,121 @@ PlaceObj('WaterPlaneWaves', {
 	'Passability', 0,
 	'waterpreset', "Ocean_Fortress",
 }, nil, 1780647786)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(208616, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3519,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1520765087)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(218616, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3519,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1374450279)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(228588, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 485,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1115950141)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(238588, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 485,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1885902163)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(248526, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1598,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1260876808)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(258526, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1598,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1392129786)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(268453, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2959,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1829204076)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(278453, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 2959,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1256834355)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(288335, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3231,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1540023472)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(298335, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 3231,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1005076635)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(308252, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1839,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1484081327)
+PlaceObj('WaterPlaneWaves', {
+	'Pos', point(318252, -8775, 5409),
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'CollectionIndex', 1839,
+	'AllowedMask', 4294967279,
+	'Passability', 0,
+	'waterpreset', "Ocean_Fortress",
+}, nil, 1429266105)
+PlaceObj('CollectionsToHidePersistableData', {
+	'Saturation', 0,
+	'Gamma', RGBA(0, 0, 128, 255),
+	'AllowedMask', 4294966497,
+	'room', o(1863347053),
+	'East', {o(1595019221),},
+}, nil, 1073593336)
 
 
 -- objects without Lua object
@@ -15841,15 +36861,23 @@ local p = PlaceAndInit_v5
 
 p("TropicalRockSharp_01",55286,122482,12887,17343,250,2158,333,3465,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",56312,130876,6428,4692,250,-3032,-18,2753,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
-p("TropicalRockSharp_01",82627,125427,2321,4683,250,-2042,916,3430,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",70223,125367,2768,16422,250,729,689,3971,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",73122,129565,2321,4794,250,-936,1670,3620,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",94697,112784,6126,5609,250,-2102,2377,2591,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",82630,125369,2321,4683,250,-2042,916,3430,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",95341,121476,7071,4792,250,-527,1557,3751,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",94721,123401,5195,6977,250,710,1872,3573,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",112095,82829,6118,12494,250,597,508,4020,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",111629,97921,6118,5418,250,1722,-149,3713,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",101803,102472,7738,17407,250,-3549,-1872,822,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",107875,108174,6126,8890,250,-852,1806,3576,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",108943,111284,7738,17807,250,-2300,-2683,2070,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",112871,108999,14778,9529,250,1473,3792,471,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",104073,117896,8675,10345,250,1189,2293,3178,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",116693,106050,6118,19989,250,-1008,3123,2450,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",119448,106220,6118,2492,250,2269,-2191,2612,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",118659,118139,4785,17293,250,2704,1883,2432,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",116059,122053,11396,12965,250,-649,-3929,957,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",124864,117302,3577,19341,250,1681,958,3610,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",127428,124645,3350,18058,250,2963,2478,1361,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",60469,132562,11832,8743,250,-1727,2577,2674,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
@@ -15872,7 +36900,6 @@ p("TropicalPlant_01_Shrub",63827,177585,6950,173,5)
 p("TropicalPlant_01_Sapling",59300,181573,6950,148,5)
 p("TropicalPlant_01_Sapling",61296,185814,6950,94,5)
 p("TropicalPlant_01_Shrub",61752,183711,6950,202,5)
-p("TropicalRockSharp_01",63136,183766,7020,12531,198,-177,-362,4076,3200,2097237)
 p("TropicalPlant_01_Shrub",61013,189967,6950,220,5)
 p("TropicalPlant_01_Sapling",61101,194599,6950,144,5)
 p("TropicalPlant_01_Sapling",60798,196368,6950,197,5)
@@ -15883,6 +36910,8 @@ p("TropicalPlant_01_Sapling",63825,200367,6950,164,5)
 p("TropicalPlant_01_Shrub",65081,200661,6950,134,5)
 p("TropicalRockSharp_02",65912,132883,12776,18192,250,2574,1164,2965,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_02",72729,136691,5326,17420,250,3599,-143,1949,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",81101,132532,1310,15917,250,1922,-178,3612,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",68152,160083,2551,12379,198,-1480,252,3810,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalPlant_01_Shrub",75985,163119,6950,138,5)
 p("TropicalPlant_01_Sapling",80263,156624,6950,63,5)
 p("TropicalPlant_01_Shrub",78477,160889,6950,72,5)
@@ -15921,8 +36950,19 @@ p("TropicalPlant_01_Shrub",86165,174693,6950,96,5)
 p("TropicalPlant_01_Sapling",92605,167020,6950,135,5)
 p("TropicalPlant_01_Shrub",90470,173458,6950,173,5)
 p("TropicalRockSharp_01",96755,191988,5001,2351,250,704,-4010,448,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
-p("TropicalRockSharp_01",107184,174295,5001,6771,250,1744,-817,3614,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("DecPuddle_09",122317,148541,4282131976,11463,1048584)
+p("DecPuddle_11",120097,153170,12137,4282131976,11463,3145736)
+p("DecPuddle_12",123082,157246,12751,4282131976,11463,3145736)
+p("DecPuddle_10",123539,161036,17895,4282131976,11463,3145736)
+p("TropicalPlant_Dead_10",109164,166735,0)
+p("TropicalPlant_Dead_12",112817,166468,7785,16186,135,4078,265,265,2097173)
+p("TropicalPlant_Dead_13",113520,165945,0)
+p("TropicalRockSharp_01",107564,174575,5001,6771,250,1744,-817,3614,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",104269,182527,6101,7010,250,1491,346,3799,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",104823,181654,5001,3788,250,969,-3326,2185,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",106068,192177,5610,14720,250,-127,-1513,3804,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",111945,180410,6101,7275,250,2265,1318,3148,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalPlant_Dead_12",115402,167283,6947,1046,135,2097157)
 p("TropicalPlant_01_Shrub",67654,198626,6950,182,5)
 p("TropicalPlant_01_Shrub",69146,197824,6950,197,5)
 p("TropicalPlant_01_Shrub",73489,200700,6950,72,5)
@@ -15930,18 +36970,154 @@ p("TropicalPlant_01_Shrub",73654,202782,6950,85,5)
 p("TropicalPlant_01_Sapling",67439,206680,6950,93,5)
 p("TropicalPlant_01_Shrub",75475,200492,6950,178,5)
 p("TropicalPlant_01_Sapling",75977,202323,6950,203,5)
+p("TropicalRockSharp_01",81663,218645,4639,12368,250,965,348,3965,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",83067,211305,3039,15616,250,-2276,-1148,3205,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",88770,208419,6009,12978,250,-607,-947,3938,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",95819,197459,9838,17103,250,-1508,2232,3085,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",97569,197133,10041,13882,250,-404,-432,4053,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",97406,202629,10642,3986,250,1046,2851,2748,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",98178,202025,8398,13369,250,1668,-505,3706,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",92444,205503,13009,16127,250,-2450,-239,3273,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",92583,210860,11055,13243,250,1409,652,3790,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",93703,211410,3680,3745,250,-1604,3429,1563,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",96204,209517,3965,12896,250,-1302,-1161,3705,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",91178,216012,668,16934,250,3428,-1080,1963,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",92083,215129,7576,5396,250,-482,4026,573,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",101561,202595,6849,2421,250,922,805,3908,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",100869,203810,5874,5276,250,1633,127,3754,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",104123,200772,7039,12618,250,-2549,-2148,2379,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",99372,208238,6900,19373,250,1158,-372,3911,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",100045,208876,5148,13292,250,-836,1205,3824,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_02",107072,199023,9232,12237,250,-2310,-39,3382,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalPlant_01_Shrub",113815,210331,6944,19800,171,2097157)
+p("TropicalPlant_01_Shrub",112810,212959,6944,19800,145,2097157)
+p("TropicalRockSharp_01",98309,213422,3612,5396,250,-482,4026,573,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",102912,213047,7014,8927,198,1478,673,3760,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalPlant_01_Sapling",110759,213670,6944,19800,72,2097157)
+p("TropicalPlant_01_Sapling",113042,217732,6944,19800,148,2097157)
+p("TropicalPlant_01_Shrub",115914,205858,6944,19800,164,2097157)
+p("TropicalPlant_01_Sapling",117690,205638,6944,19800,172,2097157)
+p("TropicalPlant_01_Shrub",114968,212015,6944,19800,173,2097157)
+p("TropicalPlant_01_Sapling",117903,210201,6944,19800,131,2097157)
+p("TropicalPlant_01_Shrub",117581,212625,6944,19800,140,2097157)
+p("TropicalPlant_01_Sapling",119202,212258,6944,19800,72,2097157)
+p("TropicalPlant_01_Shrub",124454,208999,6944,19800,149,2097157)
+p("TropicalPlant_01_Sapling",124118,211581,6944,19800,216,2097157)
+p("TropicalPlant_01_Shrub",116234,218356,6944,19800,202,2097157)
+p("TropicalPlant_01_Sapling",116891,220406,6944,19800,94,2097157)
+p("TropicalPlant_01_Sapling",120707,217723,6944,19800,141,2097157)
+p("TropicalPlant_01_Shrub",118722,224144,6944,19800,220,2097157)
+p("TropicalPlant_01_Shrub",121794,225154,6944,19800,172,2097157)
+p("TropicalPlant_01_Sapling",121114,228111,6944,19800,144,2097157)
+p("TropicalPlant_01_Shrub",130268,217483,6944,19800,182,2097157)
+p("TropicalPlant_01_Shrub",125212,222755,6944,19800,124,2097157)
+p("TropicalPlant_01_Shrub",129958,222003,6944,19800,97,2097157)
+p("TropicalPlant_01_Shrub",128802,228322,6944,19800,182,2097157)
+p("TropicalPlant_01_Sapling",129234,225689,6944,19800,182,2097157)
+p("TropicalPlant_01_Shrub",129693,226882,6944,19800,197,2097157)
+p("TropicalPlant_01_Sapling",121736,229795,6944,19800,197,2097157)
+p("TropicalPlant_01_Shrub",123088,230635,6944,19800,87,2097157)
+p("TropicalPlant_01_Shrub",124474,230008,6944,19800,90,2097157)
+p("TropicalPlant_01_Sapling",126356,231744,6944,19800,164,2097157)
+p("TropicalPlant_01_Shrub",127591,231371,6944,19800,134,2097157)
+p("TropicalRockSharp_01",129454,251971,-157,2027,250,-1044,-1876,3488,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",170584,75779,2004,11540,250,647,409,4023,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",174351,90400,2004,4551,250,1942,-451,3577,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",181484,96794,2004,19276,250,-390,2263,3392,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",184179,96187,2004,2011,250,2383,-3063,1308,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",185745,99298,2004,17876,250,-2452,3102,1066,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",192474,105316,-537,18452,250,1313,519,3844,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("DecPuddle_12",132625,162127,7499,160,4282131976,11463,3145740)
+p("DecPuddle_09",144183,167828,17100,176,4282131976,11463,3145740)
+p("TropicalPlant_Dead_09",142437,180705,19329,2097152)
+p("TropicalRockAssembly_02",143462,182083,6772,21420,127,532,-3737,1588,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",145751,180419,-4326,15196,250,3349,-1908,1384,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalPlant_Dead_02",149230,180066,2673,2097152)
+p("TropicalPlant_Dead_04",163109,169968,0)
+p("TropicalPlant_Dead_02",150042,180231,20431,2097152)
+p("Village_Lifebelt_03",166106,155877,8229,16665,-447,-4016,667,2097169)
+p("Village_FishnetPile_03",172829,148840,6914,1873,2149602886,2152220806,2151041634,"",1075845633)
+p("Mine_WoodenBeam_Rope_05",176968,151543,7000,5120,2154788221,"",1075843073)
+p("Mine_WoodenBeam_Edge_01",181506,148974,4743,3455,2151892815,2150776655,2150776655,"",1073748737)
+p("Mine_WoodenBeam_Edge_01",181392,151003,4743,10800,371,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",183396,148974,4743,3455,2151892815,2150776655,2150776655,"",1073748737)
+p("Mine_WoodenBeam_Edge_01",183282,151003,4743,10800,371,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Rope_04",180550,151765,6999,2151892815,2150776655,2154788221,"",1073748481)
+p("Mine_WoodenBeam_Edge_01",181506,155000,4743,1032,2151892815,2150776655,2150776655,"",1073748737)
+p("Village_FishnetPile_02",182708,154048,6391,4662,250,-35,4088,2150392918,2154328615,2149852264,"",1075845649)
+p("Mine_WoodenBeam_Edge_01",183396,155000,4743,1032,2151892815,2150776655,2150776655,"",1073748737)
+p("Mine_WoodenBeam_Edge_01",184965,148974,4743,1361,2151892815,2150776655,2150776655,"",1073748737)
+p("Mine_WoodenBeam_Edge_01",185189,151003,4743,10800,1439,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",186855,148974,4743,1361,2151892815,2150776655,2150776655,"",1073748737)
+p("Mine_WoodenBeam_Edge_01",187079,151003,4743,10800,1439,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",184965,155000,4743,1279,2151892815,2150776655,2150776655,"",1073748737)
+p("DecFishnet_01",186040,153811,5826,2097152)
+p("Village_FishnetPile_02",186146,154144,6005,5278,132,491,16,4066,2150392918,2154328615,2149852264,"",1075845653)
+p("Mine_WoodenBeam_Edge_01",186855,155000,4743,1279,2151892815,2150776655,2150776655,"",1073748737)
+p("Mine_WoodenBeam_Edge_01",181392,157029,4743,10800,1081,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",183282,157029,4743,10800,1081,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",185189,157029,4743,10800,449,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",187079,157029,4743,10800,449,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",188762,148974,4743,642,2151892815,2150776655,2150776655,"",1073748737)
+p("Mine_WoodenBeam_Edge_01",188648,151003,4743,10800,1300,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",190652,148974,4743,642,2151892815,2150776655,2150776655,"",1073748737)
+p("TropicalRockAssembly_01",190689,150247,5388,20791,87,-1617,-3460,1478,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("Mine_WoodenBeam_Edge_01",190538,151003,4743,10800,1300,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",188762,155000,4743,744,2151892815,2150776655,2150776655,"",1073748737)
+p("TropicalRockAssembly_01",192145,152790,5428,21055,96,-4094,32,"terrainchunk",10,0,0,40,60,10,40,60,2228241)
+p("Mine_WoodenBeam_Edge_01",190652,155000,4743,744,2151892815,2150776655,2150776655,"",1073748737)
+p("Mine_WoodenBeam_Edge_01",188648,157029,4743,10800,2402,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",190538,157029,4743,10800,2402,2151892815,2150776655,2150776655,"",1075845889)
+p("DecStreetFisher_01",165422,186740,8381,10800,174,-2896,0,2896,2097173)
+p("WallExt_Sticks_Wall_ExEx_Broken_R_02",168752,182334,6682,15626,-478,511,4035,2150182196,"",1075839505)
+p("Mine_WoodenBeam_Edge_01",168142,194536,4711,16200,4069,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",168142,196426,4711,16200,4069,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",176999,183756,4737,2151892815,2150776655,2150776655,"",1073748481)
+p("TropicalRockAssembly_02",178903,182858,5512,649,66,-2011,2989,1947,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("WallExt_Sticks_Wall_ExEx_02",179050,183072,15213,1461,2004,3259,2150182196,"",1075839504)
+p("Mine_WoodenBeam_Edge_01",179387,183756,4737,2151892815,2150776655,2150776655,"",1073748481)
+p("Mine_WoodenBeam_Edge_01",176999,187029,4737,10800,2151892815,2150776655,2150776655,"",1075845633)
+p("TropicalRockSharp_01",177676,186942,4763,10382,56,387,531,4042,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("Mine_WoodenBeam_Edge_01",179387,187029,4737,10800,2151892815,2150776655,2150776655,"",1075845633)
+p("TropicalRockAssembly_01",173346,190972,6193,21209,-56,-3740,1669,"terrainchunk",10,0,0,40,60,10,40,60,2228241)
+p("TropicalRockAssembly_02",175830,190523,5839,21209,-56,-3740,1669,"terrainchunk",10,0,0,40,60,10,40,60,2228241)
+p("TropicalRockSharp_01",173288,194833,3765,16064,91,-393,-316,4064,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("Floor_WoodScaff_ParapetCorner_01",177000,188999,6300,2150054469,2150182196,2150182196,"",1073748481)
+p("Mine_WoodenBeam_Edge_01",177534,189569,4004,10800,2151892815,2150776655,2150776655,"",1075845633)
 p("TropicalRockSharp_01",194947,167075,2024,17498,250,-1000,2458,3119,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",192880,170626,5634,7640,250,267,3090,2676,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",193391,171693,5634,14580,170,-3183,702,2479,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",180265,182146,4531,12448,56,1748,265,3694,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockAssembly_02",180281,183174,5412,21295,102,1315,-501,3846,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("Mine_WoodenBeam_Edge_01",181508,183756,4737,2151892815,2150776655,2150776655,"",1073748481)
+p("Mine_WoodenBeam_Edge_01",183481,183756,4737,2151892815,2150776655,2150776655,"",1073748481)
+p("Mine_WoodenBeam_Edge_01",181508,187029,4737,10800,2151892815,2150776655,2150776655,"",1075845633)
+p("Mine_WoodenBeam_Edge_01",183481,187029,4737,10800,2151892815,2150776655,2150776655,"",1075845633)
+p("TropicalPlant_01_Shrub",131218,223981,6944,19800,117,2097157)
+p("TropicalPlant_01_Shrub",134892,227201,6944,19800,72,2097157)
+p("TropicalPlant_01_Shrub",136076,228921,6944,19800,85,2097157)
+p("DecPuddle_09",163179,205330,6448,17100,102,4282131976,11463,3145741)
+p("TropicalRockSharp_01",147685,222618,6162,17775,205,-3129,-1338,2280,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",148135,229112,4867,8752,250,1767,3694,88,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",148135,229112,4867,15392,250,-2912,-1236,2601,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",158247,220472,-711,3680,250,-298,-1187,3908,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",136770,242043,2384,5636,250,1492,-339,3799,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",140850,235651,2664,7329,250,1277,49,3891,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",147658,230711,6513,8385,250,2259,661,3351,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",150881,239934,2664,7218,205,1765,875,3591,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("Mine_WoodenBeam_Edge_01",168142,197860,4711,16200,1620,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",168142,199750,4711,16200,1620,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",168142,200787,4711,16200,2432,2151892815,2150776655,2150776655,"",1075845889)
+p("Mine_WoodenBeam_Edge_01",168142,202677,4711,16200,2432,2151892815,2150776655,2150776655,"",1075845889)
 p("TropicalRockSharp_01",169836,212785,1830,4723,250,1080,-524,3916,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",173435,201426,3765,16064,91,-393,-316,4064,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockAssembly_01",175043,204352,5874,2880,160,356,513,4048,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",178174,208071,1830,10635,250,921,808,3908,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",178094,210379,1683,12782,250,580,-294,4044,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",168867,215299,7599,14521,250,1205,3607,1520,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",169549,215532,1830,7329,250,1277,49,3891,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",177593,226964,4225,15489,250,1805,3665,282,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 p("TropicalRockSharp_01",193232,209178,1830,17865,250,86,1470,3822,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",200061,168792,1319,7076,250,-90,2730,3052,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
+p("TropicalRockSharp_01",208048,176511,-1603,18181,250,2688,1285,2810,"terrainchunk",10,0,0,40,60,10,40,60,2228245)
 LoadPersistFlagTables()

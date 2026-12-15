@@ -196,6 +196,7 @@
 	{
 		Groups = {
 			"HermanShaking",
+			"Herman",
 		},
 		SpecificBanters = {
 			"Herman_01_trapped_1",
@@ -213,7 +214,7 @@
 			},
 		},
 		map = "qJApdx",
-		name = "UnitMarker#772 (HermanShaking)",
+		name = "UnitMarker#772 (HermanShaking, Herman)",
 		path = "UnitMarker ",
 		type = "UnitMarker",
 	},
