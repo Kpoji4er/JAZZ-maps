@@ -587,7 +587,7 @@ return {
 					'MapTier', 40,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(230692696131, "Landsbach"),
+					'display_name', T(230692696131, "Ландсбах"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Urban",
@@ -623,7 +623,7 @@ return {
 					'MapTier', 40,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(246964272688, "Drachenberg Mine"),
+					'display_name', T(246964272688, "Шахта Драхенберг"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Highlands",
@@ -686,7 +686,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "A25",
-					'display_name', T(765521273692, "Diesel Klinik"),
+					'display_name', T(765521273692, "Клиника «Дизель»"),
 					'discovered', false,
 					'InitialSquads', {
 						"Klinik",
@@ -711,6 +711,9 @@ return {
 					'Id', "A24",
 					'Map', "f7ufzi",
 					'modId', "FhNNYd",
+					'display_name', T(981000000358, "Горная дорога"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -728,7 +731,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "A24",
-					'display_name', T(828544218367, "U-Bahn Station A"),
+					'display_name', T(828544218367, "Станция метро A"),
 					'discovered', false,
 					'InitialSquads', {
 						"SmallStations",
@@ -756,6 +759,8 @@ return {
 					'Map', "gmeyzDK",
 					'modId', "FhNNYd",
 					'display_name', T(408527180450, "Термитник"),
+					'TerrainType', "Wasteland",
+					'WeatherZone', "Barrens",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 					'image', "Mod/FhNNYd/Images/Jagged Alliance 3 _ 18.png",
@@ -773,7 +778,7 @@ return {
 					'Id', "A20",
 					'Map', "JzA20Pl",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, "Болванка"),
+					'display_name', T(412649826915, "Пусто"),
 					'TerrainType', "Wasteland",
 					'WeatherZone', "Barrens",
 					'bidirectionalRoadApply', true,
@@ -835,6 +840,9 @@ return {
 					'Id', "A16",
 					'Map', "huAQKFA",
 					'modId', "FhNNYd",
+					'display_name', T(981000000368, "Пусто"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East", "West" ),
 					'bidirectionalBlockApply', true,
@@ -850,7 +858,7 @@ return {
 					'Map', "onJGJze",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(781205272716, "Hill Station"),
+					'display_name', T(781205272716, "Горная станция"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'PatrolRespawnTime', 504000,
@@ -909,7 +917,7 @@ return {
 					'Id', "A14",
 					'Map', "JzA14Pl",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, "Болванка"),
+					'display_name', T(412649826915, "Пусто"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -929,6 +937,8 @@ return {
 					'Map', "GWkvH6",
 					'modId', "FhNNYd",
 					'display_name', T(425893484624, "Военный аванпост - Горный"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -943,7 +953,7 @@ return {
 					'Map', "UfXn5Ky",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(964205144819, "Highlands"),
+					'display_name', T(964205144819, "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -968,7 +978,7 @@ return {
 					'Id', "A11",
 					'Map', "JzA11Pl",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, "Болванка"),
+					'display_name', T(412649826915, "Пусто"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -989,7 +999,7 @@ return {
 					'Id', "A9",
 					'Map', "KKzpYnk",
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, "Highlands"),
+					'display_name', T(109599909548, "Высокогорье"),
 					'TerrainType', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -1006,7 +1016,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(189910903608, "Diamond Red"),
+					'display_name', T(189910903608, "Даймонд-Ред"),
 					'WeatherZone', "SavannahNorth",
 					'Mine', true,
 					'DailyIncome', 5000,
@@ -1110,7 +1120,7 @@ return {
 					'Map', "WfHkNqA",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, "Highlands"),
+					'display_name', T(109599909548, "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -1136,7 +1146,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "A5",
-					'display_name', T(973030525390, "Lost Basin"),
+					'display_name', T(973030525390, "Затерянная котловина"),
 					'discovered', false,
 					'Intel', false,
 					'bidirectionalRoadApply', true,
@@ -1158,6 +1168,7 @@ return {
 					'Id', "A3",
 					'Map', "PYphSvk",
 					'modId', "FhNNYd",
+					'display_name', T(981000000355, "Берег саванны"),
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -1171,6 +1182,7 @@ return {
 					'Id', "A2",
 					'Map', "PLg5q3T",
 					'modId', "FhNNYd",
+					'display_name', T(981000000354, "Берег саванны"),
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -1184,6 +1196,7 @@ return {
 					'Id', "A1",
 					'Map', "rmmxFC",
 					'modId', "FhNNYd",
+					'display_name', T(981000000353, "Берег саванны"),
 					'RunLoyaltyLogic', false,
 					'Passability', "Land and Water",
 				}),
@@ -1204,7 +1217,7 @@ return {
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
 					'Label2', "Boss",
-					'display_name', T(111536912824, "The Eagle's Nest"),
+					'display_name', T(111536912824, "Орлиное гнездо"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'Guardpost', true,
@@ -1274,6 +1287,9 @@ return {
 					'Id', "B24",
 					'Map', "jHVi6rd",
 					'modId', "FhNNYd",
+					'display_name', T(981000000359, "Горная дорога"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -1287,7 +1303,7 @@ return {
 					'Id', "B17",
 					'Map', "PKLpuCd",
 					'modId', "FhNNYd",
-					'display_name', T(978218324840, 'Санаторий "Лазурь"'),
+					'display_name', T(981000000360, "Санаторий «Лазурь»"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'Donations', true,
@@ -1311,7 +1327,7 @@ return {
 					'Id', "B14",
 					'Map', "JzB14Pl",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, "Болванка"),
+					'display_name', T(412649826915, "Пусто"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -1331,7 +1347,7 @@ return {
 					'Map', "kATGgxm",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(107689269757, "Middle of Nowhere"),
+					'display_name', T(107689269757, "Глухомань"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'InterestingSector', true,
@@ -1358,6 +1374,7 @@ return {
 					'Id', "B11",
 					'Map', "LHAJjiL",
 					'modId', "FhNNYd",
+					'display_name', T(981000000369, "Пусто"),
 					'bidirectionalRoadApply', true,
 					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
@@ -1373,7 +1390,7 @@ return {
 					'Map', "sVQSE5",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, "Highlands"),
+					'display_name', T(109599909548, "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -1398,6 +1415,7 @@ return {
 					'Id', "B8",
 					'Map', "KkQtCPH",
 					'modId', "FhNNYd",
+					'display_name', T(981000000370, "Пусто"),
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
@@ -1413,7 +1431,7 @@ return {
 					'Map', "LdfuGnn",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(907365526416, "Middle of Elsewhere"),
+					'display_name', T(907365526416, "Где-то ещё"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -1433,7 +1451,7 @@ return {
 					'Map', "idDivnV",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(785363607069, "Savanna Cave"),
+					'display_name', T(785363607069, "Пещера в саванне"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East" ),
@@ -1459,6 +1477,7 @@ return {
 					'Id', "B6",
 					'Map', "dic4Pz",
 					'modId', "FhNNYd",
+					'display_name', T(981000000371, "Пусто"),
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -1472,6 +1491,7 @@ return {
 					'Id', "B5",
 					'Map', "HPLC7p",
 					'modId', "FhNNYd",
+					'display_name', T(981000000357, "Берег саванны"),
 					'bidirectionalRoadApply', true,
 					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
@@ -1486,6 +1506,7 @@ return {
 					'Id', "B4",
 					'Map', "kQEvRTX",
 					'modId', "FhNNYd",
+					'display_name', T(981000000356, "Берег саванны"),
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -1504,7 +1525,7 @@ return {
 					'Map', "SexCTTP",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(130761115220, "Barrens"),
+					'display_name', T(130761115220, "Пустоши"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -1527,6 +1548,9 @@ return {
 					'Id', "C28",
 					'Map', "buta66w",
 					'modId', "FhNNYd",
+					'display_name', T(981000000372, "Пусто"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -1539,7 +1563,9 @@ return {
 					'Id', "C27",
 					'Map', "nyAYoYY",
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, "Highlands"),
+					'display_name', T(109599909548, "Высокогорье"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -1554,7 +1580,7 @@ return {
 					'Map', "3vhEUg",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(592928139416, "Clifftop Overlook"),
+					'display_name', T(592928139416, "Обзорный утёс"),
 					'TerrainType', "Wasteland",
 					'WeatherZone', "Barrens",
 					'ForceConflict', true,
@@ -1586,7 +1612,7 @@ return {
 					'Map', "ew4nkhg",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(426114319628, "Dead Animal Crossing"),
+					'display_name', T(426114319628, "Перекрёсток дохлых зверей"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -1623,7 +1649,7 @@ return {
 					'Map', "mdV5qwe",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(774425543634, "Barrens"),
+					'display_name', T(774425543634, "Пустоши"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -1653,7 +1679,7 @@ return {
 					'Map', "uP4JNpT",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(354140743120, "Barrens"),
+					'display_name', T(354140743120, "Пустоши"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'PatrolRespawnTime', 1800000,
@@ -1682,7 +1708,7 @@ return {
 					'Id', "C21",
 					'Map', "UdKjHPL",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, "Болванка"),
+					'display_name', T(412649826915, "Пусто"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -1702,7 +1728,8 @@ return {
 					'Map', "fM3uffW",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(607387504891, "Old Gas Station"),
+					'display_name', T(607387504891, "Старая бензоколонка"),
+					'TerrainType', "Wasteland",
 					'WeatherZone', "Highlands",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
@@ -1733,6 +1760,9 @@ return {
 					'Id', "C14",
 					'Map', "c6zqMfR",
 					'modId', "FhNNYd",
+					'display_name', T(981000000373, "Пусто"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East", "South", "West" ),
 					'bidirectionalBlockApply', true,
@@ -1748,7 +1778,7 @@ return {
 					'Map', "cSypFKz",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, "Highlands"),
+					'display_name', T(109599909548, "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -1776,7 +1806,7 @@ return {
 					'Map', "uSeN6U",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(292780704413, "The PitStop"),
+					'display_name', T(292780704413, "Пит-стоп"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -1808,7 +1838,7 @@ return {
 					'Map', "PjNRUc7",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(791011159552, "Savanna"),
+					'display_name', T(791011159552, "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -1839,7 +1869,7 @@ return {
 					'Map', "aoNitXa",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(771114970857, "Savanna"),
+					'display_name', T(771114970857, "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -1871,7 +1901,7 @@ return {
 					'Map', "pEfrj37",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(868894864770, "Savanna Coast"),
+					'display_name', T(868894864770, "Побережье саванны"),
 					'WeatherZone', "SavannahNorth",
 					'Passability', "Land and Water",
 					'InitialSquads', {
@@ -1916,7 +1946,7 @@ return {
 					'Map', "ruSomEb",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(375119513470, "Sturmwasser Island"),
+					'display_name', T(375119513470, "Остров Штурмвассер"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -1948,7 +1978,7 @@ return {
 					'MapTier', 50,
 					'Label1', "Special",
 					'modId', "FhNNYd",
-					'display_name', T(685901275490, "The Fracture"),
+					'display_name', T(685901275490, "Разлом"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'Guardpost', true,
@@ -2013,7 +2043,7 @@ return {
 					'Map', "saFGCtu",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(869195336024, "Sturmwasser Canyon"),
+					'display_name', T(869195336024, "Каньон Штурмвассер"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -2052,7 +2082,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "D26",
-					'display_name', T(592602310517, "Freeloader's Cavern"),
+					'display_name', T(592602310517, "Пещера Халявщика"),
 					'discovered', false,
 					'ForceConflict', true,
 					'Intel', false,
@@ -2075,7 +2105,7 @@ return {
 					'Map', "KMykuzc",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(271555251523, "Stone Stairs"),
+					'display_name', T(271555251523, "Каменная лестница"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'ForceConflict', true,
@@ -2108,7 +2138,7 @@ return {
 					'Map', "YFjugXX",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(834500050121, "Oasis"),
+					'display_name', T(834500050121, "Оазис"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -2133,6 +2163,9 @@ return {
 					'Id', "D20",
 					'Map', "YVhr4j4",
 					'modId', "FhNNYd",
+					'display_name', T(981000000374, "Пусто"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -2148,13 +2181,14 @@ return {
 					'MapTier', 10,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(929083374712, "Camp Grand Prix"),
+					'display_name', T(929083374712, "Лагерь Гран-При"),
+					'TerrainType', "Wasteland",
 					'WeatherZone', "Highlands",
 					'Guardpost', true,
 					'PatrolRespawnTime', 432000,
 					'TargetSectors', {
 						"C14",
-						"G25",
+						"G27",
 						"O16",
 						"N13",
 						"N12",
@@ -2248,7 +2282,7 @@ return {
 					'Map', "R7UehFq",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(623794348368, "Highlands"),
+					'display_name', T(623794348368, "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -2298,7 +2332,7 @@ return {
 					'Map', "LisTWbY",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(296385373440, "Highlands"),
+					'display_name', T(296385373440, "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -2331,7 +2365,7 @@ return {
 					'Map', "kHpz3Le",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(368294662072, "Highlands"),
+					'display_name', T(368294662072, "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -2365,7 +2399,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(816330931329, "Fosse Noire"),
+					'display_name', T(816330931329, "Фосс-Нуар"),
 					'StickySide', true,
 					'WeatherZone', "SavannahNorth",
 					'City', "Pantagruel",
@@ -2414,7 +2448,7 @@ return {
 					'Map', "Mex7A3j",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(849017194251, "Savanna"),
+					'display_name', T(849017194251, "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -2440,7 +2474,7 @@ return {
 					'Map', "GsWvMvH",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(991978958821, "Savanna"),
+					'display_name', T(991978958821, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
@@ -2473,7 +2507,7 @@ return {
 					'Map', "ezcKxQR",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(108636137949, "Poacher Camp"),
+					'display_name', T(108636137949, "Лагерь браконьеров"),
 					'WeatherZone', "SavannahNorth",
 					'ForceConflict', true,
 					'InitialSquads', {
@@ -2515,7 +2549,7 @@ return {
 					'Map', "GUmGV5h",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(791011159552, "Savanna"),
+					'display_name', T(791011159552, "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -2548,7 +2582,7 @@ return {
 					'Map', "hjqPcAS",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(771114970857, "Savanna"),
+					'display_name', T(771114970857, "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -2584,7 +2618,7 @@ return {
 					'Map', "mkcVqjD",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(283867956906, "Middle of Anywhere"),
+					'display_name', T(283867956906, "Где угодно"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
@@ -2640,7 +2674,7 @@ return {
 					'Map', "kPkuKih",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(699044440017, "Savanna River Bank"),
+					'display_name', T(699044440017, "Берег реки в саванне"),
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
@@ -2663,7 +2697,7 @@ return {
 					'MapTier', 10,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(637147286775, "Pantagruel Downtown"),
+					'display_name', T(637147286775, "Пантагрюэль (Центр)"),
 					'StickySide', true,
 					'TerrainType', "Urban",
 					'WeatherZone', "SavannahNorth",
@@ -2727,7 +2761,7 @@ return {
 					'MapTier', 10,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(580447225647, "Pantagruel Slums"),
+					'display_name', T(580447225647, "Пантагрюэль (Трущобы)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SavannahNorth",
 					'City', "Pantagruel",
@@ -2765,7 +2799,7 @@ return {
 					'MapTier', 10,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(149503142162, "Pantagruel Outskirts"),
+					'display_name', T(149503142162, "Пантагрюэль (Окраины)"),
 					'WeatherZone', "SavannahNorth",
 					'City', "Pantagruel",
 					'ShowCity', true,
@@ -2808,7 +2842,7 @@ return {
 					'Map', "rR7xdLC",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(682201321520, "Savanna"),
+					'display_name', T(682201321520, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -2835,7 +2869,7 @@ return {
 					'Map', "e6ePEPQ",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(105404009840, "Savanna"),
+					'display_name', T(105404009840, "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', {
@@ -2861,7 +2895,7 @@ return {
 					'Map', "RkvfWJw",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(932097434495, "Savanna"),
+					'display_name', T(932097434495, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -2894,7 +2928,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(561867464607, "Camp Savane"),
+					'display_name', T(561867464607, "Лагерь Саван"),
 					'WeatherZone', "SavannahSouth",
 					'Guardpost', true,
 					'PatrolRespawnTime', 576000,
@@ -2973,7 +3007,7 @@ return {
 					'Map', "jRJJaFV",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(342048825717, "Savanna"),
+					'display_name', T(342048825717, "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'TargetSectors', {
 						"E14",
@@ -3017,7 +3051,7 @@ return {
 					'Map', "tjjoSpt",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(978432263239, "Broken Hill Cemetery"),
+					'display_name', T(978432263239, "Кладбище Броукен-Хилл"),
 					'WeatherZone', "SavannahNorth",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -3048,6 +3082,9 @@ return {
 					'Id', "E4",
 					'Map', "WEVSiAR",
 					'modId', "FhNNYd",
+					'display_name', T(981000000361, "Чаячий остров"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "Erny",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -3061,7 +3098,7 @@ return {
 					'Id', "E3",
 					'Map', "X4v4S7",
 					'modId', "FhNNYd",
-					'display_name', T(451604040075, "Seagull Island"),
+					'display_name', T(451604040075, "Чаячий остров"),
 					'TerrainType', "Jungle",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -3084,7 +3121,7 @@ return {
 					'MapTier', 20,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(588901431087, "Ille Morat"),
+					'display_name', T(588901431087, "Иль-Мора"),
 					'TerrainType', "Urban",
 					'WeatherZone', "CursedForest",
 					'City', "IlleMorat",
@@ -3174,6 +3211,27 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
+				'comment', "Болванка F24 (джунгли, проход)",
+				'mapName', "JzF24Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "F24",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "F24",
+					'Map', "JzF24Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000344, "Лес у реки"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "South" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Jungle_Conflict",
+					'MusicExploration', "Jungle_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
 				'comment', "Берег реки в джунглях",
 				'mapName', "QAner5P",
 				'campaignId', "HotDiamonds",
@@ -3183,7 +3241,7 @@ return {
 					'Map', "QAner5P",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(864553029424, "Jungle River Bank"),
+					'display_name', T(864553029424, "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'Passability', "Land and Water",
@@ -3216,7 +3274,7 @@ return {
 					'Map', "XnEjf6n",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(786216029389, "Cursed Forest"),
+					'display_name', T(786216029389, "Проклятый лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
@@ -3260,7 +3318,7 @@ return {
 					'Map', "Qy5dqDn",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(115280237493, "Cursed Forest"),
+					'display_name', T(115280237493, "Проклятый лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
@@ -3319,7 +3377,7 @@ return {
 					'Map', "TNJpJYg",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(697092134355, "Jungle River Bank"),
+					'display_name', T(697092134355, "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'InitialSquads', {
@@ -3360,7 +3418,7 @@ return {
 					'Map', "EtnVji3",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(605614248181, "Refugee Camp"),
+					'display_name', T(605614248181, "Лагерь беженцев"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SavannahSouth",
 					'City', "RefugeeCamp",
@@ -3574,6 +3632,27 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
+				'comment', "Болванка F11 (саванна, проход)",
+				'mapName', "JzF11Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "F11",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "F11",
+					'Map', "JzF11Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000343, "Саванна (Центр)"),
+					'TerrainType', "Savanna",
+					'WeatherZone', "SavannahSouth",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "North", "West" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Savanna_Conflict",
+					'MusicExploration', "Savanna_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
 				'comment', "Саванна",
 				'mapName', "mkLLdVK",
 				'campaignId', "HotDiamonds",
@@ -3583,7 +3662,7 @@ return {
 					'Map', "mkLLdVK",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(503047310675, "Savanna"),
+					'display_name', T(503047310675, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -3600,39 +3679,6 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
-				'comment', "Саванна ( Пожар)",
-				'mapName', "XkdorHn",
-				'campaignId', "HotDiamonds",
-				'sectorId', "F11",
-				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
-					'Id', "F11",
-					'Map', "XkdorHn",
-					'MapTier', 10,
-					'modId', "FhNNYd",
-					'display_name', T(991978958821, "Savanna"),
-					'WeatherZone', "SavannahSouth",
-					'InterestingSector', true,
-					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
-					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = false,
-						South = false,
-						West = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/E07",
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Savanna_Conflict",
-					'MusicExploration', "Savanna_Exploration",
-				}),
-			}),
-			PlaceObj('ModItemSector', {
 				'comment', "Саванна(пожар)",
 				'mapName', "uzPscJH",
 				'campaignId', "HotDiamonds",
@@ -3642,7 +3688,7 @@ return {
 					'Map', "uzPscJH",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(932097434495, "Savanna"),
+					'display_name', T(932097434495, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -3674,7 +3720,7 @@ return {
 					'Map', "cV4TTQL",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(258117774774, "Savanna"),
+					'display_name', T(258117774774, "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -3706,7 +3752,7 @@ return {
 					'Map', "Wz4ej",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(102139312765, "Savanna Coast"),
+					'display_name', T(102139312765, "Побережье саванны"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -3737,6 +3783,7 @@ return {
 					'Id', "F4",
 					'Map', "pLjyyq5",
 					'modId', "FhNNYd",
+					'display_name', T(981000000362, "Чаячий остров"),
 					'TerrainType', "Jungle",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -3757,7 +3804,7 @@ return {
 					'Map', "sCDAnt",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(880605825419, "Wetlands"),
+					'display_name', T(880605825419, "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'InterestingSector', true,
@@ -3843,6 +3890,9 @@ return {
 					'Id', "G28",
 					'Map', "csb3PSJ",
 					'modId', "FhNNYd",
+					'display_name', T(981000000375, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -3851,14 +3901,14 @@ return {
 				'comment', "Шале-де-ла-Пе(Деревня вудуистов)",
 				'mapName', "cUsGPkp",
 				'campaignId', "HotDiamonds",
-				'sectorId', "G25",
+				'sectorId', "G27",
 				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
-					'Id', "G25",
+					'Id', "G27",
 					'Map', "cUsGPkp",
 					'MapTier', 20,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(794687208333, "Chalet de la Paix"),
+					'display_name', T(890000000001067, "Шале-де-ла-Пе"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'Passability', "Land and Water",
@@ -3877,12 +3927,7 @@ return {
 					},
 					'RepairShop', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set({
-	East = false,
-	North = false,
-	South = true,
-	West = true,
-}),
+					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
@@ -3890,7 +3935,6 @@ return {
 	South = false,
 	West = false,
 }),
-					'BlockTravelRiver', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/F13",
 					'Events', {
 						PlaceObj('SE_OnSquadReachSectorCenter', {
@@ -3902,7 +3946,7 @@ return {
 							},
 							'Effects', {
 								PlaceObj('SectorSquadDespawn', {
-									sector_id = "F13",
+									sector_id = "G27",
 								}),
 								PlaceObj('UnitDie', {
 									TargetGroup = "Xavier",
@@ -3921,6 +3965,40 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
+				'comment', "Заброшенная деревня",
+				'mapName', "JzG25Vd",
+				'campaignId', "HotDiamonds",
+				'sectorId', "G25",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "G25",
+					'Map', "JzG25Vd",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000342, "Заброшенная деревня"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
+					'Passability', "Land and Water",
+					'bidirectionalRoadApply', true,
+					'Roads', set({
+	East = false,
+	North = false,
+	South = true,
+	West = true,
+}),
+					'bidirectionalBlockApply', true,
+					'BlockTravel', set({
+	East = false,
+	North = false,
+	South = false,
+	West = false,
+}),
+					'BlockTravelRiver', set( "North" ),
+					'Port', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicExploration', "Village_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
 				'mapName', "imakmKT",
 				'campaignId', "HotDiamonds",
 				'sectorId', "G24",
@@ -3928,6 +4006,9 @@ return {
 					'Id', "G24",
 					'Map', "imakmKT",
 					'modId', "FhNNYd",
+					'display_name', T(981000000376, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
@@ -3941,6 +4022,9 @@ return {
 					'Id', "G23",
 					'Map', "AmyUFr3",
 					'modId', "FhNNYd",
+					'display_name', T(981000000377, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
@@ -3957,7 +4041,7 @@ return {
 					'MapTier', 20,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(612776379237, "Camp Chien Sauvage"),
+					'display_name', T(612776379237, "Лагерь Шьен-Соваж"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'Guardpost', true,
@@ -3965,7 +4049,7 @@ return {
 					'InitialSpawn', true,
 					'TargetSectors', {
 						"E15",
-						"G25",
+						"G27",
 						"K21",
 						"I25",
 						"P19",
@@ -4090,7 +4174,7 @@ return {
 					'Map', "eEi4fwE",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(344714388063, "Cursed Forest"),
+					'display_name', T(344714388063, "Проклятый лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
@@ -4117,7 +4201,7 @@ return {
 					'Map', "cqxkQM",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(893101227500, "Jungle River Bank"),
+					'display_name', T(893101227500, "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -4138,7 +4222,7 @@ return {
 					'Map', "GgmzYs",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(785169160617, "Great Forest"),
+					'display_name', T(785169160617, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -4166,7 +4250,7 @@ return {
 					'Map', "aApUtcM",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(751456951679, "Minefield"),
+					'display_name', T(751456951679, "Минное поле"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -4194,7 +4278,7 @@ return {
 					'Map', "evrj7Dq",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(293659664903, "Savanna"),
+					'display_name', T(293659664903, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -4220,7 +4304,7 @@ return {
 					'Map', "jfUUwFo",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(352010995873, "Savanna"),
+					'display_name', T(352010995873, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East", "North", "South" ),
@@ -4247,7 +4331,7 @@ return {
 					'Map', "Cxu5w7",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(503047310675, "Savanna"),
+					'display_name', T(503047310675, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -4301,7 +4385,7 @@ return {
 					'Map', "GhT3nho",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(191576416065, "Côte d'Azur"),
+					'display_name', T(191576416065, "Лазурный берег"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'Militia', true,
@@ -4385,7 +4469,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(372265675362, "Wassergrab Mining Area"),
+					'display_name', T(372265675362, "Прииск Вассерграб"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'City', "Payak",
@@ -4424,7 +4508,7 @@ return {
 					'Map', "GwkPAyF",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(452842482038, "Bien Chien Island"),
+					'display_name', T(452842482038, "Остров Бьен-Шьен"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
 					'ForceConflict', true,
@@ -4455,7 +4539,7 @@ return {
 					'Map', "fSajNbs",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(905273324952, "Wetlands"),
+					'display_name', T(905273324952, "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'bidirectionalRoadApply', true,
@@ -4476,6 +4560,9 @@ return {
 					'Id', "H28",
 					'Map', "UTHJgsX",
 					'modId', "FhNNYd",
+					'display_name', T(981000000378, "Пусто"),
+					'TerrainType', "Swamp",
+					'WeatherZone', "Wetlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -4490,7 +4577,7 @@ return {
 					'Map', "r5AcnGP",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(128516117143, "Jungle River Bank"),
+					'display_name', T(128516117143, "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'InterestingSector', true,
@@ -4515,6 +4602,9 @@ return {
 					'Id', "H25",
 					'Map', "toH3sCc",
 					'modId', "FhNNYd",
+					'display_name', T(981000000379, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
@@ -4528,6 +4618,9 @@ return {
 					'Id', "H24",
 					'Map', "VdeDkCm",
 					'modId', "FhNNYd",
+					'display_name', T(981000000380, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -4540,6 +4633,9 @@ return {
 					'Id', "H23",
 					'Map', "EvFPKGG",
 					'modId', "FhNNYd",
+					'display_name', T(981000000381, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -4554,7 +4650,7 @@ return {
 					'Map', "a6LhfeS",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(253851641741, "Old Fortifications"),
+					'display_name', T(253851641741, "Старые укрепления"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -4635,7 +4731,7 @@ return {
 					'MapTier', 10,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(647441593762, "Fleatown Flea Market"),
+					'display_name', T(647441593762, "Флитаун (Блошиный рынок)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "GreatForest",
 					'City', "Fleatown",
@@ -4703,7 +4799,7 @@ return {
 					'MapTier', 20,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(473242751429, "Fleatown La Boue"),
+					'display_name', T(473242751429, "Флитаун (Ла-Бу)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "GreatForest",
 					'City', "Fleatown",
@@ -4768,7 +4864,8 @@ return {
 					'Map', "gnTmhJs",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(479373881405, "Jungle"),
+					'display_name', T(479373881405, "Джунгли"),
+					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "South" ),
@@ -4795,7 +4892,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(182607269744, "Mfumu's Mine"),
+					'display_name', T(182607269744, "Шахта Мфуму"),
 					'WeatherZone', "SavannahSouth",
 					'City', "Fleatown",
 					'Mine', true,
@@ -4841,7 +4938,7 @@ return {
 					'Map', "tJYzTJq",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(939476433141, "Savanna"),
+					'display_name', T(939476433141, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -4881,7 +4978,7 @@ return {
 					'Map', "GwWr43D",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(806536099316, "Savanna"),
+					'display_name', T(806536099316, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -4913,7 +5010,7 @@ return {
 					'Map', "qDthgQR",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(651631302344, "Savanna Coast"),
+					'display_name', T(651631302344, "Побережье саванны"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -4941,6 +5038,35 @@ return {
 			'name', "I",
 		}, {
 			PlaceObj('ModItemSector', {
+				'comment', "Хижина ведьмы",
+				'mapName', "Qyf5em7",
+				'campaignId', "HotDiamonds",
+				'sectorId', "I31",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "I31",
+					'Map', "Qyf5em7",
+					'MapTier', 30,
+					'modId', "FhNNYd",
+					'display_name', T(540427053072, "Хижина ведьмы"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'City', "Payak",
+					'InterestingSector', true,
+					'bidirectionalRoadApply', true,
+					'Roads', set({
+	East = false,
+	North = true,
+	South = false,
+	West = false,
+}),
+					'bidirectionalBlockApply', true,
+					'image', "UI/SatelliteView/SectorImages/J18",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "SpecificSpooky_Conflict",
+					'MusicExploration', "SpecificSpooky_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
 				'mapName', "oXnUPL7",
 				'campaignId', "HotDiamonds",
 				'sectorId', "I30",
@@ -4948,6 +5074,9 @@ return {
 					'Id', "I30",
 					'Map', "oXnUPL7",
 					'modId', "FhNNYd",
+					'display_name', T(981000000382, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -4988,6 +5117,9 @@ return {
 					'Id', "I26",
 					'Map', "mizQMt",
 					'modId', "FhNNYd",
+					'display_name', T(981000000383, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -5000,6 +5132,9 @@ return {
 					'Id', "I25",
 					'Map', "eiLScU5",
 					'modId', "FhNNYd",
+					'display_name', T(981000000384, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
@@ -5013,6 +5148,9 @@ return {
 					'Id', "I24",
 					'Map', "nA6NoWn",
 					'modId', "FhNNYd",
+					'display_name', T(981000000385, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -5025,9 +5163,11 @@ return {
 					'Id', "I23",
 					'Map', "VVmrQDi",
 					'modId', "FhNNYd",
+					'display_name', T(981000000386, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set( "South" ),
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -5040,7 +5180,7 @@ return {
 					'Map', "hnJFd4t",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(213555945745, "Great Forest"),
+					'display_name', T(213555945745, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -5073,7 +5213,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "I22",
-					'display_name', T(247989068796, "Secret Tunnel"),
+					'display_name', T(247989068796, "Тайный тоннель"),
 					'discovered', false,
 					'InitialSquads', {
 						"TunnelSentry",
@@ -5125,7 +5265,7 @@ return {
 					'Map', "aqcRXzW",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(868506312221, "Wetlands"),
+					'display_name', T(868506312221, "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'InitialSquads', {
@@ -5155,7 +5295,7 @@ return {
 					'Map', "E3WFaEy",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(549167447088, "Great Forest"),
+					'display_name', T(549167447088, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -5214,7 +5354,8 @@ return {
 					'Map', "KDcPRa7",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(255718656499, "Abandoned Mansion"),
+					'display_name', T(255718656499, "Заброшенный особняк"),
+					'TerrainType', "Jungle",
 					'WeatherZone', "SavannahSouth",
 					'ForceConflict', true,
 					'InitialSquads', {
@@ -5253,7 +5394,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "I16",
-					'display_name', T(330382796368, "Mansion Cellar"),
+					'display_name', T(330382796368, "Подвал особняка"),
 					'discovered', false,
 					'Intel', false,
 					'bidirectionalRoadApply', true,
@@ -5274,7 +5415,7 @@ return {
 					'Map', "PLy7PuR",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(212115428613, "Jungle"),
+					'display_name', T(212115428613, "Джунгли"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -5296,7 +5437,7 @@ return {
 					'Map', "PdvkRLV",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(932097434495, "Savanna"),
+					'display_name', T(932097434495, "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -5322,7 +5463,7 @@ return {
 					'Map', "DojDrmH",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(686125655967, "Savanna Coast"),
+					'display_name', T(686125655967, "Побережье саванны"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -5359,7 +5500,7 @@ return {
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
 					'Label2', "Outpost",
-					'display_name', T(636794988947, "Fort L'Eau Bleu"),
+					'display_name', T(636794988947, "Форт Л'О-Блё"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'City', "ErnieVillage",
@@ -5419,10 +5560,9 @@ return {
 					'BlockTravel', {
 						East = true,
 						North = true,
-						South = false,
+						South = true,
 						West = false,
 					},
-					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/H04",
 					'Events', {
 						PlaceObj('SE_OnConflictStarted', {
@@ -5561,7 +5701,7 @@ return {
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
 					'GroundSector', "I6",
-					'display_name', T(549697085851, "Bunker FB45-68"),
+					'display_name', T(549697085851, "Бункер FB45-68"),
 					'discovered', false,
 					'ForceConflict', true,
 					'Intel', false,
@@ -5590,7 +5730,7 @@ return {
 					'MapTier', 40,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(141041612699, "The Rust"),
+					'display_name', T(141041612699, "Ржавчина"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'Militia', true,
@@ -5641,7 +5781,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(804645601283, "Village of Ernie"),
+					'display_name', T(804645601283, "Деревня Эрни"),
 					'TerrainType', "Urban",
 					'WeatherZone', "Erny",
 					'Passability', "Land and Water",
@@ -5841,7 +5981,6 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -5897,6 +6036,9 @@ return {
 					'Id', "J31",
 					'Map', "updJS3E",
 					'modId', "FhNNYd",
+					'display_name', T(981000000387, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -5941,7 +6083,7 @@ return {
 								}),
 								PlaceObj('PlayerIsInSectors', {
 									Sectors = {
-										"I12",
+										"J29",
 									},
 								}),
 								PlaceObj('GroupIsDead', {
@@ -5984,7 +6126,7 @@ return {
 								}),
 								PlaceObj('PlayerIsInSectors', {
 									Sectors = {
-										"I12",
+										"J29",
 									},
 								}),
 								PlaceObj('QuestIsVariableBool', {
@@ -6004,7 +6146,7 @@ return {
 									MusicCombat = "Battle_Normal",
 									MusicConflict = "SpecificSpooky_Conflict",
 									MusicExploration = "SpecificSpooky_Exploration",
-									SectorID = "I12",
+									SectorID = "J29",
 								}),
 							},
 						}),
@@ -6023,7 +6165,7 @@ return {
 					'Map', "SQASJXH",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(868506312221, "Wetlands"),
+					'display_name', T(868506312221, "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'InitialSquads', {
@@ -6057,7 +6199,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "J28",
-					'display_name', T(648391059464, "U-Bahn Station C"),
+					'display_name', T(648391059464, "Станция метро C"),
 					'discovered', false,
 					'InitialSquads', {
 						"SmallStations",
@@ -6080,8 +6222,31 @@ return {
 					'Id', "J26",
 					'Map', "HKU4Wye",
 					'modId', "FhNNYd",
+					'display_name', T(981000000388, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка J23 (поля/окраина)",
+				'mapName', "JzJ23Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "J23",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "J23",
+					'Map', "JzJ23Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000345, "Окраина у реки"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -6094,7 +6259,8 @@ return {
 					'Map', "PzmTQGD",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(788677023307, "Mudwater Bridge"),
+					'display_name', T(788677023307, "Грязноводный мост"),
+					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'Militia', true,
 					'MaxMilitia', 12,
@@ -6124,38 +6290,6 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
-				'comment', "Старое кладбище",
-				'mapName', "aDTrzgY",
-				'campaignId', "HotDiamonds",
-				'sectorId', "J23",
-				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
-					'Id', "J23",
-					'Map', "aDTrzgY",
-					'MapTier', 30,
-					'modId', "FhNNYd",
-					'display_name', T(717251570912, "Old Graveyard"),
-					'TerrainType', "Farmland",
-					'WeatherZone', "Farmland",
-					'PatrolRespawnTime', 1800000,
-					'EnemySquadsList', {
-						"LegionRaidSquad_01",
-					},
-					'InterestingSector', true,
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
-					'image', "UI/SatelliteView/SectorImages/L17",
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Farmland_Conflict",
-					'MusicExploration', "Farmland_Exploration",
-				}),
-			}),
-			PlaceObj('ModItemSector', {
 				'comment', "Великий лес, фашики тусят в пещере",
 				'mapName', "caEYxx7",
 				'campaignId', "HotDiamonds",
@@ -6165,7 +6299,7 @@ return {
 					'Map', "caEYxx7",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(250036862857, "Great Forest"),
+					'display_name', T(250036862857, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -6189,7 +6323,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "J22",
-					'display_name', T(785033708635, "U-Bahn Station B"),
+					'display_name', T(785033708635, "Станция метро B"),
 					'discovered', false,
 					'InitialSquads', {
 						"BigStation",
@@ -6213,7 +6347,7 @@ return {
 					'Map', "TMAVkEL",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(751456951679, "Minefield"),
+					'display_name', T(751456951679, "Минное поле"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -6246,7 +6380,7 @@ return {
 					'Map', "ihuFJkn",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(386849526320, "Wetlands"),
+					'display_name', T(386849526320, "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'InterestingSector', true,
@@ -6306,7 +6440,7 @@ return {
 					'Map', "ipL6Vk4",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(989088992609, "Burial Grounds"),
+					'display_name', T(989088992609, "Захоронения"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
@@ -6328,7 +6462,7 @@ return {
 					'Map', "GkWADM6",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(491457898220, "Jungle River Bank"),
+					'display_name', T(491457898220, "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -6355,7 +6489,7 @@ return {
 					'Map', "qdha3hm",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(656751822276, "Great Forest"),
+					'display_name', T(656751822276, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -6388,7 +6522,7 @@ return {
 					'Map', "Q3CabXD",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(813854540497, "Savanna River Bank"),
+					'display_name', T(813854540497, "Берег реки в саванне"),
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -6424,7 +6558,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "J15",
-					'display_name', T(744626507262, "Underground Lab"),
+					'display_name', T(744626507262, "Подземная лаборатория"),
 					'never_autoresolve', true,
 					'discovered', false,
 					'ForceConflict', true,
@@ -6554,7 +6688,7 @@ return {
 					'MapTier', 20,
 					'Label1', "Special",
 					'modId', "FhNNYd",
-					'display_name', T(499129490679, "Rimville"),
+					'display_name', T(499129490679, "Римвиль"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Urban",
@@ -6611,7 +6745,7 @@ return {
 					'Map', "mVm5mPU",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(504402203656, "Savanna Coast"),
+					'display_name', T(504402203656, "Побережье саванны"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'Militia', true,
@@ -6655,7 +6789,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(468789385226, "Emerald Coast"),
+					'display_name', T(468789385226, "Изумрудный берег"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'MinFlareCarriers', 12,
@@ -6669,8 +6803,8 @@ return {
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = true,
-	North = false,
-	South = true,
+	North = true,
+	South = false,
 	West = false,
 }),
 					'image', "UI/SatelliteView/SectorImages/I03",
@@ -6816,7 +6950,7 @@ return {
 					'Map', "YFuRKj",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(514347454600, "Twin Manors"),
+					'display_name', T(514347454600, "Поместья-близнецы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'City', "Payak",
@@ -6831,6 +6965,27 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
+				'comment', "Болванка K29 (мост через реку)",
+				'mapName', "JzK29Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "K29",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "K29",
+					'Map', "JzK29Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000346, "Переправа у реки"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "North", "South" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Jungle_Conflict",
+					'MusicExploration', "Jungle_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
 				'comment', "Филер",
 				'mapName', "CR4Rgvg",
 				'campaignId', "HotDiamonds",
@@ -6839,7 +6994,9 @@ return {
 					'Id', "K31",
 					'Map', "CR4Rgvg",
 					'modId', "FhNNYd",
-					'display_name', T(575031690071, "Филер"),
+					'display_name', T(981000000404, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -6848,16 +7005,16 @@ return {
 				'comment', "Подвал санатория",
 				'mapName', "7WHvtx",
 				'campaignId', "HotDiamonds",
-				'sectorId', "K29_Underground",
+				'sectorId', "J30_Underground",
 				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
-					'Id', "K29_Underground",
+					'Id', "J30_Underground",
 					'Map', "7WHvtx",
 					'MapTier', 20,
 					'Label1', "Boss",
 					'modId', "FhNNYd",
 					'Label2', "Dungeon",
 					'RunLoyaltyLogic', false,
-					'GroundSector', "K29",
+					'GroundSector', "J30",
 					'display_name', T(954201546673, "Подвал санатория"),
 					'discovered', false,
 					'bidirectionalRoadApply', true,
@@ -6874,9 +7031,9 @@ return {
 				'comment', "Санаторий",
 				'mapName', "obtSegF",
 				'campaignId', "HotDiamonds",
-				'sectorId', "K29",
+				'sectorId', "J30",
 				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
-					'Id', "K29",
+					'Id', "J30",
 					'Map', "obtSegF",
 					'MapTier', 20,
 					'Label1', "Special",
@@ -6888,7 +7045,6 @@ return {
 					'Hospital', true,
 					'HospitalLocked', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set( "North" ),
 					'ImpassableForEnemies', true,
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/H12",
@@ -6913,6 +7069,9 @@ return {
 					'Id', "K27",
 					'Map', "ALC3Vax",
 					'modId', "FhNNYd",
+					'display_name', T(981000000389, "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -6926,7 +7085,7 @@ return {
 					'Id', "K26",
 					'Map', "HxKeAVE",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, "Болванка"),
+					'display_name', T(412649826915, "Пусто"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -6946,6 +7105,8 @@ return {
 					'Map', "jJLrsG",
 					'modId', "FhNNYd",
 					'display_name', T(316148597610, "Берег реки"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -6960,7 +7121,7 @@ return {
 					'Map', "aVwkXoE",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(282699334168, "Bien Chien Island"),
+					'display_name', T(282699334168, "Остров Бьен-Шьен"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
 					'Passability', "Land and Water",
@@ -6989,7 +7150,7 @@ return {
 					'Map', "P45egwt",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(119007272810, "Bien Chien Island"),
+					'display_name', T(119007272810, "Остров Бьен-Шьен"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
 					'bidirectionalRoadApply', true,
@@ -7022,7 +7183,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(520135539808, "Camp Bien Chien"),
+					'display_name', T(520135539808, "Лагерь Бьен-Шьен"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
 					'Passability', "Land and Water",
@@ -7116,7 +7277,7 @@ return {
 					'Label1', "Special",
 					'modId', "FhNNYd",
 					'Label2', "Dungeon",
-					'display_name', T(784417792360, "Factory Ruins"),
+					'display_name', T(784417792360, "Развалины фабрики"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InitialSquads', {
@@ -7151,7 +7312,9 @@ return {
 					'Id', "K20",
 					'Map', "bwKmGSU",
 					'modId', "FhNNYd",
-					'display_name', T(904960161643, "Болванка"),
+					'display_name', T(904960161643, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -7200,6 +7363,8 @@ return {
 					'Map', "XgdUCn7",
 					'modId', "FhNNYd",
 					'display_name', T(124799308713, "Заброшенный скалистый берег"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "Erny",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -7210,7 +7375,6 @@ return {
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = true,
-	North = true,
 	South = false,
 	West = false,
 }),
@@ -7292,7 +7456,7 @@ return {
 					'MapTier', 40,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(185948484340, "Flag Hill"),
+					'display_name', T(185948484340, "Флаговый холм"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'Militia', true,
@@ -7364,8 +7528,12 @@ return {
 					'MapTier', 10,
 					'modId', "FhNNYd",
 					'display_name', T(890000000020156, "Старая ретрансляционная башня"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "Erny",
 					'bidirectionalRoadApply', true,
+					'Roads', set(),
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "North", "West" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/K2.jpg",
 				}),
 			}),
@@ -7383,7 +7551,7 @@ return {
 					'Map', "GSWNb",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(960290634722, "Farmland"),
+					'display_name', T(960290634722, "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -7402,7 +7570,11 @@ return {
 					'Id', "L29",
 					'Map', "Ka3nbP5",
 					'modId', "FhNNYd",
+					'display_name', T(981000000390, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -7414,6 +7586,9 @@ return {
 					'Id', "L28",
 					'Map', "bYWPd7e",
 					'modId', "FhNNYd",
+					'display_name', T(981000000391, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -7426,6 +7601,9 @@ return {
 					'Id', "L27",
 					'Map', "srKjzx",
 					'modId', "FhNNYd",
+					'display_name', T(981000000392, "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set( "West" ),
@@ -7441,7 +7619,7 @@ return {
 					'Map', "jEeRz5a",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(960290634722, "Farmland"),
+					'display_name', T(960290634722, "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -7468,7 +7646,7 @@ return {
 					'Map', "WEhxnMU",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(797363541950, "Jungle River Bank"),
+					'display_name', T(797363541950, "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
@@ -7488,7 +7666,7 @@ return {
 					'Id', "L19",
 					'Map', "Quohbrz",
 					'modId', "FhNNYd",
-					'display_name', T(368904407254, "Нет локации"),
+					'display_name', T(981000000364, "Речные островки"),
 					'TerrainType', "Swamp",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -7506,7 +7684,7 @@ return {
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
 					'Label2', "Boss",
-					'display_name', T(435786085300, "Fort Brigand"),
+					'display_name', T(435786085300, "Форт Бриганд"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -7540,7 +7718,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "L17",
-					'display_name', T(465909367256, "Underground Tunnel"),
+					'display_name', T(465909367256, "Подземный тоннель"),
 					'discovered', false,
 					'Intel', false,
 					'InterestingSector', true,
@@ -7562,7 +7740,7 @@ return {
 					'Map', "Cpootzp",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(504986718282, "Great Forest"),
+					'display_name', T(504986718282, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -7597,7 +7775,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "L16",
-					'display_name', T(733648875060, "U-Bahn Station D"),
+					'display_name', T(733648875060, "Станция метро D"),
 					'discovered', false,
 					'InitialSquads', {
 						"SmallStations",
@@ -7622,7 +7800,7 @@ return {
 					'MapTier', 50,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(209909493905, "Camp La Barrière"),
+					'display_name', T(209909493905, "Лагерь Ла-Барьер"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'Passability', "Land and Water",
@@ -7631,7 +7809,7 @@ return {
 					'TargetSectors', {
 						"J13",
 						"J14",
-						"G25",
+						"G27",
 						"K15",
 						"A4",
 						"P17",
@@ -7751,7 +7929,7 @@ return {
 					'Id', "L11",
 					'Map', "V4PtNEt",
 					'modId', "FhNNYd",
-					'display_name', T(896730749332, 'Укреп "Центровой"'),
+					'display_name', T(981000000363, "Укреплённый остров"),
 					'TerrainType', "Jungle",
 					'Passability', "Land and Water",
 					'Port', true,
@@ -8046,7 +8224,7 @@ return {
 					'Map', "tP7vqmh",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(696031593743, "Farmland"),
+					'display_name', T(696031593743, "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -8073,7 +8251,7 @@ return {
 					'Map', "PNDrqcf",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(126600612391, "Farmland"),
+					'display_name', T(126600612391, "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -8097,6 +8275,9 @@ return {
 					'Id', "M28",
 					'Map', "u7QMzD",
 					'modId', "FhNNYd",
+					'display_name', T(981000000393, "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -8109,7 +8290,9 @@ return {
 					'Id', "M22",
 					'Map', "YFRrFHK",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, "Болванка"),
+					'display_name', T(412649826915, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -8124,6 +8307,8 @@ return {
 					'Map', "qdVPuVK",
 					'modId', "FhNNYd",
 					'display_name', T(979131970120, "Деревня на болотах"),
+					'TerrainType', "Swamp",
+					'WeatherZone', "EastSwamp",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 					'image', "Mod/FhNNYd/Images/Jagged Alliance 3 _ 28.png",
@@ -8132,7 +8317,7 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
-				'comment', "Филер_2 по пути к пляжу",
+				'comment', "Старый порт",
 				'mapName', "qzVESk5",
 				'campaignId', "HotDiamonds",
 				'sectorId', "M6",
@@ -8170,7 +8355,7 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
-				'comment', "Филер по пути к пляжу",
+				'comment', "Береговая линия",
 				'mapName', "pSwGPnp",
 				'campaignId', "HotDiamonds",
 				'sectorId', "M5",
@@ -8223,7 +8408,7 @@ return {
 					'MapTier', 40,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(890743593540, "The Outlook"),
+					'display_name', T(890743593540, "Смотровая площадка"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'Passability', "Land and Water",
@@ -8397,7 +8582,7 @@ return {
 					'Map', "Den4PN",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(857182189161, "Farmland"),
+					'display_name', T(857182189161, "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -8425,7 +8610,7 @@ return {
 					'Map', "kKvrCA6",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(568113508607, "Farmland"),
+					'display_name', T(568113508607, "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -8452,7 +8637,7 @@ return {
 					'Map', "Rofukov",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(173354836621, "Middle of Somewhere"),
+					'display_name', T(173354836621, "Где-то там"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'InterestingSector', true,
@@ -8460,6 +8645,7 @@ return {
 					'Roads', set({
 	East = false,
 	West = false,
+	South = true,
 }),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/K20",
@@ -8505,7 +8691,7 @@ return {
 					'Map', "HvHnpEm",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(671801258616, "Farmland"),
+					'display_name', T(671801258616, "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'InterestingSector', true,
@@ -8537,6 +8723,9 @@ return {
 					'Id', "N26",
 					'Map', "PCYMGn4",
 					'modId', "FhNNYd",
+					'display_name', T(981000000394, "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -8550,6 +8739,9 @@ return {
 					'Id', "N25",
 					'Map', "nEhGetV",
 					'modId', "FhNNYd",
+					'display_name', T(981000000395, "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -8564,7 +8756,7 @@ return {
 					'Map', "MuKKhYV",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(103040008364, "Farmland"),
+					'display_name', T(103040008364, "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -8596,7 +8788,7 @@ return {
 					'Map', "Qz4yGQr",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(717251570912, "Old Graveyard"),
+					'display_name', T(717251570912, "Старое кладбище"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'PatrolRespawnTime', 1800000,
@@ -8628,7 +8820,7 @@ return {
 					'Map', "UYYHCow",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(707260253276, "Great Forest"),
+					'display_name', T(707260253276, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -8654,7 +8846,7 @@ return {
 					'Map', "DvDj7va",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(880605825419, "Wetlands"),
+					'display_name', T(880605825419, "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'Passability', "Land and Water",
@@ -8678,7 +8870,7 @@ return {
 					'MapTier', 20,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(451163287007, "Port Cacao Docks"),
+					'display_name', T(451163287007, "Порт-Какао (Доки)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
@@ -8727,7 +8919,7 @@ return {
 					'MapTier', 30,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(708524428129, "Port Cacao City"),
+					'display_name', T(708524428129, "Порт-Какао (Город)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
@@ -8810,6 +9002,69 @@ return {
 			'name', "O",
 		}, {
 			PlaceObj('ModItemSector', {
+				'comment', "Болванка O28 (проход к P28)",
+				'mapName', "JzO28Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "O28",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "O28",
+					'Map', "JzO28Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000347, "Западная переправа"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "South", "West" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка O29 (развязка шоссе)",
+				'mapName', "JzO29Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "O29",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "O29",
+					'Map', "JzO29Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000348, "Южная развязка"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North", "South", "West" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка O30 (проход к P30)",
+				'mapName', "JzO30Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "O30",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "O30",
+					'Map', "JzO30Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000349, "Восточное шоссе"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "South", "West" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
 				'mapName', "UTC4i3s",
 				'campaignId', "HotDiamonds",
 				'sectorId', "O27",
@@ -8817,7 +9072,11 @@ return {
 					'Id', "O27",
 					'Map', "UTC4i3s",
 					'modId', "FhNNYd",
+					'display_name', T(981000000396, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set( "North" ),
 				}),
@@ -8830,6 +9089,9 @@ return {
 					'Id', "O26",
 					'Map', "M4QPqEp",
 					'modId', "FhNNYd",
+					'display_name', T(981000000397, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -8842,6 +9104,9 @@ return {
 					'Id', "O25",
 					'Map', "LeWNkwP",
 					'modId', "FhNNYd",
+					'display_name', T(981000000398, "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
@@ -8857,7 +9122,7 @@ return {
 					'Map', "YbeGv36",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(123414445659, "Great Forest"),
+					'display_name', T(123414445659, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -8889,7 +9154,7 @@ return {
 					'Map', "cYPzytW",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(809938488396, "Great Forest"),
+					'display_name', T(809938488396, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -8918,7 +9183,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "O23",
-					'display_name', T(744626507262, "Underground Lab"),
+					'display_name', T(744626507262, "Подземная лаборатория"),
 					'never_autoresolve', true,
 					'discovered', false,
 					'ForceConflict', true,
@@ -9052,7 +9317,7 @@ return {
 					'Map', "HpXRoyW",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(685169154774, "Great Forest"),
+					'display_name', T(685169154774, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -9084,17 +9349,17 @@ return {
 					'Map', "RVMSRbW",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(848825509009, "Great Forest"),
+					'display_name', T(848825509009, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set( "East", "North" ),
+					'Roads', set( "East", "North", "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
 	North = false,
-	South = true,
+	South = false,
 	West = false,
 }),
 					'image', "UI/SatelliteView/SectorImages/L12",
@@ -9144,7 +9409,7 @@ return {
 					'Map', "NYrtAxS",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(389634246053, "Jungle River Bank"),
+					'display_name', T(389634246053, "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -9173,7 +9438,9 @@ return {
 					'Id', "O19",
 					'Map', "FrxvGHX",
 					'modId', "FhNNYd",
-					'display_name', T(704031123646, "Филер"),
+					'display_name', T(981000000405, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -9187,6 +9454,9 @@ return {
 					'Id', "O18",
 					'Map', "RDVTgah",
 					'modId', "FhNNYd",
+					'display_name', T(981000000366, "Мост на Какао"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -9200,6 +9470,9 @@ return {
 					'Id', "O17",
 					'Map', "YTiXWVh",
 					'modId', "FhNNYd",
+					'display_name', T(981000000365, "Великий лес (Дорога)"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -9215,7 +9488,7 @@ return {
 					'MapTier', 20,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(816624650190, "Old Diamond"),
+					'display_name', T(816624650190, "Старый Даймонд"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'City', "PortDiancie",
@@ -9264,7 +9537,9 @@ return {
 					'Id', "O15",
 					'Map', "saxrae7",
 					'modId', "FhNNYd",
-					'display_name', T(890849254213, "Сектор О15 видел? тоже самое"),
+					'display_name', T(981000000406, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -9278,6 +9553,9 @@ return {
 					'Id', "O14",
 					'Map', "tnnLoc",
 					'modId', "FhNNYd",
+					'display_name', T(981000000399, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -9292,7 +9570,7 @@ return {
 					'Map', "KkR53xA",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(323317575390, "The Dump"),
+					'display_name', T(323317575390, "Свалка"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Urban",
@@ -9445,6 +9723,8 @@ return {
 					'Map', "3qduS",
 					'modId', "FhNNYd",
 					'display_name', T(308781253074, "Пригород Какао"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -9458,6 +9738,9 @@ return {
 					'Id', "O10",
 					'Map', "fMWHxtM",
 					'modId', "FhNNYd",
+					'display_name', T(981000000400, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -9474,8 +9757,33 @@ return {
 					'Id', "P30",
 					'Map', "Gjs3iS6",
 					'modId', "FhNNYd",
+					'display_name', T(981000000401, "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка P29 (проход P28-P30)",
+				'mapName', "JzP29Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "P29",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "P29",
+					'Map', "JzP29Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000352, "Южная долина"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North", "West" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -9486,7 +9794,11 @@ return {
 					'Id', "P28",
 					'Map', "bmQQTy7",
 					'modId', "FhNNYd",
+					'display_name', T(981000000402, "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 			}),
@@ -9503,6 +9815,48 @@ return {
 					'TerrainType', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка P20 (дорога с мостом)",
+				'mapName', "JzP20Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "P20",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "P20",
+					'Map', "JzP20Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000350, "Южные джунгли (Мост)"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North", "West" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Jungle_Conflict",
+					'MusicExploration', "Jungle_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Болванка P21 (дорога в джунглях)",
+				'mapName', "JzP21Pl",
+				'campaignId', "HotDiamonds",
+				'sectorId', "P21",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "P21",
+					'Map', "JzP21Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000351, "Южные джунгли"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "North", "West" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Jungle_Conflict",
+					'MusicExploration', "Jungle_Exploration",
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -9556,7 +9910,7 @@ return {
 						"O16",
 						"I18",
 						"I19",
-						"G25",
+						"G27",
 						"L15",
 					},
 					'ExtraDefenderSquads', {
@@ -9668,7 +10022,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "P15",
-					'display_name', T(744626507262, "Underground Lab"),
+					'display_name', T(744626507262, "Подземная лаборатория"),
 					'never_autoresolve', true,
 					'discovered', false,
 					'ForceConflict', true,
@@ -9799,6 +10153,9 @@ return {
 					'Id', "P12",
 					'Map', "ok3MSQ",
 					'modId', "FhNNYd",
+					'display_name', T(981000000403, "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
@@ -9814,7 +10171,7 @@ return {
 					'Map', "cSFjTT",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(471933787811, "Great Forest"),
+					'display_name', T(471933787811, "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InitialSquads', {
@@ -9842,6 +10199,9 @@ return {
 					'Id', "P10",
 					'Map', "qppXxPw",
 					'modId', "FhNNYd",
+					'display_name', T(981000000367, "Великий лес"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -9856,7 +10216,7 @@ return {
 					'Map', "PciM4k",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(389634246053, "Jungle River Bank"),
+					'display_name', T(389634246053, "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -9883,7 +10243,7 @@ return {
 					'Label1', "Dungeon",
 					'modId', "FhNNYd",
 					'Label2', "Boss",
-					'display_name', T(991219243860, "The Good Place"),
+					'display_name', T(991219243860, "Славное местечко"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
@@ -9922,7 +10282,7 @@ return {
 					'Label1', "Dungeon",
 					'modId', "FhNNYd",
 					'GroundSector', "P8",
-					'display_name', T(735717978531, "The Good Place (Underground)"),
+					'display_name', T(735717978531, "Славное местечко (Подвал)"),
 					'discovered', false,
 					'Intel', false,
 					'bidirectionalRoadApply', true,
@@ -9967,6 +10327,14 @@ return {
 		PlaceObj('ModItemCode', {
 			'name', "System_JAZZ_FixModItemSectorCopy",
 			'CodeFileName', "Code/System_JAZZ_FixModItemSectorCopy.lua",
+		}),
+		PlaceObj('ModItemCode', {
+			'name', "System_JAZZ_SubwayShortcuts",
+			'CodeFileName', "Code/System_JAZZ_SubwayShortcuts.lua",
+		}),
+		PlaceObj('ModItemCode', {
+			'name', "System_JAZZ_SectorNamesFix",
+			'CodeFileName', "Code/System_JAZZ_SectorNamesFix.lua",
 		}),
 		PlaceObj('ModItemFolder', {
 			'name', "UI",
@@ -32307,6 +32675,7 @@ return {
 					'Id', "A1",
 					'Map', "rmmxFC",
 					'modId', "FhNNYd",
+					'display_name', T(981000000353, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A1]] "Берег саванны"),
 					'RunLoyaltyLogic', false,
 					'Passability', "Land and Water",
 				}),
@@ -32314,7 +32683,7 @@ return {
 					'Id', "A11",
 					'Map', "JzA11Pl",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A11]] "Болванка"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A11]] "Пусто"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -32330,7 +32699,7 @@ return {
 					'Map', "UfXn5Ky",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(964205144819, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A12]] "Highlands"),
+					'display_name', T(964205144819, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A12]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -32350,6 +32719,8 @@ return {
 					'Map', "GWkvH6",
 					'modId', "FhNNYd",
 					'display_name', T(425893484624, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A13]] "Военный аванпост - Горный"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -32357,7 +32728,7 @@ return {
 					'Id', "A14",
 					'Map', "JzA14Pl",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A14]] "Болванка"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A14]] "Пусто"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -32372,7 +32743,7 @@ return {
 					'Map', "onJGJze",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(781205272716, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A15]] "Hill Station"),
+					'display_name', T(781205272716, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A15]] "Горная станция"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'PatrolRespawnTime', 504000,
@@ -32425,6 +32796,9 @@ return {
 					'Id', "A16",
 					'Map', "huAQKFA",
 					'modId', "FhNNYd",
+					'display_name', T(981000000368, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A16]] "Пусто"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East", "West" ),
 					'bidirectionalBlockApply', true,
@@ -32433,7 +32807,7 @@ return {
 					'Id', "A17",
 					'Map', "A-17 - Wasteland",
 					'MapTier', 40,
-					'display_name', T(774425543634, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A17]] "Barrens"),
+					'display_name', T(774425543634, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A17]] "Пустоши"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -32453,6 +32827,7 @@ return {
 					'Id', "A2",
 					'Map', "PLg5q3T",
 					'modId', "FhNNYd",
+					'display_name', T(981000000354, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A2]] "Берег саванны"),
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -32460,7 +32835,7 @@ return {
 					'Id', "A20",
 					'Map', "JzA20Pl",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A20]] "Болванка"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A20]] "Пусто"),
 					'TerrainType', "Wasteland",
 					'WeatherZone', "Barrens",
 					'bidirectionalRoadApply', true,
@@ -32506,6 +32881,8 @@ return {
 					'Map', "gmeyzDK",
 					'modId', "FhNNYd",
 					'display_name', T(408527180450, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A22]] "Термитник"),
+					'TerrainType', "Wasteland",
+					'WeatherZone', "Barrens",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 					'image', "Mod/FhNNYd/Images/Jagged Alliance 3 _ 18.png",
@@ -32529,6 +32906,9 @@ return {
 					'Id', "A24",
 					'Map', "f7ufzi",
 					'modId', "FhNNYd",
+					'display_name', T(981000000358, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A24]] "Горная дорога"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -32540,7 +32920,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "A24",
-					'display_name', T(828544218367, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A24_Underground]] "U-Bahn Station A"),
+					'display_name', T(828544218367, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A24_Underground]] "Станция метро A"),
 					'discovered', false,
 					'InitialSquads', {
 						"SmallStations",
@@ -32564,7 +32944,7 @@ return {
 					'MapTier', 40,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(246964272688, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A25]] "Drachenberg Mine"),
+					'display_name', T(246964272688, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A25]] "Шахта Драхенберг"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Highlands",
@@ -32621,7 +33001,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "A25",
-					'display_name', T(765521273692, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A25_Underground]] "Diesel Klinik"),
+					'display_name', T(765521273692, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A25_Underground]] "Клиника «Дизель»"),
 					'discovered', false,
 					'InitialSquads', {
 						"Klinik",
@@ -32642,7 +33022,7 @@ return {
 					'MapTier', 40,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(230692696131, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A26]] "Landsbach"),
+					'display_name', T(230692696131, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A26]] "Ландсбах"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Urban",
@@ -32664,18 +33044,6 @@ return {
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Town_Conflict",
 					'MusicExploration', "Town_Exploration",
-				}),
-				PlaceObj('SatelliteSector', {
-					'Id', "A27",
-					'Label1', "Blocked",
-					'Side', "neutral",
-					'StickySide', true,
-					'TerrainType', "Highlands",
-					'Passability', "Blocked",
-					'Intel', false,
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "A27",
@@ -32717,6 +33085,7 @@ return {
 					'Id', "A3",
 					'Map', "PYphSvk",
 					'modId', "FhNNYd",
+					'display_name', T(981000000355, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A3]] "Берег саванны"),
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -32762,7 +33131,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(189910903608, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A4]] "Diamond Red"),
+					'display_name', T(189910903608, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A4]] "Даймонд-Ред"),
 					'WeatherZone', "SavannahNorth",
 					'Mine', true,
 					'DailyIncome', 5000,
@@ -32860,7 +33229,7 @@ return {
 					'Map', "WfHkNqA",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A5]] "Highlands"),
+					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A5]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -32880,7 +33249,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "A5",
-					'display_name', T(973030525390, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A5_Underground]] "Lost Basin"),
+					'display_name', T(973030525390, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A5_Underground]] "Затерянная котловина"),
 					'discovered', false,
 					'Intel', false,
 					'bidirectionalRoadApply', true,
@@ -32895,7 +33264,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "A6",
 					'Label1', "Blocked",
-					'display_name', T(905167264925, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A6]] "Gargantuan Mountains"),
+					'display_name', T(905167264925, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A6]] "Гигантские горы"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Highlands",
@@ -32912,7 +33281,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "A7",
 					'Label1', "Blocked",
-					'display_name', T(542040450114, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A7]] "Gargantuan Mountains"),
+					'display_name', T(542040450114, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A7]] "Гигантские горы"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Blocked",
@@ -32928,7 +33297,7 @@ return {
 					'Id', "A9",
 					'Map', "KKzpYnk",
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A9]] "Highlands"),
+					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for A9]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -32936,7 +33305,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "B1",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B1]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -32951,7 +33320,7 @@ return {
 					'Map', "sVQSE5",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B10]] "Highlands"),
+					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B10]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -32971,6 +33340,7 @@ return {
 					'Id', "B11",
 					'Map', "LHAJjiL",
 					'modId', "FhNNYd",
+					'display_name', T(981000000369, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B11]] "Пусто"),
 					'bidirectionalRoadApply', true,
 					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
@@ -32982,7 +33352,7 @@ return {
 					'MapTier', 30,
 					'RunLoyaltyLogic', false,
 					'GroundSector', "B11",
-					'display_name', T(828544218367, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B11_Underground]] "U-Bahn Station A"),
+					'display_name', T(828544218367, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B11_Underground]] "Станция метро A"),
 					'discovered', false,
 					'InitialSquads', {
 						"SmallStations",
@@ -32998,7 +33368,7 @@ return {
 					'Id', "B14",
 					'Map', "JzB14Pl",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B14]] "Болванка"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B14]] "Пусто"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -33012,7 +33382,7 @@ return {
 					'Map', "kATGgxm",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(107689269757, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B15]] "Middle of Nowhere"),
+					'display_name', T(107689269757, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B15]] "Глухомань"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'InterestingSector', true,
@@ -33046,7 +33416,7 @@ return {
 					'Id', "B17",
 					'Map', "PKLpuCd",
 					'modId', "FhNNYd",
-					'display_name', T(978218324840, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B17]] 'Санаторий "Лазурь"'),
+					'display_name', T(981000000360, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B17]] "Санаторий «Лазурь»"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'Donations', true,
@@ -33064,7 +33434,7 @@ return {
 					'Id', "B18",
 					'Map', "B-18 - Wasteland",
 					'MapTier', 40,
-					'display_name', T(375119513470, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B18]] "Sturmwasser Island"),
+					'display_name', T(375119513470, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B18]] "Остров Штурмвассер"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -33085,7 +33455,7 @@ return {
 					'Id', "B19",
 					'Map', "B-19 - Wasteland",
 					'MapTier', 40,
-					'display_name', T(869195336024, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B19]] "Sturmwasser Canyon"),
+					'display_name', T(869195336024, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B19]] "Каньон Штурмвассер"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -33105,7 +33475,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "B2",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B2]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -33119,7 +33489,7 @@ return {
 					'Id', "B20",
 					'Map', "B-20 - Clifftop Camp",
 					'MapTier', 40,
-					'display_name', T(592928139416, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B20]] "Clifftop Overlook"),
+					'display_name', T(592928139416, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B20]] "Обзорный утёс"),
 					'TerrainType', "Wasteland",
 					'WeatherZone', "Barrens",
 					'ForceConflict', true,
@@ -33173,6 +33543,9 @@ return {
 					'Id', "B24",
 					'Map', "jHVi6rd",
 					'modId', "FhNNYd",
+					'display_name', T(981000000359, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B24]] "Горная дорога"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -33184,34 +33557,6 @@ return {
 					'TerrainType', "Highlands",
 					'Passability', "Blocked",
 					'Intel', false,
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
-				}),
-				PlaceObj('SatelliteSector', {
-					'Id', "B26",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B26]] "River"),
-					'Side', "neutral",
-					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
-					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
-				}),
-				PlaceObj('SatelliteSector', {
-					'Id', "B26",
-					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B26]] "River"),
-					'Side', "neutral",
-					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
-					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
 					'MusicExploration', "Cursed_Exploration",
@@ -33247,7 +33592,7 @@ return {
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
 					'Label2', "Boss",
-					'display_name', T(111536912824, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B28]] "The Eagle's Nest"),
+					'display_name', T(111536912824, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B28]] "Орлиное гнездо"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'Guardpost', true,
@@ -33322,7 +33667,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "B3",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B3]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -33372,6 +33717,7 @@ return {
 					'Id', "B4",
 					'Map', "kQEvRTX",
 					'modId', "FhNNYd",
+					'display_name', T(981000000356, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B4]] "Берег саванны"),
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -33379,6 +33725,7 @@ return {
 					'Id', "B5",
 					'Map', "HPLC7p",
 					'modId', "FhNNYd",
+					'display_name', T(981000000357, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B5]] "Берег саванны"),
 					'bidirectionalRoadApply', true,
 					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
@@ -33387,6 +33734,7 @@ return {
 					'Id', "B6",
 					'Map', "dic4Pz",
 					'modId', "FhNNYd",
+					'display_name', T(981000000371, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B6]] "Пусто"),
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -33395,7 +33743,7 @@ return {
 					'Map', "idDivnV",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(785363607069, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B7]] "Savanna Cave"),
+					'display_name', T(785363607069, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B7]] "Пещера в саванне"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East" ),
@@ -33415,6 +33763,7 @@ return {
 					'Id', "B8",
 					'Map', "KkQtCPH",
 					'modId', "FhNNYd",
+					'display_name', T(981000000370, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B8]] "Пусто"),
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
@@ -33424,7 +33773,7 @@ return {
 					'Map', "LdfuGnn",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(907365526416, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B9]] "Middle of Elsewhere"),
+					'display_name', T(907365526416, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for B9]] "Где-то ещё"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -33436,7 +33785,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C1",
 					'Label1', "Blocked",
-					'display_name', T(969974346859, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C1]] "Sea"),
+					'display_name', T(969974346859, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -33450,7 +33799,7 @@ return {
 					'Id', "C10",
 					'Map', "C-10 - Wasteland",
 					'MapTier', 40,
-					'display_name', T(623794348368, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C10]] "Highlands"),
+					'display_name', T(623794348368, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C10]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'Roads', {
@@ -33488,7 +33837,7 @@ return {
 					'Id', "C11",
 					'Map', "C-11 - Old Gas Station",
 					'MapTier', 40,
-					'display_name', T(607387504891, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C11]] "Old Gas Station"),
+					'display_name', T(607387504891, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C11]] "Старая бензоколонка"),
 					'WeatherZone', "Highlands",
 					'InterestingSector', true,
 					'Roads', {
@@ -33512,7 +33861,7 @@ return {
 					'Map', "uSeN6U",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(292780704413, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C12]] "The PitStop"),
+					'display_name', T(292780704413, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C12]] "Пит-стоп"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -33538,7 +33887,7 @@ return {
 					'Map', "cSypFKz",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C13]] "Highlands"),
+					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C13]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -33559,6 +33908,9 @@ return {
 					'Id', "C14",
 					'Map', "c6zqMfR",
 					'modId', "FhNNYd",
+					'display_name', T(981000000373, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C14]] "Пусто"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East", "South", "West" ),
 					'bidirectionalBlockApply', true,
@@ -33568,7 +33920,8 @@ return {
 					'Map', "fM3uffW",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(607387504891, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C15]] "Old Gas Station"),
+					'display_name', T(607387504891, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C15]] "Старая бензоколонка"),
+					'TerrainType', "Wasteland",
 					'WeatherZone', "Highlands",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
@@ -33594,7 +33947,7 @@ return {
 					'Id', "C16",
 					'Map', "C-16 - Cursed Forest",
 					'MapTier', 20,
-					'display_name', T(344714388063, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C16]] "Cursed Forest"),
+					'display_name', T(344714388063, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C16]] "Проклятый лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'Roads', set( "South" ),
@@ -33611,7 +33964,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C17",
 					'Label1', "Blocked",
-					'display_name', T(598327578809, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C17]] "Dragon's Teeth"),
+					'display_name', T(598327578809, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C17]] "Зубы дракона"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Highlands",
@@ -33629,7 +33982,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C18",
 					'Label1', "Blocked",
-					'display_name', T(609508869604, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C18]] "Dragon's Teeth"),
+					'display_name', T(609508869604, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C18]] "Зубы дракона"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Highlands",
@@ -33648,7 +34001,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C19",
 					'Label1', "Blocked",
-					'display_name', T(217025139872, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C19]] "Dragon's Teeth"),
+					'display_name', T(217025139872, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C19]] "Зубы дракона"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Jungle",
@@ -33669,7 +34022,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C2",
 					'Label1', "Blocked",
-					'display_name', T(559688672673, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C2]] "Sea"),
+					'display_name', T(559688672673, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -33683,7 +34036,7 @@ return {
 					'Id', "C20",
 					'Map', "C-20 - Wasteland",
 					'MapTier', 40,
-					'display_name', T(271555251523, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C20]] "Stone Stairs"),
+					'display_name', T(271555251523, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C20]] "Каменная лестница"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'ForceConflict', true,
@@ -33708,7 +34061,7 @@ return {
 					'Label1', "Dungeon",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "C20",
-					'display_name', T(592602310517, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C20_Underground]] "Freeloader's Cavern"),
+					'display_name', T(592602310517, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C20_Underground]] "Пещера Халявщика"),
 					'discovered', false,
 					'ForceConflict', true,
 					'Intel', false,
@@ -33722,7 +34075,7 @@ return {
 					'Id', "C21",
 					'Map', "UdKjHPL",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C21]] "Болванка"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C21]] "Пусто"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -33736,7 +34089,7 @@ return {
 					'Map', "uP4JNpT",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(354140743120, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C22]] "Barrens"),
+					'display_name', T(354140743120, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C22]] "Пустоши"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'PatrolRespawnTime', 1800000,
@@ -33760,7 +34113,7 @@ return {
 					'Map', "mdV5qwe",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(774425543634, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C23]] "Barrens"),
+					'display_name', T(774425543634, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C23]] "Пустоши"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -33784,7 +34137,7 @@ return {
 					'Map', "ew4nkhg",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(426114319628, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C24]] "Dead Animal Crossing"),
+					'display_name', T(426114319628, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C24]] "Перекрёсток дохлых зверей"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -33827,7 +34180,7 @@ return {
 					'Map', "3vhEUg",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(592928139416, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C26]] "Clifftop Overlook"),
+					'display_name', T(592928139416, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C26]] "Обзорный утёс"),
 					'TerrainType', "Wasteland",
 					'WeatherZone', "Barrens",
 					'ForceConflict', true,
@@ -33852,7 +34205,9 @@ return {
 					'Id', "C27",
 					'Map', "nyAYoYY",
 					'modId', "FhNNYd",
-					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C27]] "Highlands"),
+					'display_name', T(109599909548, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C27]] "Высокогорье"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -33860,6 +34215,9 @@ return {
 					'Id', "C28",
 					'Map', "buta66w",
 					'modId', "FhNNYd",
+					'display_name', T(981000000372, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C28]] "Пусто"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -33868,7 +34226,7 @@ return {
 					'Map', "SexCTTP",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(130761115220, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C29]] "Barrens"),
+					'display_name', T(130761115220, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C29]] "Пустоши"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -33885,7 +34243,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C3",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C3]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -33934,7 +34292,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C4",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C4]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C4]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -33947,7 +34305,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "C5",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C5]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C5]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -33962,7 +34320,7 @@ return {
 					'Map', "pEfrj37",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(868894864770, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C6]] "Savanna Coast"),
+					'display_name', T(868894864770, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C6]] "Побережье саванны"),
 					'WeatherZone', "SavannahNorth",
 					'Passability', "Land and Water",
 					'InitialSquads', {
@@ -33997,7 +34355,7 @@ return {
 					'Map', "aoNitXa",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(771114970857, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C7]] "Savanna"),
+					'display_name', T(771114970857, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C7]] "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -34024,7 +34382,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Dungeon",
 					'GroundSector', "C7",
-					'display_name', T(925017807752, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C7_Underground]] "Fosse Noire Mine"),
+					'display_name', T(925017807752, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C7_Underground]] "Шахта Фосс-Нуар"),
 					'StickySide', true,
 					'City', "Pantagruel",
 					'discovered', false,
@@ -34043,7 +34401,7 @@ return {
 					'Map', "PjNRUc7",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(791011159552, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C8]] "Savanna"),
+					'display_name', T(791011159552, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C8]] "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -34067,7 +34425,7 @@ return {
 					'Id', "C9",
 					'Map', "C-9 - Wasteland",
 					'MapTier', 40,
-					'display_name', T(368294662072, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C9]] "Highlands"),
+					'display_name', T(368294662072, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C9]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'Roads', set( "East" ),
@@ -34084,7 +34442,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "D1",
 					'Label1', "Blocked",
-					'display_name', T(631515697711, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D1]] "Sea"),
+					'display_name', T(631515697711, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -34099,7 +34457,7 @@ return {
 					'Map', "GsWvMvH",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(991978958821, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D10]] "Savanna"),
+					'display_name', T(991978958821, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D10]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
@@ -34126,7 +34484,7 @@ return {
 					'Map', "Mex7A3j",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(849017194251, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D11]] "Savanna"),
+					'display_name', T(849017194251, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D11]] "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -34146,7 +34504,7 @@ return {
 					'Map', "kHpz3Le",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(368294662072, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D12]] "Highlands"),
+					'display_name', T(368294662072, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D12]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -34173,7 +34531,7 @@ return {
 					'Map', "LisTWbY",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(296385373440, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D13]] "Highlands"),
+					'display_name', T(296385373440, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D13]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -34200,7 +34558,7 @@ return {
 					'Map', "R7UehFq",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(623794348368, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D14]] "Highlands"),
+					'display_name', T(623794348368, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D14]] "Высокогорье"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
@@ -34245,7 +34603,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(816330931329, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D15]] "Fosse Noire"),
+					'display_name', T(816330931329, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D15]] "Фосс-Нуар"),
 					'StickySide', true,
 					'WeatherZone', "SavannahNorth",
 					'City', "Pantagruel",
@@ -34287,7 +34645,7 @@ return {
 					'Id', "D16",
 					'Map', "D-16 - Ille Morat Outskirts",
 					'MapTier', 20,
-					'display_name', T(786216029389, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D16]] "Cursed Forest"),
+					'display_name', T(786216029389, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D16]] "Проклятый лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'Roads', set({
@@ -34307,13 +34665,14 @@ return {
 					'MapTier', 10,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(929083374712, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D18]] "Camp Grand Prix"),
+					'display_name', T(929083374712, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D18]] "Лагерь Гран-При"),
+					'TerrainType', "Wasteland",
 					'WeatherZone', "Highlands",
 					'Guardpost', true,
 					'PatrolRespawnTime', 432000,
 					'TargetSectors', {
 						"C14",
-						"G25",
+						"G27",
 						"O16",
 						"N13",
 						"N12",
@@ -34400,7 +34759,7 @@ return {
 					'Id', "D19",
 					'Map', "D-19 - Cursed Forest",
 					'MapTier', 20,
-					'display_name', T(864553029424, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D19]] "Jungle River Bank"),
+					'display_name', T(864553029424, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D19]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'Roads', set({
@@ -34422,7 +34781,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "D2",
 					'Label1', "Blocked",
-					'display_name', T(575455589672, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D2]] "Sea"),
+					'display_name', T(575455589672, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -34436,6 +34795,9 @@ return {
 					'Id', "D20",
 					'Map', "YVhr4j4",
 					'modId', "FhNNYd",
+					'display_name', T(981000000374, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D20]] "Пусто"),
+					'TerrainType', "Highlands",
+					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -34456,7 +34818,7 @@ return {
 					'Map', "YFjugXX",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(834500050121, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D23]] "Oasis"),
+					'display_name', T(834500050121, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D23]] "Оазис"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -34488,7 +34850,7 @@ return {
 					'Map', "KMykuzc",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(271555251523, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D26]] "Stone Stairs"),
+					'display_name', T(271555251523, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D26]] "Каменная лестница"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'ForceConflict', true,
@@ -34518,7 +34880,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "D26",
-					'display_name', T(592602310517, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D26_Underground]] "Freeloader's Cavern"),
+					'display_name', T(592602310517, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D26_Underground]] "Пещера Халявщика"),
 					'discovered', false,
 					'ForceConflict', true,
 					'Intel', false,
@@ -34535,7 +34897,7 @@ return {
 					'Map', "saFGCtu",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(869195336024, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D27]] "Sturmwasser Canyon"),
+					'display_name', T(869195336024, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D27]] "Каньон Штурмвассер"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -34566,7 +34928,7 @@ return {
 					'MapTier', 50,
 					'Label1', "Special",
 					'modId', "FhNNYd",
-					'display_name', T(685901275490, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D28]] "The Fracture"),
+					'display_name', T(685901275490, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D28]] "Разлом"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'Guardpost', true,
@@ -34625,7 +34987,7 @@ return {
 					'Map', "ruSomEb",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(375119513470, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D29]] "Sturmwasser Island"),
+					'display_name', T(375119513470, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D29]] "Остров Штурмвассер"),
 					'TerrainType', "Highlands",
 					'WeatherZone', "Barrens",
 					'InitialSquads', {
@@ -34648,7 +35010,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "D3",
 					'Label1', "Blocked",
-					'display_name', T(973596765237, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D3]] "Sea"),
+					'display_name', T(973596765237, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -34702,7 +35064,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "D4",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D4]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D4]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -34715,7 +35077,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "D5",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D5]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D5]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -34728,7 +35090,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "D6",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D6]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D6]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -34743,7 +35105,7 @@ return {
 					'Map', "hjqPcAS",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(771114970857, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D7]] "Savanna"),
+					'display_name', T(771114970857, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D7]] "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -34769,7 +35131,7 @@ return {
 					'Map', "GUmGV5h",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(791011159552, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D8]] "Savanna"),
+					'display_name', T(791011159552, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D8]] "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -34796,7 +35158,7 @@ return {
 					'Map', "ezcKxQR",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(108636137949, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D9]] "Poacher Camp"),
+					'display_name', T(108636137949, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D9]] "Лагерь браконьеров"),
 					'WeatherZone', "SavannahNorth",
 					'ForceConflict', true,
 					'InitialSquads', {
@@ -34830,7 +35192,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "E1",
 					'Label1', "Blocked",
-					'display_name', T(148124647924, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E1]] "Sea"),
+					'display_name', T(148124647924, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -34846,7 +35208,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(561867464607, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E10]] "Camp Savane"),
+					'display_name', T(561867464607, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E10]] "Лагерь Саван"),
 					'WeatherZone', "SavannahSouth",
 					'Guardpost', true,
 					'PatrolRespawnTime', 576000,
@@ -34919,7 +35281,7 @@ return {
 					'Map', "RkvfWJw",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(932097434495, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E11]] "Savanna"),
+					'display_name', T(932097434495, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E11]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -34945,7 +35307,7 @@ return {
 					'Map', "e6ePEPQ",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(105404009840, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E12]] "Savanna"),
+					'display_name', T(105404009840, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E12]] "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', {
@@ -34965,7 +35327,7 @@ return {
 					'Map', "rR7xdLC",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(682201321520, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E13]] "Savanna"),
+					'display_name', T(682201321520, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E13]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -34987,7 +35349,7 @@ return {
 					'MapTier', 10,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(149503142162, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E14]] "Pantagruel Outskirts"),
+					'display_name', T(149503142162, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E14]] "Пантагрюэль (Окраины)"),
 					'WeatherZone', "SavannahNorth",
 					'City', "Pantagruel",
 					'ShowCity', true,
@@ -35025,7 +35387,7 @@ return {
 					'MapTier', 10,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(580447225647, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E15]] "Pantagruel Slums"),
+					'display_name', T(580447225647, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E15]] "Пантагрюэль (Трущобы)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SavannahNorth",
 					'City', "Pantagruel",
@@ -35057,7 +35419,7 @@ return {
 					'MapTier', 10,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(637147286775, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E16]] "Pantagruel Downtown"),
+					'display_name', T(637147286775, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E16]] "Пантагрюэль (Центр)"),
 					'StickySide', true,
 					'TerrainType', "Urban",
 					'WeatherZone', "SavannahNorth",
@@ -35114,7 +35476,7 @@ return {
 					'Map', "kPkuKih",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(699044440017, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E17]] "Savanna River Bank"),
+					'display_name', T(699044440017, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E17]] "Берег реки в саванне"),
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
@@ -35151,7 +35513,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "E2",
 					'Label1', "Blocked",
-					'display_name', T(494550432902, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E2]] "Sea"),
+					'display_name', T(494550432902, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -35178,7 +35540,7 @@ return {
 					'Map', "mkcVqjD",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(283867956906, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E21]] "Middle of Anywhere"),
+					'display_name', T(283867956906, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E21]] "Где угодно"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
@@ -35229,20 +35591,6 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "E25",
-					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E25]] "River"),
-					'Side', "neutral",
-					'StickySide', true,
-					'TerrainType', "Swamp",
-					'Passability', "Water",
-					'Intel', false,
-					'image', "UI/SatelliteView/SectorImages/_River",
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
-				}),
-				PlaceObj('SatelliteSector', {
-					'Id', "E25",
 					'Label1', "Blocked",
 					'Side', "neutral",
 					'StickySide', true,
@@ -35256,7 +35604,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "E26",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E26]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E26]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -35307,7 +35655,7 @@ return {
 					'Id', "E3",
 					'Map', "X4v4S7",
 					'modId', "FhNNYd",
-					'display_name', T(451604040075, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E3]] "Seagull Island"),
+					'display_name', T(451604040075, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E3]] "Чаячий остров"),
 					'TerrainType', "Jungle",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -35354,6 +35702,9 @@ return {
 					'Id', "E4",
 					'Map', "WEVSiAR",
 					'modId', "FhNNYd",
+					'display_name', T(981000000361, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E4]] "Чаячий остров"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "Erny",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -35372,7 +35723,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "E6",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E6]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E6]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -35385,7 +35736,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "E7",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E7]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E7]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -35400,7 +35751,7 @@ return {
 					'Map', "tjjoSpt",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(978432263239, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E8]] "Broken Hill Cemetery"),
+					'display_name', T(978432263239, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E8]] "Кладбище Броукен-Хилл"),
 					'WeatherZone', "SavannahNorth",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -35426,7 +35777,7 @@ return {
 					'Map', "jRJJaFV",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(342048825717, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E9]] "Savanna"),
+					'display_name', T(342048825717, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E9]] "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'TargetSectors', {
 						"E14",
@@ -35462,7 +35813,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "F1",
 					'Label1', "Blocked",
-					'display_name', T(992844337726, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F1]] "Sea"),
+					'display_name', T(992844337726, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -35477,7 +35828,7 @@ return {
 					'Map', "uzPscJH",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(932097434495, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F10]] "Savanna"),
+					'display_name', T(932097434495, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F10]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -35500,27 +35851,15 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "F11",
-					'Map', "XkdorHn",
-					'MapTier', 10,
+					'Map', "JzF11Pl",
+					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(991978958821, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F11]] "Savanna"),
+					'display_name', T(981000000343, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F11]] "Саванна (Центр)"),
+					'TerrainType', "Savanna",
 					'WeatherZone', "SavannahSouth",
-					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						South = false,
-						West = true,
-					},
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = false,
-						South = false,
-						West = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/E07",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Savanna_Conflict",
 					'MusicExploration', "Savanna_Exploration",
@@ -35532,7 +35871,7 @@ return {
 					'Label1', "Dungeon",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "F11",
-					'display_name', T(600611190579, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F11_Underground]] "The Drop"),
+					'display_name', T(600611190579, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F11_Underground]] "Сброс"),
 					'discovered', false,
 					'Intel', false,
 					'InterestingSector', true,
@@ -35547,7 +35886,7 @@ return {
 					'Map', "mkLLdVK",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(503047310675, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F12]] "Savanna"),
+					'display_name', T(503047310675, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F12]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -35569,7 +35908,7 @@ return {
 					'MapTier', 30,
 					'RunLoyaltyLogic', false,
 					'GroundSector', "F12",
-					'display_name', T(785033708635, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F12_Underground]] "U-Bahn Station B"),
+					'display_name', T(785033708635, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F12_Underground]] "Станция метро B"),
 					'discovered', false,
 					'InitialSquads', {
 						"BigStation",
@@ -35585,7 +35924,7 @@ return {
 					'Map', "EtnVji3",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(605614248181, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F13]] "Refugee Camp"),
+					'display_name', T(605614248181, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F13]] "Лагерь беженцев"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SavannahSouth",
 					'City', "RefugeeCamp",
@@ -35814,7 +36153,7 @@ return {
 					'Map', "TNJpJYg",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(697092134355, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F17]] "Jungle River Bank"),
+					'display_name', T(697092134355, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F17]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'InitialSquads', {
@@ -35868,7 +36207,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "F2",
 					'Label1', "Blocked",
-					'display_name', T(799185194458, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F2]] "Sea"),
+					'display_name', T(799185194458, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -35883,7 +36222,7 @@ return {
 					'Map', "Qy5dqDn",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(115280237493, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F20]] "Cursed Forest"),
+					'display_name', T(115280237493, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F20]] "Проклятый лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
@@ -35925,7 +36264,7 @@ return {
 					'Map', "XnEjf6n",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(786216029389, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F22]] "Cursed Forest"),
+					'display_name', T(786216029389, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F22]] "Проклятый лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
@@ -35938,36 +36277,25 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "F24",
-					'Map', "WYUbI7x",
-					'MapTier', 40,
+					'Map', "JzF24Pl",
+					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(468361198430, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F24]] "Старая бензоколонка"),
-					'WeatherZone', "Highlands",
-					'InterestingSector', true,
+					'display_name', T(981000000344, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F24]] "Лес у реки"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = true,
-						South = true,
-						West = false,
-					},
+					'Roads', set( "East", "South" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = false,
-						South = false,
-						West = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/C11",
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Wasteland_Conflict",
-					'MusicExploration', "Wasteland_Exploration",
+					'MusicConflict', "Jungle_Conflict",
+					'MusicExploration', "Jungle_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "F25",
 					'Map', "QAner5P",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(864553029424, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F25]] "Jungle River Bank"),
+					'display_name', T(864553029424, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F25]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'Passability', "Land and Water",
@@ -35992,7 +36320,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "F26",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F26]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F26]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -36025,7 +36353,7 @@ return {
 					'MapTier', 20,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(588901431087, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F28]] "Ille Morat"),
+					'display_name', T(588901431087, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F28]] "Иль-Мора"),
 					'TerrainType', "Urban",
 					'WeatherZone', "CursedForest",
 					'City', "IlleMorat",
@@ -36106,7 +36434,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "F3",
 					'Label1', "Blocked",
-					'display_name', T(838031250692, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F3]] "Sea"),
+					'display_name', T(838031250692, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -36156,6 +36484,7 @@ return {
 					'Id', "F4",
 					'Map', "pLjyyq5",
 					'modId', "FhNNYd",
+					'display_name', T(981000000362, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F4]] "Чаячий остров"),
 					'TerrainType', "Jungle",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -36176,7 +36505,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "F6",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F6]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F6]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -36189,7 +36518,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "F7",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F7]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F7]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -36205,7 +36534,7 @@ return {
 					'Map', "Wz4ej",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(102139312765, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F8]] "Savanna Coast"),
+					'display_name', T(102139312765, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F8]] "Побережье саванны"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -36231,7 +36560,7 @@ return {
 					'Map', "cV4TTQL",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(258117774774, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F9]] "Savanna"),
+					'display_name', T(258117774774, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for F9]] "Саванна"),
 					'WeatherZone', "SavannahNorth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -36255,7 +36584,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "G1",
 					'Label1', "Blocked",
-					'display_name', T(993558834336, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G1]] "Sea"),
+					'display_name', T(993558834336, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -36292,7 +36621,7 @@ return {
 					'Map', "Cxu5w7",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(503047310675, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G11]] "Savanna"),
+					'display_name', T(503047310675, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G11]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -36448,7 +36777,7 @@ return {
 					'Map', "jfUUwFo",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(352010995873, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G13]] "Savanna"),
+					'display_name', T(352010995873, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G13]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East", "North", "South" ),
@@ -36469,7 +36798,7 @@ return {
 					'Map', "evrj7Dq",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(293659664903, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G14]] "Savanna"),
+					'display_name', T(293659664903, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G14]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -36489,7 +36818,7 @@ return {
 					'Map', "aApUtcM",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(751456951679, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G16]] "Minefield"),
+					'display_name', T(751456951679, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G16]] "Минное поле"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -36511,7 +36840,7 @@ return {
 					'Map', "GgmzYs",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(785169160617, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G17]] "Great Forest"),
+					'display_name', T(785169160617, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G17]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -36533,7 +36862,7 @@ return {
 					'Map', "cqxkQM",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(893101227500, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G18]] "Jungle River Bank"),
+					'display_name', T(893101227500, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G18]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -36558,7 +36887,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "G2",
 					'Label1', "Blocked",
-					'display_name', T(591067403168, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G2]] "Sea"),
+					'display_name', T(591067403168, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -36573,7 +36902,7 @@ return {
 					'Map', "eEi4fwE",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(344714388063, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G20]] "Cursed Forest"),
+					'display_name', T(344714388063, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G20]] "Проклятый лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
@@ -36607,7 +36936,7 @@ return {
 					'MapTier', 20,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(612776379237, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G22]] "Camp Chien Sauvage"),
+					'display_name', T(612776379237, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G22]] "Лагерь Шьен-Соваж"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'Guardpost', true,
@@ -36615,7 +36944,7 @@ return {
 					'InitialSpawn', true,
 					'TargetSectors', {
 						"E15",
-						"G25",
+						"G27",
 						"K21",
 						"I25",
 						"P19",
@@ -36733,6 +37062,9 @@ return {
 					'Id', "G23",
 					'Map', "AmyUFr3",
 					'modId', "FhNNYd",
+					'display_name', T(981000000377, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G23]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
@@ -36741,34 +37073,22 @@ return {
 					'Id', "G24",
 					'Map', "imakmKT",
 					'modId', "FhNNYd",
+					'display_name', T(981000000376, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G24]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "G25",
-					'Map', "cUsGPkp",
+					'Map', "JzG25Vd",
 					'MapTier', 20,
-					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(794687208333, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G25]] "Chalet de la Paix"),
+					'display_name', T(981000000342, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G25]] "Заброшенная деревня"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'Passability', "Land and Water",
-					'City', "Chalet",
-					'ShowCity', true,
-					'Militia', true,
-					'MaxMilitia', 12,
-					'ForceConflict', true,
-					'InitialSquads', {
-						"ChaletDeLaPaix",
-						"ChaletDeLaPaix",
-						"ChaletDeLaPaix",
-						"ChaletDeLaPaix",
-						"ChaletDeLaPaix",
-						"ChaletDeLaPaix",
-					},
-					'RepairShop', true,
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -36784,38 +37104,14 @@ return {
 	West = false,
 }),
 					'BlockTravelRiver', set( "North" ),
-					'image', "UI/SatelliteView/SectorImages/F13",
-					'Events', {
-						PlaceObj('SE_OnSquadReachSectorCenter', {
-							'Conditions', {
-								PlaceObj('QuestIsVariableBool', {
-									QuestId = "PaixDisease",
-									Vars = set( "townflip" ),
-								}),
-							},
-							'Effects', {
-								PlaceObj('SectorSquadDespawn', {
-									sector_id = "F13",
-								}),
-								PlaceObj('UnitDie', {
-									TargetGroup = "Xavier",
-								}),
-								PlaceObj('UnitDie', {
-									TargetGroup = "HogLady",
-								}),
-							},
-						}),
-					},
 					'Port', true,
-					'DBDestinationSector', true,
 					'MusicCombat', "Battle_Normal",
 					'MusicExploration', "Village_Exploration",
-					'combatTaskAmount', 2,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "G26",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G26]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G26]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -36870,7 +37166,7 @@ return {
 							},
 							'Effects', {
 								PlaceObj('SectorSquadDespawn', {
-									sector_id = "F13",
+									sector_id = "G27",
 								}),
 								PlaceObj('UnitDie', {
 									TargetGroup = "Xavier",
@@ -36891,6 +37187,9 @@ return {
 					'Id', "G28",
 					'Map', "csb3PSJ",
 					'modId', "FhNNYd",
+					'display_name', T(981000000375, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G28]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -36909,7 +37208,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "G3",
 					'Label1', "Blocked",
-					'display_name', T(556676479025, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G3]] "Sea"),
+					'display_name', T(556676479025, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -36983,7 +37282,7 @@ return {
 					'Map', "sCDAnt",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(880605825419, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G31]] "Wetlands"),
+					'display_name', T(880605825419, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G31]] "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'InterestingSector', true,
@@ -37009,7 +37308,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "G4",
 					'Label1', "Blocked",
-					'display_name', T(470822575985, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G4]] "Sea"),
+					'display_name', T(470822575985, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G4]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37022,7 +37321,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "G5",
 					'Label1', "Blocked",
-					'display_name', T(943764606580, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G5]] "Sea"),
+					'display_name', T(943764606580, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G5]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37035,7 +37334,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "G6",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G6]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G6]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37048,7 +37347,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "G7",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G7]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G7]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37061,7 +37360,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "G8",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G8]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37076,7 +37375,7 @@ return {
 					'Map', "GhT3nho",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(191576416065, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G9]] "Côte d'Azur"),
+					'display_name', T(191576416065, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for G9]] "Лазурный берег"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'Militia', true,
@@ -37120,7 +37419,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H1",
 					'Label1', "Blocked",
-					'display_name', T(863989562304, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H1]] "Sea"),
+					'display_name', T(863989562304, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37135,7 +37434,7 @@ return {
 					'Map', "qDthgQR",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(651631302344, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H10]] "Savanna Coast"),
+					'display_name', T(651631302344, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H10]] "Побережье саванны"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -37162,7 +37461,7 @@ return {
 					'Map', "GwWr43D",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(806536099316, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H11]] "Savanna"),
+					'display_name', T(806536099316, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H11]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -37199,7 +37498,7 @@ return {
 					'Label2', "Dungeon",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "H12",
-					'display_name', T(679563722650, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H12_Underground]] "Sanatorium Cellar"),
+					'display_name', T(679563722650, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H12_Underground]] "Подвал санатория"),
 					'discovered', false,
 					'BlockTravel', set({
 	North = true,
@@ -37216,7 +37515,7 @@ return {
 					'Map', "tJYzTJq",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(939476433141, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H13]] "Savanna"),
+					'display_name', T(939476433141, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H13]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -37237,7 +37536,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(182607269744, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H14]] "Mfumu's Mine"),
+					'display_name', T(182607269744, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H14]] "Шахта Мфуму"),
 					'WeatherZone', "SavannahSouth",
 					'City', "Fleatown",
 					'Mine', true,
@@ -37277,7 +37576,8 @@ return {
 					'Map', "gnTmhJs",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(479373881405, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H15]] "Jungle"),
+					'display_name', T(479373881405, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H15]] "Джунгли"),
+					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "South" ),
@@ -37314,7 +37614,7 @@ return {
 					'MapTier', 20,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(473242751429, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H18]] "Fleatown La Boue"),
+					'display_name', T(473242751429, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H18]] "Флитаун (Ла-Бу)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "GreatForest",
 					'City', "Fleatown",
@@ -37352,7 +37652,7 @@ return {
 					'MapTier', 10,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(647441593762, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H19]] "Fleatown Flea Market"),
+					'display_name', T(647441593762, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H19]] "Флитаун (Блошиный рынок)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "GreatForest",
 					'City', "Fleatown",
@@ -37411,7 +37711,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H2",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H2]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37448,7 +37748,7 @@ return {
 					'Map', "a6LhfeS",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(253851641741, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H22]] "Old Fortifications"),
+					'display_name', T(253851641741, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H22]] "Старые укрепления"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -37488,6 +37788,9 @@ return {
 					'Id', "H23",
 					'Map', "EvFPKGG",
 					'modId', "FhNNYd",
+					'display_name', T(981000000381, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H23]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -37495,6 +37798,9 @@ return {
 					'Id', "H24",
 					'Map', "VdeDkCm",
 					'modId', "FhNNYd",
+					'display_name', T(981000000380, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H24]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -37502,6 +37808,9 @@ return {
 					'Id', "H25",
 					'Map', "toH3sCc",
 					'modId', "FhNNYd",
+					'display_name', T(981000000379, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H25]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
@@ -37523,7 +37832,7 @@ return {
 					'Map', "r5AcnGP",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(128516117143, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H27]] "Jungle River Bank"),
+					'display_name', T(128516117143, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H27]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "CursedForest",
 					'InterestingSector', true,
@@ -37543,6 +37852,9 @@ return {
 					'Id', "H28",
 					'Map', "UTHJgsX",
 					'modId', "FhNNYd",
+					'display_name', T(981000000378, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H28]] "Пусто"),
+					'TerrainType', "Swamp",
+					'WeatherZone', "Wetlands",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -37551,7 +37863,7 @@ return {
 					'Map', "GwkPAyF",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(452842482038, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H29]] "Bien Chien Island"),
+					'display_name', T(452842482038, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H29]] "Остров Бьен-Шьен"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
 					'ForceConflict', true,
@@ -37574,7 +37886,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H3",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H3]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37590,7 +37902,7 @@ return {
 					'Map', "fSajNbs",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(905273324952, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H30]] "Wetlands"),
+					'display_name', T(905273324952, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H30]] "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'bidirectionalRoadApply', true,
@@ -37607,7 +37919,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(372265675362, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H31]] "Wassergrab Mining Area"),
+					'display_name', T(372265675362, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H31]] "Прииск Вассерграб"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'City', "Payak",
@@ -37658,7 +37970,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H4",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H4]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H4]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37672,7 +37984,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H5",
 					'Label1', "Blocked",
-					'display_name', T(732245445310, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H5]] "Sea"),
+					'display_name', T(732245445310, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H5]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37685,7 +37997,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H6",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H6]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H6]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37699,7 +38011,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H7",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H7]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H7]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37713,7 +38025,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H8",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H8]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37726,7 +38038,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "H9",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H9]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for H9]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37743,7 +38055,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "I1",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I1]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37757,7 +38069,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "I10",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I10]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I10]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -37776,7 +38088,7 @@ return {
 					'Map', "DojDrmH",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(686125655967, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I11]] "Savanna Coast"),
+					'display_name', T(686125655967, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I11]] "Побережье саванны"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'bidirectionalRoadApply', true,
@@ -37805,7 +38117,7 @@ return {
 					'MapTier', 30,
 					'RunLoyaltyLogic', false,
 					'GroundSector', "I11",
-					'display_name', T(247989068796, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I11_Underground]] "Secret Tunnel"),
+					'display_name', T(247989068796, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I11_Underground]] "Тайный тоннель"),
 					'discovered', false,
 					'InitialSquads', {
 						"TunnelSentry",
@@ -37822,7 +38134,7 @@ return {
 					'Map', "PdvkRLV",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(932097434495, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I12]] "Savanna"),
+					'display_name', T(932097434495, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I12]] "Саванна"),
 					'WeatherZone', "SavannahSouth",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -37842,7 +38154,7 @@ return {
 					'Map', "PLy7PuR",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(212115428613, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I15]] "Jungle"),
+					'display_name', T(212115428613, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I15]] "Джунгли"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -37858,7 +38170,8 @@ return {
 					'Map', "KDcPRa7",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(255718656499, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I16]] "Abandoned Mansion"),
+					'display_name', T(255718656499, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I16]] "Заброшенный особняк"),
+					'TerrainType', "Jungle",
 					'WeatherZone', "SavannahSouth",
 					'ForceConflict', true,
 					'InitialSquads', {
@@ -37891,7 +38204,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "I16",
-					'display_name', T(330382796368, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I16_Underground]] "Mansion Cellar"),
+					'display_name', T(330382796368, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I16_Underground]] "Подвал особняка"),
 					'discovered', false,
 					'Intel', false,
 					'bidirectionalRoadApply', true,
@@ -37933,7 +38246,7 @@ return {
 					'Map', "E3WFaEy",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(549167447088, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I18]] "Great Forest"),
+					'display_name', T(549167447088, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I18]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -37953,7 +38266,7 @@ return {
 					'Map', "aqcRXzW",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(868506312221, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I19]] "Wetlands"),
+					'display_name', T(868506312221, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I19]] "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'InitialSquads', {
@@ -38010,7 +38323,7 @@ return {
 					'Id', "I20",
 					'Map', "I-20 - Farmland",
 					'MapTier', 30,
-					'display_name', T(103040008364, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I20]] "Farmland"),
+					'display_name', T(103040008364, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I20]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'Roads', set({
@@ -38055,7 +38368,7 @@ return {
 					'Map', "hnJFd4t",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(213555945745, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I22]] "Great Forest"),
+					'display_name', T(213555945745, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I22]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -38083,7 +38396,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "I22",
-					'display_name', T(247989068796, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I22_Underground]] "Secret Tunnel"),
+					'display_name', T(247989068796, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I22_Underground]] "Тайный тоннель"),
 					'discovered', false,
 					'InitialSquads', {
 						"TunnelSentry",
@@ -38101,14 +38414,19 @@ return {
 					'Id', "I23",
 					'Map', "VVmrQDi",
 					'modId', "FhNNYd",
+					'display_name', T(981000000386, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I23]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set( "South" ),
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "I24",
 					'Map', "nA6NoWn",
 					'modId', "FhNNYd",
+					'display_name', T(981000000385, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I24]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -38116,6 +38434,9 @@ return {
 					'Id', "I25",
 					'Map', "eiLScU5",
 					'modId', "FhNNYd",
+					'display_name', T(981000000384, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I25]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "South" ),
 					'bidirectionalBlockApply', true,
@@ -38124,6 +38445,9 @@ return {
 					'Id', "I26",
 					'Map', "mizQMt",
 					'modId', "FhNNYd",
+					'display_name', T(981000000383, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I26]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -38200,18 +38524,20 @@ return {
 	South = true,
 	West = false,
 }),
-					'BlockTravelRiver', set( "South" ),
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "I30",
 					'Map', "oXnUPL7",
 					'modId', "FhNNYd",
+					'display_name', T(981000000382, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I30]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "I31",
-					'Map', "QyG9em7",
+					'Map', "Qyf5em7",
 					'MapTier', 30,
 					'modId', "FhNNYd",
 					'display_name', T(540427053072, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I31]] "Хижина ведьмы"),
@@ -38275,7 +38601,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(804645601283, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I5]] "Village of Ernie"),
+					'display_name', T(804645601283, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I5]] "Деревня Эрни"),
 					'TerrainType', "Urban",
 					'WeatherZone', "Erny",
 					'Passability', "Land and Water",
@@ -38417,7 +38743,7 @@ return {
 					'MapTier', 40,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(141041612699, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I6]] "The Rust"),
+					'display_name', T(141041612699, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I6]] "Ржавчина"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'Militia', true,
@@ -38463,7 +38789,7 @@ return {
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
 					'GroundSector', "I6",
-					'display_name', T(549697085851, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I6_Underground]] "Bunker FB45-68"),
+					'display_name', T(549697085851, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I6_Underground]] "Бункер FB45-68"),
 					'discovered', false,
 					'ForceConflict', true,
 					'Intel', false,
@@ -38488,7 +38814,7 @@ return {
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
 					'Label2', "Outpost",
-					'display_name', T(636794988947, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I7]] "Fort L'Eau Bleu"),
+					'display_name', T(636794988947, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I7]] "Форт Л'О-Блё"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'City', "ErnieVillage",
@@ -38548,10 +38874,9 @@ return {
 					'BlockTravel', {
 						East = true,
 						North = true,
-						South = false,
+						South = true,
 						West = false,
 					},
-					'BlockTravelRiver', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/H04",
 					'Events', {
 						PlaceObj('SE_OnConflictStarted', {
@@ -38674,7 +38999,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "I8",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I8]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -38688,7 +39013,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "I9",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I9]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for I9]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -38701,7 +39026,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "J1",
 					'Label1', "Blocked",
-					'display_name', T(933891919263, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J1]] "Sea"),
+					'display_name', T(933891919263, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -38714,7 +39039,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "J10",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J10]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J10]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -38727,7 +39052,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "J11",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J11]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J11]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -38746,7 +39071,7 @@ return {
 					'Map', "mVm5mPU",
 					'MapTier', 10,
 					'modId', "FhNNYd",
-					'display_name', T(504402203656, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J12]] "Savanna Coast"),
+					'display_name', T(504402203656, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J12]] "Побережье саванны"),
 					'WeatherZone', "SavannahSouth",
 					'Passability', "Land and Water",
 					'Militia', true,
@@ -38792,7 +39117,7 @@ return {
 					'MapTier', 20,
 					'Label1', "Special",
 					'modId', "FhNNYd",
-					'display_name', T(499129490679, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J14]] "Rimville"),
+					'display_name', T(499129490679, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J14]] "Римвиль"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Urban",
@@ -38952,7 +39277,7 @@ return {
 					'Map', "Q3CabXD",
 					'MapTier', 40,
 					'modId', "FhNNYd",
-					'display_name', T(813854540497, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J15]] "Savanna River Bank"),
+					'display_name', T(813854540497, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J15]] "Берег реки в саванне"),
 					'WeatherZone', "Highlands",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
@@ -38982,7 +39307,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "J15",
-					'display_name', T(744626507262, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J15_Underground]] "Underground Lab"),
+					'display_name', T(744626507262, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J15_Underground]] "Подземная лаборатория"),
 					'never_autoresolve', true,
 					'discovered', false,
 					'ForceConflict', true,
@@ -39105,7 +39430,7 @@ return {
 					'Map', "qdha3hm",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(656751822276, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J16]] "Great Forest"),
+					'display_name', T(656751822276, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J16]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -39132,7 +39457,7 @@ return {
 					'Map', "GkWADM6",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(491457898220, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J17]] "Jungle River Bank"),
+					'display_name', T(491457898220, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J17]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -39153,7 +39478,7 @@ return {
 					'Map', "ipL6Vk4",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(989088992609, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J18]] "Burial Grounds"),
+					'display_name', T(989088992609, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J18]] "Захоронения"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
@@ -39194,11 +39519,12 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "J2",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J2]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set( "South" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -39209,7 +39535,7 @@ return {
 					'Map', "ihuFJkn",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(386849526320, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J20]] "Wetlands"),
+					'display_name', T(386849526320, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J20]] "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'InterestingSector', true,
@@ -39230,7 +39556,7 @@ return {
 					'Map', "TMAVkEL",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(751456951679, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J21]] "Minefield"),
+					'display_name', T(751456951679, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J21]] "Минное поле"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -39257,7 +39583,7 @@ return {
 					'Map', "caEYxx7",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(250036862857, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J22]] "Great Forest"),
+					'display_name', T(250036862857, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J22]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -39275,7 +39601,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "J22",
-					'display_name', T(785033708635, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J22_Underground]] "U-Bahn Station B"),
+					'display_name', T(785033708635, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J22_Underground]] "Станция метро B"),
 					'discovered', false,
 					'InitialSquads', {
 						"BigStation",
@@ -39290,29 +39616,17 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "J23",
-					'Map', "aDTrzgY",
-					'MapTier', 30,
+					'Map', "JzJ23Pl",
+					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(717251570912, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J23]] "Old Graveyard"),
+					'display_name', T(981000000345, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J23]] "Окраина у реки"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
-					'PatrolRespawnTime', 1800000,
-					'EnemySquadsList', {
-						"LegionRaidSquad_01",
-					},
-					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
-					'BlockTravel', set({
-	East = false,
-	North = true,
-	South = false,
-	West = false,
-}),
-					'image', "UI/SatelliteView/SectorImages/L17",
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Farmland_Conflict",
-					'MusicExploration', "Farmland_Exploration",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "J24",
@@ -39331,7 +39645,8 @@ return {
 					'Map', "PzmTQGD",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(788677023307, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J25]] "Mudwater Bridge"),
+					'display_name', T(788677023307, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J25]] "Грязноводный мост"),
+					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'Militia', true,
 					'MaxMilitia', 12,
@@ -39363,6 +39678,9 @@ return {
 					'Id', "J26",
 					'Map', "HKU4Wye",
 					'modId', "FhNNYd",
+					'display_name', T(981000000388, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J26]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -39371,7 +39689,7 @@ return {
 					'Map', "SQASJXH",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(868506312221, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J28]] "Wetlands"),
+					'display_name', T(868506312221, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J28]] "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'InitialSquads', {
@@ -39399,7 +39717,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "J28",
-					'display_name', T(648391059464, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J28_Underground]] "U-Bahn Station C"),
+					'display_name', T(648391059464, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J28_Underground]] "Станция метро C"),
 					'discovered', false,
 					'InitialSquads', {
 						"SmallStations",
@@ -39447,7 +39765,7 @@ return {
 								}),
 								PlaceObj('PlayerIsInSectors', {
 									Sectors = {
-										"I12",
+										"J29",
 									},
 								}),
 								PlaceObj('GroupIsDead', {
@@ -39490,7 +39808,7 @@ return {
 								}),
 								PlaceObj('PlayerIsInSectors', {
 									Sectors = {
-										"I12",
+										"J29",
 									},
 								}),
 								PlaceObj('QuestIsVariableBool', {
@@ -39510,7 +39828,7 @@ return {
 									MusicCombat = "Battle_Normal",
 									MusicConflict = "SpecificSpooky_Conflict",
 									MusicExploration = "SpecificSpooky_Exploration",
-									SectorID = "I12",
+									SectorID = "J29",
 								}),
 							},
 						}),
@@ -39521,11 +39839,12 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "J3",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J3]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set( "North" ),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -39533,20 +39852,58 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "J30",
-					'Label1', "Blocked",
-					'Side', "neutral",
+					'Map', "obtSegF",
+					'MapTier', 20,
+					'Label1', "Special",
+					'modId', "FhNNYd",
+					'display_name', T(254047887407, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J30]] "Санаторий"),
 					'StickySide', true,
-					'TerrainType', "Highlands",
-					'Passability', "Blocked",
-					'Intel', false,
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
+					'Hospital', true,
+					'HospitalLocked', true,
+					'bidirectionalRoadApply', true,
+					'ImpassableForEnemies', true,
+					'bidirectionalBlockApply', true,
+					'image', "UI/SatelliteView/SectorImages/H12",
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
+					'MusicConflict', "SpecificSpooky_Conflict",
+					'MusicExploration', "SpecificSpooky_Exploration",
+					'warningStateEnabled', true,
+					'warningTimerText', T(397129577231, --[[ModItemCampaignPreset HotDiamonds warningTimerText]] "Time to leave the perimeter"),
+					'warningBanters', {
+						"SanatoriumNPC_Guard01_Stealth_failure",
+						"SanatoriumNPC_Guard02_Stealth_failure",
+					},
+					'combatTaskGenerate', "afterFirstConflict",
+				}),
+				PlaceObj('SatelliteSector', {
+					'Id', "J30_Underground",
+					'Map', "7WHvtx",
+					'MapTier', 20,
+					'Label1', "Boss",
+					'modId', "FhNNYd",
+					'Label2', "Dungeon",
+					'RunLoyaltyLogic', false,
+					'GroundSector', "J30",
+					'display_name', T(954201546673, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J30_Underground]] "Подвал санатория"),
+					'discovered', false,
+					'bidirectionalRoadApply', true,
+					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "North" ),
+					'image', "UI/SatelliteView/SectorImages/H12U",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Underground_Conflict",
+					'MusicExploration', "Underground_Exploration",
+					'combatTaskGenerate', "afterFirstConflict",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "J31",
 					'Map', "updJS3E",
 					'modId', "FhNNYd",
+					'display_name', T(981000000387, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J31]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -39651,7 +40008,7 @@ return {
 					'MapTier', 10,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(468789385226, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J7]] "Emerald Coast"),
+					'display_name', T(468789385226, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J7]] "Изумрудный берег"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'MinFlareCarriers', 12,
@@ -39665,8 +40022,8 @@ return {
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = true,
-	North = false,
-	South = true,
+	North = true,
+	South = false,
 	West = false,
 }),
 					'image', "UI/SatelliteView/SectorImages/I03",
@@ -39699,7 +40056,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "J8",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J8]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -39713,7 +40070,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "J9",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J9]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for J9]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -39726,11 +40083,14 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "K1",
 					'Label1', "Blocked",
-					'display_name', T(726415642347, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K1]] "Sea"),
+					'display_name', T(726415642347, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
 					'Intel', false,
+					'BlockTravel', set({
+	East = false,
+}),
 					'image', "UI/SatelliteView/SectorImages/_Sea",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Cursed_Conflict",
@@ -39739,7 +40099,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "K10",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K10]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K10]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -39752,7 +40112,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "K11",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K11]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K11]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -39892,7 +40252,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "K12",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K12]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K12]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -39906,7 +40266,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "K13",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K13]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K13]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -39923,7 +40283,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Special",
 					'Label2', "Dungeon",
-					'display_name', T(784417792360, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K14]] "Factory Ruins"),
+					'display_name', T(784417792360, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K14]] "Развалины фабрики"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InitialSquads', {
@@ -39978,7 +40338,7 @@ return {
 					'MapTier', 30,
 					'RunLoyaltyLogic', false,
 					'GroundSector', "K15",
-					'display_name', T(733648875060, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K15_Underground]] "U-Bahn Station D"),
+					'display_name', T(733648875060, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K15_Underground]] "Станция метро D"),
 					'discovered', false,
 					'InitialSquads', {
 						"SmallStations",
@@ -39996,7 +40356,7 @@ return {
 					'Label1', "Special",
 					'modId', "FhNNYd",
 					'Label2', "Dungeon",
-					'display_name', T(784417792360, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K19]] "Factory Ruins"),
+					'display_name', T(784417792360, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K19]] "Развалины фабрики"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InitialSquads', {
@@ -40028,23 +40388,21 @@ return {
 					'MapTier', 10,
 					'modId', "FhNNYd",
 					'display_name', T(890000000020156, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K2]] "Старая ретрансляционная башня"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "Erny",
 					'bidirectionalRoadApply', true,
+					'Roads', set(),
 					'bidirectionalBlockApply', true,
+					'BlockTravel', set( "North", "West" ),
 					'image', "Mod/FhNNYd/Images/Maps_Images/K2.jpg",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "K20",
 					'Map', "bwKmGSU",
 					'modId', "FhNNYd",
-					'display_name', T(904960161643, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K20]] "Болванка"),
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
-				}),
-				PlaceObj('SatelliteSector', {
-					'Id', "K20",
-					'Map', "bwKmGSU",
-					'modId', "FhNNYd",
-					'display_name', T(904960161643, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K20]] "Болванка"),
+					'display_name', T(904960161643, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K20]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -40054,7 +40412,7 @@ return {
 					'MapTier', 30,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(520135539808, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K21]] "Camp Bien Chien"),
+					'display_name', T(520135539808, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K21]] "Лагерь Бьен-Шьен"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
 					'Passability', "Land and Water",
@@ -40140,7 +40498,7 @@ return {
 					'Map', "P45egwt",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(119007272810, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K22]] "Bien Chien Island"),
+					'display_name', T(119007272810, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K22]] "Остров Бьен-Шьен"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
 					'bidirectionalRoadApply', true,
@@ -40166,7 +40524,7 @@ return {
 					'Map', "aVwkXoE",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(282699334168, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K23]] "Bien Chien Island"),
+					'display_name', T(282699334168, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K23]] "Остров Бьен-Шьен"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "EastSwamp",
 					'Passability', "Land and Water",
@@ -40189,6 +40547,8 @@ return {
 					'Map', "jJLrsG",
 					'modId', "FhNNYd",
 					'display_name', T(316148597610, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K24]] "Берег реки"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -40208,7 +40568,7 @@ return {
 					'Id', "K26",
 					'Map', "HxKeAVE",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K26]] "Болванка"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K26]] "Пусто"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -40221,6 +40581,9 @@ return {
 					'Id', "K27",
 					'Map', "ALC3Vax",
 					'modId', "FhNNYd",
+					'display_name', T(981000000389, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K27]] "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -40238,51 +40601,18 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "K29",
-					'Map', "obtSegF",
+					'Map', "JzK29Pl",
 					'MapTier', 20,
-					'Label1', "Special",
 					'modId', "FhNNYd",
-					'display_name', T(254047887407, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K29]] "Санаторий"),
-					'StickySide', true,
+					'display_name', T(981000000346, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K29]] "Переправа у реки"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
-					'Hospital', true,
-					'HospitalLocked', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set( "North" ),
-					'ImpassableForEnemies', true,
+					'Roads', set( "North", "South" ),
 					'bidirectionalBlockApply', true,
-					'image', "UI/SatelliteView/SectorImages/H12",
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "SpecificSpooky_Conflict",
-					'MusicExploration', "SpecificSpooky_Exploration",
-					'warningStateEnabled', true,
-					'warningTimerText', T(397129577231, --[[ModItemCampaignPreset HotDiamonds warningTimerText]] "Time to leave the perimeter"),
-					'warningBanters', {
-						"SanatoriumNPC_Guard01_Stealth_failure",
-						"SanatoriumNPC_Guard02_Stealth_failure",
-					},
-					'combatTaskGenerate', "afterFirstConflict",
-				}),
-				PlaceObj('SatelliteSector', {
-					'Id', "K29_Underground",
-					'Map', "7WHvtx",
-					'MapTier', 20,
-					'Label1', "Boss",
-					'modId', "FhNNYd",
-					'Label2', "Dungeon",
-					'RunLoyaltyLogic', false,
-					'GroundSector', "K29",
-					'display_name', T(954201546673, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K29_Underground]] "Подвал санатория"),
-					'discovered', false,
-					'bidirectionalRoadApply', true,
-					'bidirectionalBlockApply', true,
-					'BlockTravel', set( "North" ),
-					'image', "UI/SatelliteView/SectorImages/H12U",
-					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Underground_Conflict",
-					'MusicExploration', "Underground_Exploration",
-					'combatTaskGenerate', "afterFirstConflict",
+					'MusicConflict', "Jungle_Conflict",
+					'MusicExploration', "Jungle_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "K3",
@@ -40324,7 +40654,9 @@ return {
 					'Id', "K31",
 					'Map', "CR4Rgvg",
 					'modId', "FhNNYd",
-					'display_name', T(575031690071, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K31]] "Филер"),
+					'display_name', T(981000000404, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K31]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -40333,7 +40665,7 @@ return {
 					'Map', "YFuRKj",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(514347454600, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K32]] "Twin Manors"),
+					'display_name', T(514347454600, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K32]] "Поместья-близнецы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'City', "Payak",
@@ -40352,7 +40684,7 @@ return {
 					'MapTier', 40,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(185948484340, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K4]] "Flag Hill"),
+					'display_name', T(185948484340, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K4]] "Флаговый холм"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'Militia', true,
@@ -40439,6 +40771,8 @@ return {
 					'Map', "XgdUCn7",
 					'modId', "FhNNYd",
 					'display_name', T(124799308713, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K7]] "Заброшенный скалистый берег"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "Erny",
 					'bidirectionalRoadApply', true,
 					'Roads', set({
 	East = false,
@@ -40449,7 +40783,6 @@ return {
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = true,
-	North = true,
 	South = false,
 	West = false,
 }),
@@ -40457,7 +40790,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "K8",
 					'Label1', "Blocked",
-					'display_name', T(536426354025, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K8]] "Sea"),
+					'display_name', T(536426354025, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -40471,7 +40804,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "K9",
 					'Label1', "Blocked",
-					'display_name', T(890000000001605, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K9]] "Sea"),
+					'display_name', T(890000000001605, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for K9]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -40521,7 +40854,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L10",
 					'Label1', "Blocked",
-					'display_name', T(890000000001605, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L10]] "Sea"),
+					'display_name', T(890000000001605, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L10]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -40535,7 +40868,7 @@ return {
 					'Id', "L11",
 					'Map', "V4PtNEt",
 					'modId', "FhNNYd",
-					'display_name', T(896730749332, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L11]] 'Укреп "Центровой"'),
+					'display_name', T(981000000363, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L11]] "Укреплённый остров"),
 					'TerrainType', "Jungle",
 					'Passability', "Land and Water",
 					'Port', true,
@@ -40543,7 +40876,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L12",
 					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L12]] "River"),
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L12]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40568,7 +40901,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L14",
 					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L14]] "River"),
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L14]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40585,7 +40918,7 @@ return {
 					'MapTier', 50,
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
-					'display_name', T(209909493905, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L15]] "Camp La Barrière"),
+					'display_name', T(209909493905, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L15]] "Лагерь Ла-Барьер"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'Passability', "Land and Water",
@@ -40594,7 +40927,7 @@ return {
 					'TargetSectors', {
 						"J13",
 						"J14",
-						"G25",
+						"G27",
 						"K15",
 						"A4",
 						"P17",
@@ -40692,7 +41025,7 @@ return {
 					'Map', "Cpootzp",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(504986718282, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L16]] "Great Forest"),
+					'display_name', T(504986718282, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L16]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -40721,7 +41054,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "L16",
-					'display_name', T(733648875060, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L16_Underground]] "U-Bahn Station D"),
+					'display_name', T(733648875060, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L16_Underground]] "Станция метро D"),
 					'discovered', false,
 					'InitialSquads', {
 						"SmallStations",
@@ -40741,7 +41074,7 @@ return {
 					'Label1', "Outpost",
 					'modId', "FhNNYd",
 					'Label2', "Boss",
-					'display_name', T(435786085300, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L17]] "Fort Brigand"),
+					'display_name', T(435786085300, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L17]] "Форт Бриганд"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40770,7 +41103,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "L17",
-					'display_name', T(465909367256, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L17_Underground]] "Underground Tunnel"),
+					'display_name', T(465909367256, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L17_Underground]] "Подземный тоннель"),
 					'discovered', false,
 					'Intel', false,
 					'InterestingSector', true,
@@ -40784,7 +41117,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L18",
 					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L18]] "River"),
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L18]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40799,7 +41132,7 @@ return {
 					'Id', "L19",
 					'Map', "Quohbrz",
 					'modId', "FhNNYd",
-					'display_name', T(368904407254, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L19]] "Нет локации"),
+					'display_name', T(981000000364, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L19]] "Речные островки"),
 					'TerrainType', "Swamp",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
@@ -40837,7 +41170,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L20",
 					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L20]] "River"),
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L20]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40851,7 +41184,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L21",
 					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L21]] "River"),
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L21]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40865,7 +41198,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L22",
 					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L22]] "River"),
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L22]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40879,7 +41212,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L23",
 					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L23]] "River"),
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L23]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40893,7 +41226,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L24",
 					'MapTier', 30,
-					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L24]] "River"),
+					'display_name', T(890000000001501, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L24]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -40909,7 +41242,7 @@ return {
 					'Map', "WEhxnMU",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(797363541950, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L25]] "Jungle River Bank"),
+					'display_name', T(797363541950, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L25]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
@@ -40924,7 +41257,7 @@ return {
 					'Map', "jEeRz5a",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(960290634722, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L26]] "Farmland"),
+					'display_name', T(960290634722, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L26]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -40944,6 +41277,9 @@ return {
 					'Id', "L27",
 					'Map', "srKjzx",
 					'modId', "FhNNYd",
+					'display_name', T(981000000392, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L27]] "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set( "West" ),
@@ -40952,6 +41288,9 @@ return {
 					'Id', "L28",
 					'Map', "bYWPd7e",
 					'modId', "FhNNYd",
+					'display_name', T(981000000391, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L28]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -40959,7 +41298,11 @@ return {
 					'Id', "L29",
 					'Map', "Ka3nbP5",
 					'modId', "FhNNYd",
+					'display_name', T(981000000390, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L29]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -41008,7 +41351,7 @@ return {
 					'Map', "GSWNb",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(960290634722, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L31]] "Farmland"),
+					'display_name', T(960290634722, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L31]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -41164,7 +41507,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L8",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L8]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41178,7 +41521,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "L9",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L9]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for L9]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41254,7 +41597,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M10",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M10]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M10]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41267,7 +41610,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M11",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M11]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M11]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -41282,7 +41625,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M12",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M12]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M12]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -41296,7 +41639,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M13",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M13]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M13]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -41310,7 +41653,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M14",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M14]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M14]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -41324,7 +41667,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M15",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M15]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M15]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -41338,7 +41681,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M16",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M16]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M16]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -41352,7 +41695,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M17",
 					'MapTier', 30,
-					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M17]] "River"),
+					'display_name', T(890000000000314, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M17]] "Река"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Swamp",
@@ -41368,6 +41711,8 @@ return {
 					'Map', "qdVPuVK",
 					'modId', "FhNNYd",
 					'display_name', T(979131970120, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M18]] "Деревня на болотах"),
+					'TerrainType', "Swamp",
+					'WeatherZone', "EastSwamp",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 					'image', "Mod/FhNNYd/Images/Jagged Alliance 3 _ 28.png",
@@ -41440,7 +41785,9 @@ return {
 					'Id', "M22",
 					'Map', "YFRrFHK",
 					'modId', "FhNNYd",
-					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M22]] "Болванка"),
+					'display_name', T(412649826915, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M22]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -41461,7 +41808,7 @@ return {
 					'Map', "PNDrqcf",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(126600612391, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M26]] "Farmland"),
+					'display_name', T(126600612391, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M26]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -41492,6 +41839,9 @@ return {
 					'Id', "M28",
 					'Map', "u7QMzD",
 					'modId', "FhNNYd",
+					'display_name', T(981000000393, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M28]] "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -41550,7 +41900,7 @@ return {
 					'Map', "tP7vqmh",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(696031593743, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M31]] "Farmland"),
+					'display_name', T(696031593743, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M31]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -41584,7 +41934,7 @@ return {
 					'MapTier', 40,
 					'Label1', "Ernie",
 					'modId', "FhNNYd",
-					'display_name', T(890743593540, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M4]] "The Outlook"),
+					'display_name', T(890743593540, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M4]] "Смотровая площадка"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "Erny",
 					'Passability', "Land and Water",
@@ -41675,7 +42025,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M7",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M7]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M7]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41689,7 +42039,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M8",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M8]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41702,7 +42052,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "M9",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M9]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for M9]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41715,7 +42065,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N1",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N1]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41728,7 +42078,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N10",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N10]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N10]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41763,7 +42113,7 @@ return {
 					'MapTier', 30,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(708524428129, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N12]] "Port Cacao City"),
+					'display_name', T(708524428129, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N12]] "Порт-Какао (Город)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
@@ -41821,7 +42171,7 @@ return {
 					'MapTier', 20,
 					'Label1', "City",
 					'modId', "FhNNYd",
-					'display_name', T(451163287007, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N13]] "Port Cacao Docks"),
+					'display_name', T(451163287007, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N13]] "Порт-Какао (Доки)"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
@@ -41863,7 +42213,7 @@ return {
 					'Map', "DvDj7va",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(880605825419, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N16]] "Wetlands"),
+					'display_name', T(880605825419, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N16]] "Топи"),
 					'TerrainType', "Swamp",
 					'WeatherZone', "Wetlands",
 					'Passability', "Land and Water",
@@ -41914,7 +42264,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N2",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N2]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -41942,7 +42292,7 @@ return {
 					'Map', "UYYHCow",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(707260253276, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N21]] "Great Forest"),
+					'display_name', T(707260253276, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N21]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -41962,7 +42312,7 @@ return {
 					'Map', "Qz4yGQr",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(717251570912, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N23]] "Old Graveyard"),
+					'display_name', T(717251570912, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N23]] "Старое кладбище"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'PatrolRespawnTime', 1800000,
@@ -41988,7 +42338,7 @@ return {
 					'Map', "MuKKhYV",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(103040008364, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N24]] "Farmland"),
+					'display_name', T(103040008364, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N24]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -42013,6 +42363,9 @@ return {
 					'Id', "N25",
 					'Map', "nEhGetV",
 					'modId', "FhNNYd",
+					'display_name', T(981000000395, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N25]] "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42020,6 +42373,9 @@ return {
 					'Id', "N26",
 					'Map', "PCYMGn4",
 					'modId', "FhNNYd",
+					'display_name', T(981000000394, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N26]] "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42028,7 +42384,7 @@ return {
 					'Map', "HvHnpEm",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(671801258616, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N27]] "Farmland"),
+					'display_name', T(671801258616, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N27]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'InterestingSector', true,
@@ -42076,7 +42432,7 @@ return {
 					'Map', "Rofukov",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(173354836621, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N29]] "Middle of Somewhere"),
+					'display_name', T(173354836621, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N29]] "Где-то там"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'InterestingSector', true,
@@ -42084,6 +42440,7 @@ return {
 					'Roads', set({
 	East = false,
 	West = false,
+	South = true,
 }),
 					'bidirectionalBlockApply', true,
 					'image', "UI/SatelliteView/SectorImages/K20",
@@ -42094,7 +42451,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N3",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N3]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42110,7 +42467,7 @@ return {
 					'Map', "kKvrCA6",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(568113508607, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N30]] "Farmland"),
+					'display_name', T(568113508607, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N30]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -42131,7 +42488,7 @@ return {
 					'Map', "Den4PN",
 					'MapTier', 30,
 					'modId', "FhNNYd",
-					'display_name', T(857182189161, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N31]] "Farmland"),
+					'display_name', T(857182189161, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N31]] "Фермы"),
 					'TerrainType', "Farmland",
 					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
@@ -42151,7 +42508,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N4",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N4]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N4]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42165,7 +42522,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N5",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N5]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N5]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42178,7 +42535,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N6",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N6]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N6]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42191,7 +42548,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N7",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N7]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N7]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42204,7 +42561,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N8",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N8]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42217,7 +42574,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "N9",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N9]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for N9]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42230,7 +42587,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "O1",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O1]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42244,6 +42601,9 @@ return {
 					'Id', "O10",
 					'Map', "fMWHxtM",
 					'modId', "FhNNYd",
+					'display_name', T(981000000400, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O10]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42252,6 +42612,8 @@ return {
 					'Map', "3qduS",
 					'modId', "FhNNYd",
 					'display_name', T(308781253074, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O11]] "Пригород Какао"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42260,7 +42622,7 @@ return {
 					'Map', "KkR53xA",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(323317575390, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O13]] "The Dump"),
+					'display_name', T(323317575390, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O13]] "Свалка"),
 					'Side', "neutral",
 					'StickySide', true,
 					'TerrainType', "Urban",
@@ -42406,6 +42768,9 @@ return {
 					'Id', "O14",
 					'Map', "tnnLoc",
 					'modId', "FhNNYd",
+					'display_name', T(981000000399, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O14]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42413,7 +42778,9 @@ return {
 					'Id', "O15",
 					'Map', "saxrae7",
 					'modId', "FhNNYd",
-					'display_name', T(890849254213, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O15]] "Сектор О15 видел? тоже самое"),
+					'display_name', T(981000000406, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O15]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42423,7 +42790,7 @@ return {
 					'MapTier', 20,
 					'Label1', "Mine",
 					'modId', "FhNNYd",
-					'display_name', T(816624650190, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O16]] "Old Diamond"),
+					'display_name', T(816624650190, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O16]] "Старый Даймонд"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'City', "PortDiancie",
@@ -42466,6 +42833,9 @@ return {
 					'Id', "O17",
 					'Map', "YTiXWVh",
 					'modId', "FhNNYd",
+					'display_name', T(981000000365, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O17]] "Великий лес (Дорога)"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42473,6 +42843,9 @@ return {
 					'Id', "O18",
 					'Map', "RDVTgah",
 					'modId', "FhNNYd",
+					'display_name', T(981000000366, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O18]] "Мост на Какао"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42480,14 +42853,16 @@ return {
 					'Id', "O19",
 					'Map', "FrxvGHX",
 					'modId', "FhNNYd",
-					'display_name', T(704031123646, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O19]] "Филер"),
+					'display_name', T(981000000405, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O19]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "O2",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O2]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42502,7 +42877,7 @@ return {
 					'Map', "NYrtAxS",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(389634246053, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O20]] "Jungle River Bank"),
+					'display_name', T(389634246053, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O20]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -42526,17 +42901,17 @@ return {
 					'Map', "RVMSRbW",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(848825509009, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O21]] "Great Forest"),
+					'display_name', T(848825509009, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O21]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InterestingSector', true,
 					'bidirectionalRoadApply', true,
-					'Roads', set( "East", "North" ),
+					'Roads', set( "East", "North", "South" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set({
 	East = false,
 	North = false,
-	South = true,
+	South = false,
 	West = false,
 }),
 					'image', "UI/SatelliteView/SectorImages/L12",
@@ -42580,7 +42955,7 @@ return {
 					'Map', "HpXRoyW",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(685169154774, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O22]] "Great Forest"),
+					'display_name', T(685169154774, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O22]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -42606,7 +42981,7 @@ return {
 					'Map', "cYPzytW",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(809938488396, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O23]] "Great Forest"),
+					'display_name', T(809938488396, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O23]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "GreatForest",
 					'bidirectionalRoadApply', true,
@@ -42630,7 +43005,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "O23",
-					'display_name', T(744626507262, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O23_Underground]] "Underground Lab"),
+					'display_name', T(744626507262, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O23_Underground]] "Подземная лаборатория"),
 					'never_autoresolve', true,
 					'discovered', false,
 					'ForceConflict', true,
@@ -42758,7 +43133,7 @@ return {
 					'Map', "YbeGv36",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(123414445659, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O24]] "Great Forest"),
+					'display_name', T(123414445659, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O24]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -42783,6 +43158,9 @@ return {
 					'Id', "O25",
 					'Map', "LeWNkwP",
 					'modId', "FhNNYd",
+					'display_name', T(981000000398, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O25]] "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
@@ -42791,6 +43169,9 @@ return {
 					'Id', "O26",
 					'Map', "M4QPqEp",
 					'modId', "FhNNYd",
+					'display_name', T(981000000397, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O26]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42798,26 +43179,48 @@ return {
 					'Id', "O27",
 					'Map', "UTC4i3s",
 					'modId', "FhNNYd",
+					'display_name', T(981000000396, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O27]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East" ),
 					'bidirectionalBlockApply', true,
 					'BlockTravel', set( "North" ),
 				}),
 				PlaceObj('SatelliteSector', {
-					'Id', "O29",
-					'Label1', "Blocked",
-					'Side', "neutral",
-					'StickySide', true,
-					'TerrainType', "Highlands",
-					'Passability', "Blocked",
-					'Intel', false,
+					'Id', "O28",
+					'Map', "JzO28Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000347, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O28]] "Западная переправа"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "South", "West" ),
+					'bidirectionalBlockApply', true,
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
+				}),
+				PlaceObj('SatelliteSector', {
+					'Id', "O29",
+					'Map', "JzO29Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000348, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O29]] "Южная развязка"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North", "South", "West" ),
+					'bidirectionalBlockApply', true,
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "O3",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O3]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42829,15 +43232,18 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "O30",
-					'Label1', "Blocked",
-					'Side', "neutral",
-					'StickySide', true,
-					'TerrainType', "Highlands",
-					'Passability', "Blocked",
-					'Intel', false,
+					'Map', "JzO30Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000349, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O30]] "Восточное шоссе"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "South", "West" ),
+					'bidirectionalBlockApply', true,
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "O31",
@@ -42866,7 +43272,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "O4",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O4]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O4]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42879,7 +43285,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "O5",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O5]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O5]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42892,7 +43298,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "O6",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O6]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O6]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42905,7 +43311,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "O7",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O7]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O7]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42918,7 +43324,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "O8",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O8]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for O8]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42943,7 +43349,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "P1",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P1]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P1]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -42957,6 +43363,9 @@ return {
 					'Id', "P10",
 					'Map', "qppXxPw",
 					'modId', "FhNNYd",
+					'display_name', T(981000000367, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P10]] "Великий лес"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'bidirectionalBlockApply', true,
 				}),
@@ -42965,7 +43374,7 @@ return {
 					'Map', "cSFjTT",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(471933787811, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P11]] "Great Forest"),
+					'display_name', T(471933787811, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P11]] "Великий лес"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'InitialSquads', {
@@ -42987,6 +43396,9 @@ return {
 					'Id', "P12",
 					'Map', "ok3MSQ",
 					'modId', "FhNNYd",
+					'display_name', T(981000000403, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P12]] "Пусто"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
 					'Roads', set( "West" ),
 					'bidirectionalBlockApply', true,
@@ -43043,7 +43455,7 @@ return {
 					'modId', "FhNNYd",
 					'RunLoyaltyLogic', false,
 					'GroundSector', "P15",
-					'display_name', T(744626507262, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P15_Underground]] "Underground Lab"),
+					'display_name', T(744626507262, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P15_Underground]] "Подземная лаборатория"),
 					'never_autoresolve', true,
 					'discovered', false,
 					'ForceConflict', true,
@@ -43204,7 +43616,7 @@ return {
 						"O16",
 						"I18",
 						"I19",
-						"G25",
+						"G27",
 						"L15",
 					},
 					'ExtraDefenderSquads', {
@@ -43287,7 +43699,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "P2",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P2]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P2]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -43299,55 +43711,33 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "P20",
-					'Map', "RLKohyV",
-					'MapTier', 30,
+					'Map', "JzP20Pl",
+					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(244804417778, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P20]] "Великий лес"),
+					'display_name', T(981000000350, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P20]] "Южные джунгли (Мост)"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
-					'Roads', {
-						East = false,
-						North = true,
-						West = true,
-					},
+					'Roads', set( "East", "North", "West" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = false,
-						South = false,
-						West = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/K15",
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
+					'MusicExploration', "Jungle_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "P21",
-					'Map', "Mhgtsak",
-					'MapTier', 30,
-					'Label1', "Special",
+					'Map', "JzP21Pl",
+					'MapTier', 20,
 					'modId', "FhNNYd",
-					'Label2', "Dungeon",
-					'display_name', T(881042435123, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P21]] "Развалины фабрики"),
+					'display_name', T(981000000351, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P21]] "Южные джунгли"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
-					'InitialSquads', {
-						"LegionDefenders_Entrenched_Easy",
-					},
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
-					'BlockTravel', {
-						East = false,
-						North = true,
-						South = false,
-						West = false,
-					},
-					'image', "UI/SatelliteView/SectorImages/K14",
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "SpecificMilitary_Conflict",
-					'MusicExploration', "SpecificMilitary_Exploration",
-					'combatTaskAmount', 2,
+					'MusicConflict', "Jungle_Conflict",
+					'MusicExploration', "Jungle_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "P22",
@@ -43422,25 +43812,32 @@ return {
 					'Id', "P28",
 					'Map', "bmQQTy7",
 					'modId', "FhNNYd",
+					'display_name', T(981000000402, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P28]] "Пусто"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "P29",
-					'Label1', "Blocked",
-					'Side', "neutral",
-					'StickySide', true,
-					'TerrainType', "Highlands",
-					'Passability', "Blocked",
-					'Intel', false,
+					'Map', "JzP29Pl",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(981000000352, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P29]] "Южная долина"),
+					'TerrainType', "Farmland",
+					'WeatherZone', "Farmland",
+					'bidirectionalRoadApply', true,
+					'Roads', set( "East", "North", "West" ),
+					'bidirectionalBlockApply', true,
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
+					'MusicConflict', "Wasteland_Conflict",
+					'MusicExploration', "Wasteland_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "P3",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P3]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P3]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -43454,7 +43851,11 @@ return {
 					'Id', "P30",
 					'Map', "Gjs3iS6",
 					'modId', "FhNNYd",
+					'display_name', T(981000000401, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P30]] "Пусто"),
+					'TerrainType', "Urban",
+					'WeatherZone', "Farmland",
 					'bidirectionalRoadApply', true,
+					'Roads', set( "North", "West" ),
 					'bidirectionalBlockApply', true,
 				}),
 				PlaceObj('SatelliteSector', {
@@ -43484,7 +43885,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "P4",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P4]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P4]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -43497,7 +43898,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "P5",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P5]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P5]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -43510,7 +43911,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "P6",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P6]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P6]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -43523,7 +43924,7 @@ return {
 				PlaceObj('SatelliteSector', {
 					'Id', "P7",
 					'Label1', "Blocked",
-					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P7]] "Sea"),
+					'display_name', T(890000000001128, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P7]] "Море"),
 					'Side', "neutral",
 					'StickySide', true,
 					'Passability', "Water",
@@ -43540,7 +43941,7 @@ return {
 					'Label1', "Dungeon",
 					'modId', "FhNNYd",
 					'Label2', "Boss",
-					'display_name', T(991219243860, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P8]] "The Good Place"),
+					'display_name', T(991219243860, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P8]] "Славное местечко"),
 					'TerrainType', "Urban",
 					'WeatherZone', "SouthJungle",
 					'Passability', "Land and Water",
@@ -43574,7 +43975,7 @@ return {
 					'Label1', "Dungeon",
 					'modId', "FhNNYd",
 					'GroundSector', "P8",
-					'display_name', T(735717978531, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P8_Underground]] "The Good Place (Underground)"),
+					'display_name', T(735717978531, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P8_Underground]] "Славное местечко (Подвал)"),
 					'discovered', false,
 					'Intel', false,
 					'bidirectionalRoadApply', true,
@@ -43590,7 +43991,7 @@ return {
 					'Map', "PciM4k",
 					'MapTier', 20,
 					'modId', "FhNNYd",
-					'display_name', T(389634246053, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P9]] "Jungle River Bank"),
+					'display_name', T(389634246053, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for P9]] "Берег реки в джунглях"),
 					'TerrainType', "Jungle",
 					'WeatherZone', "SouthJungle",
 					'bidirectionalRoadApply', true,
@@ -46248,7 +46649,7 @@ return {
 								Sector = "B4",
 							}),
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "E6",
+								Sector = "F12",
 							}),
 						},
 						CompletionConditions = {
@@ -46341,7 +46742,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "FlayNPC",
-								Sector = "E6",
+								Sector = "F12",
 							}),
 						},
 						HideConditions = {
@@ -46645,7 +47046,7 @@ return {
 								Conditions = {
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"E6",
+											"F12",
 										},
 									}),
 								},
@@ -46669,7 +47070,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"E6",
+									"F12",
 									"C6",
 									"B4",
 								},
@@ -46699,7 +47100,7 @@ return {
 						ParamId = "TCE_FlayGreeting",
 						QuestId = "HunterHunted",
 						requiredSectors = {
-							"E6",
+							"F12",
 							"C6",
 							"B4",
 						},
@@ -51003,7 +51404,7 @@ return {
 								},
 								'Effects', {
 									PlaceObj('SectorGrantIntel', {
-										sector_id = "H16",
+										sector_id = "N16",
 									}),
 									PlaceObj('SectorGrantIntel', {
 										sector_id = "L17",
@@ -52130,16 +52531,19 @@ return {
 							PlaceObj('CheckOR', {
 								Conditions = {
 									PlaceObj('PlayerSquadPresentInSectors', {
-										Sector = "A18",
+										Sector = "C24",
 									}),
 									PlaceObj('PlayerSquadPresentInSectors', {
-										Sector = "B18",
+										Sector = "D29",
 									}),
 									PlaceObj('PlayerSquadPresentInSectors', {
-										Sector = "B19",
+										Sector = "D27",
 									}),
 									PlaceObj('PlayerSquadPresentInSectors', {
-										Sector = "B20",
+										Sector = "C26",
+									}),
+									PlaceObj('PlayerSquadPresentInSectors', {
+										Sector = "B28",
 									}),
 								},
 							}),
@@ -52277,7 +52681,7 @@ return {
 								custom_code = "WorldFlipRecordState()",
 							}),
 							PlaceObj('CustomCodeEffect', {
-								custom_code = 'UninterruptableSquadTravel({"I5", "I6", "I7", "M1", "M2", "M3", "M4", "M5"}, "G2", "G8")',
+								custom_code = 'UninterruptableSquadTravel({"I2", "I3", "I4", "I5", "I6", "I7", "J4", "J5", "J6", "J7", "K2", "K3", "K4", "K5", "K6", "K7", "L1", "L2", "L3", "L4", "L5", "L6", "L7", "M1", "M2", "M3", "M4", "M5", "M6"}, "I8", "J12")',
 							}),
 							PlaceObj('CustomCodeEffect', {
 								custom_code = "gv_Sectors.I7.HideUnderground = false",
@@ -53112,7 +53516,7 @@ return {
 							PlaceObj('CheckOR', {
 								Conditions = {
 									PlaceObj('SectorCheckOwner', {
-										sector_id = "B27",
+										sector_id = "B28",
 									}),
 									PlaceObj('SectorCheckOwner', {
 										sector_id = "C27",
@@ -53121,10 +53525,7 @@ return {
 										sector_id = "C26",
 									}),
 									PlaceObj('SectorCheckOwner', {
-										sector_id = "C25",
-									}),
-									PlaceObj('SectorCheckOwner', {
-										sector_id = "C27",
+										sector_id = "D28",
 									}),
 									PlaceObj('SectorCheckOwner', {
 										sector_id = "D27",
@@ -57424,16 +57825,13 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "D5",
+								Sector = "F9",
 							}),
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "D6",
+								Sector = "E14",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								Sector = "E15",
-							}),
-							PlaceObj('QuestBadgePlacement', {
-								Sector = "E7",
 							}),
 						},
 						CompletionConditions = {
@@ -57710,10 +58108,9 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"D5",
-									"D6",
+									"F9",
+									"E14",
 									"E15",
-									"E7",
 								},
 							}),
 							PlaceObj('UnitIsAroundOtherUnit', {
@@ -57736,10 +58133,9 @@ return {
 						ParamId = "TCE_PlayBanter",
 						QuestId = "PantagruelLostAndFound",
 						requiredSectors = {
-							"D5",
-							"D6",
+							"F9",
+							"E14",
 							"E15",
-							"E7",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -58068,7 +58464,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"D6",
+									"E14",
 								},
 							}),
 							PlaceObj('BanterHasPlayed', {
@@ -58090,7 +58486,7 @@ return {
 						ParamId = "TCE_AbusersOutskirts",
 						QuestId = "PantagruelDramas",
 						requiredSectors = {
-							"D6",
+							"E14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -58098,7 +58494,7 @@ return {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
 									"H19",
-									"D6",
+									"E14",
 									"D9",
 								},
 							}),
@@ -58127,7 +58523,7 @@ return {
 						QuestId = "PantagruelDramas",
 						requiredSectors = {
 							"H19",
-							"D6",
+							"E14",
 							"D9",
 						},
 					}),
@@ -58210,7 +58606,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"D6",
+									"E14",
 								},
 							}),
 							PlaceObj('GroupIsDead', {
@@ -58241,7 +58637,7 @@ return {
 						ParamId = "TCE_AbusersOutskirtsDead",
 						QuestId = "PantagruelDramas",
 						requiredSectors = {
-							"D6",
+							"E14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -58266,7 +58662,7 @@ return {
 								effect_target_sector_ids = {
 									"E15",
 								},
-								source_sector_id = "E7",
+								source_sector_id = "E14",
 							}),
 							PlaceObj('UnitMakeNonVillain', {
 								UnitId = "NPC_Chimurenga",
@@ -58467,7 +58863,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"D6",
+									"E14",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -58494,7 +58890,7 @@ return {
 						ParamId = "TCE_ReleaseInfected",
 						QuestId = "PantagruelDramas",
 						requiredSectors = {
-							"D6",
+							"E14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -59186,7 +59582,7 @@ return {
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "AbuserOutskirts_Main",
-								Sector = "D6",
+								Sector = "E14",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "AbuserFlea_Main",
@@ -59329,7 +59725,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "D6",
+								Sector = "E14",
 							}),
 						},
 						HideConditions = {
@@ -59352,7 +59748,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Manny",
-								Sector = "D6",
+								Sector = "E14",
 							}),
 						},
 						CompletionConditions = {
@@ -61007,12 +61403,12 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"E20",
+									"K22",
 								},
 							}),
 							PlaceObj('SectorIsInConflict', {
 								Negate = true,
-								sector_id = "E20",
+								sector_id = "K22",
 							}),
 							PlaceObj('BanterHasPlayed', {
 								Banters = {
@@ -61045,7 +61441,7 @@ return {
 						ParamId = "TCE_FreePrisoners",
 						QuestId = "ReduceBienChienCampStrength",
 						requiredSectors = {
-							"E20",
+							"K22",
 						},
 					}),
 				},
@@ -61235,7 +61631,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Wanda",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -61338,7 +61734,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Wanda",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						HideConditions = {
@@ -61374,7 +61770,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -61401,7 +61797,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "G15",
+								Sector = "I21",
 							}),
 						},
 						HideConditions = {
@@ -61424,7 +61820,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "G15",
+								Sector = "I21",
 							}),
 						},
 						CompletionConditions = {
@@ -61532,7 +61928,7 @@ return {
 								SpecialConversationMessage = T(779078172034, --[[ModItemQuestsDef VoodooCult SpecialConversationMessage]] "brought Boraxus root to <em>Wanda</em>"),
 							}),
 							PlaceObj('SectorSetRAndROperation', {
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 							PlaceObj('GrantExperienceSector', {
 								Amount = "XPQuestReward_Minor",
@@ -61590,7 +61986,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"F13",
+									"G27",
 								},
 							}),
 							PlaceObj('BanterHasPlayed', {
@@ -61609,7 +62005,7 @@ return {
 						ParamId = "TCE_WandaLeave",
 						QuestId = "VoodooCult",
 						requiredSectors = {
-							"F13",
+							"G27",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -61721,7 +62117,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "H12",
+								Sector = "J30",
 							}),
 						},
 						HideConditions = {
@@ -61737,7 +62133,7 @@ return {
 								Vars = set( "ClinicCombat" ),
 							}),
 						},
-						Text = T(830648089893, --[[ModItemQuestsDef Sanatorium Text]] "The clinic of the <em><SectorName('H12')></em> is <em>under attack</em> by \"les cadavérés\""),
+						Text = T(830648089893, --[[ModItemQuestsDef Sanatorium Text]] "The clinic of the <em><SectorName('J30')></em> is <em>under attack</em> by \"les cadavérés\""),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -61759,11 +62155,11 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrMangel",
-								Sector = "H12",
+								Sector = "J30",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrMangel",
-								Sector = "H12_Underground",
+								Sector = "J30_Underground",
 							}),
 						},
 						CompletionConditions = {
@@ -61783,12 +62179,12 @@ return {
 						ShowConditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 							PlaceObj('SectorInWarningState', {}),
 						},
-						Text = T(467180561626, --[[ModItemQuestsDef Sanatorium Text]] "Trespassing in the <em><SectorName('H12')></em> without <em>Dr. Kronenberg's permission</em> will result in combat with the <em>civilian guards</em>"),
+						Text = T(467180561626, --[[ModItemQuestsDef Sanatorium Text]] "Trespassing in the <em><SectorName('J30')></em> without <em>Dr. Kronenberg's permission</em> will result in combat with the <em>civilian guards</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -61802,7 +62198,7 @@ return {
 						ShowConditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 							PlaceObj('CheckOR', {
@@ -61820,12 +62216,12 @@ return {
 							}),
 							PlaceObj('CombatIsActive', {}),
 						},
-						Text = T(775089257346, --[[ModItemQuestsDef Sanatorium Text]] "The <em>guards</em> have opened fire while trying to keep the secrets of the <em><SectorName('H12')></em>"),
+						Text = T(775089257346, --[[ModItemQuestsDef Sanatorium Text]] "The <em>guards</em> have opened fire while trying to keep the secrets of the <em><SectorName('J30')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "H12",
+								Sector = "J30",
 							}),
 						},
 						HideConditions = {
@@ -61867,13 +62263,13 @@ return {
 								},
 							}),
 						},
-						Text = T(675608971654, --[[ModItemQuestsDef Sanatorium Text]] "In the <em><SectorName('H12')></em>, there is something weird and dangerous going on: <em><Clues> Clue(s)</em> gathered"),
+						Text = T(675608971654, --[[ModItemQuestsDef Sanatorium Text]] "In the <em><SectorName('J30')></em>, there is something weird and dangerous going on: <em><Clues> Clue(s)</em> gathered"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrMangel",
-								Sector = "H12_Underground",
+								Sector = "J30_Underground",
 							}),
 						},
 						CompletionConditions = {
@@ -62102,7 +62498,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrMangel",
-								Sector = "H12",
+								Sector = "J30",
 							}),
 						},
 						HideConditions = {
@@ -62123,7 +62519,7 @@ return {
 								QuestId2 = "Sanatorium",
 							}),
 						},
-						Text = T(935256105230, --[[ModItemQuestsDef Sanatorium Text]] "The <em>infection</em> at the <em><SectorName('H12')></em> is out of control and someone has been experimenting on the patients"),
+						Text = T(935256105230, --[[ModItemQuestsDef Sanatorium Text]] "The <em>infection</em> at the <em><SectorName('J30')></em> is out of control and someone has been experimenting on the patients"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -62204,7 +62600,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "J18",
+								Sector = "H17",
 							}),
 						},
 						CompletionConditions = {
@@ -62229,12 +62625,12 @@ return {
 								Vars = set( "MangelSamples" ),
 							}),
 						},
-						Text = T(186070330181, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: The ground is sour at the old <em><SectorName('J18')></em>"),
+						Text = T(186070330181, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: The ground is sour at the old <em><SectorName('H17')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "H16",
+								Sector = "N16",
 							}),
 						},
 						CompletionConditions = {
@@ -62259,13 +62655,13 @@ return {
 								Vars = set( "MangelSamples" ),
 							}),
 						},
-						Text = T(228752809689, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: There is an aircraft wreckage in the <em><SectorName('H16')></em> that may contain the source of the disease"),
+						Text = T(228752809689, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: There is an aircraft wreckage in the <em><SectorName('N16')></em> that may contain the source of the disease"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Shaman",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -62315,13 +62711,13 @@ return {
 }),
 							}),
 						},
-						Text = T(575199874237, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: The disease has spread beyond the river to the <em><SectorName('F13')></em>"),
+						Text = T(575199874237, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: The disease has spread beyond the river to the <em><SectorName('G27')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Shaman",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -62369,12 +62765,12 @@ return {
 								Vars = set( "FamilyHealed" ),
 							}),
 						},
-						Text = T(653143368738, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: The disease has spread beyond the river to the <em><SectorName('F13')></em> to the <em>Shaman's family</em>"),
+						Text = T(653143368738, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: The disease has spread beyond the river to the <em><SectorName('G27')></em> to the <em>Shaman's family</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "K14",
+								Sector = "K19",
 							}),
 						},
 						CompletionConditions = {
@@ -62399,7 +62795,7 @@ return {
 								Vars = set( "MangelSamples" ),
 							}),
 						},
-						Text = T(601263603478, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: There is an outbreak at the <em><SectorName('K14')></em>"),
+						Text = T(601263603478, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: There is an outbreak at the <em><SectorName('K19')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -62451,7 +62847,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DocRobert",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -62489,12 +62885,12 @@ return {
 								Vars = set( "MangelSamples" ),
 							}),
 						},
-						Text = T(106256917542, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: There is a specialist who was sent to <em><SectorName('F13')></em> to gather samples"),
+						Text = T(106256917542, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: There is a specialist who was sent to <em><SectorName('G27')></em> to gather samples"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -62523,7 +62919,7 @@ return {
 								Vars = set( "MedicalReport" ),
 							}),
 						},
-						Text = T(738978034283, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: The body of <em>Roger Wilcox</em> in <em><SectorName('F13')></em> might be a host for a new strain of <em>Red Rabies</em>"),
+						Text = T(738978034283, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: The body of <em>Roger Wilcox</em> in <em><SectorName('G27')></em> might be a host for a new strain of <em>Red Rabies</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -62548,13 +62944,13 @@ return {
 								Vars = set( "Sample_CampHope" ),
 							}),
 						},
-						Text = T(150036085210, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: Found patient Zero in <em><SectorName('I12')></em>"),
+						Text = T(150036085210, --[[ModItemQuestsDef Sanatorium Text]] "Virus sample: Found patient Zero in <em><SectorName('J29')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrMangel",
-								Sector = "H12",
+								Sector = "J30",
 							}),
 						},
 						HideConditions = {
@@ -62651,7 +63047,7 @@ return {
 								Vars = set( "HumanExperimentsStopped" ),
 							}),
 						},
-						Text = T(658897079621, --[[ModItemQuestsDef Sanatorium Text]] "<em>Outcome:</em> Stopped the human experiments at the <em><SectorName('H12')></em>"),
+						Text = T(658897079621, --[[ModItemQuestsDef Sanatorium Text]] "<em>Outcome:</em> Stopped the human experiments at the <em><SectorName('J30')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -62755,7 +63151,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "H12",
+								Sector = "J30",
 							}),
 						},
 						HideConditions = {
@@ -62822,7 +63218,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -62853,19 +63249,19 @@ return {
 							PlaceObj('ConditionalEffect', {
 								'Conditions', {
 									PlaceObj('SectorInWarningState', {
-										sector_id = "H12",
+										sector_id = "J30",
 									}),
 								},
 								'Effects', {
 									PlaceObj('EndSectorWarningState', {}),
 									PlaceObj('CustomCodeEffect', {
-										custom_code = 'gv_Sectors["H12"].warningReceived = false',
+										custom_code = 'gv_Sectors["J30"].warningReceived = false',
 									}),
 								},
 							}),
 							PlaceObj('SectorEnableWarningState', {
 								Enable = false,
-								sector_id = "H12",
+								sector_id = "J30",
 							}),
 							PlaceObj('MusicSetTrack', {
 								Playlist = "Scripted",
@@ -62897,14 +63293,14 @@ return {
 						ParamId = "TCE_OutbreakStart",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"H12",
+							"J30",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -62954,14 +63350,14 @@ return {
 						ParamId = "TCE_OutbreakStartFallback",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"H12",
+							"J30",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -62999,12 +63395,12 @@ return {
 								'Conditions', {
 									PlaceObj('SectorCheckOwner', {
 										owner = "any enemy",
-										sector_id = "H12",
+										sector_id = "J30",
 									}),
 								},
 								'Effects', {
 									PlaceObj('SectorEnableWarningState', {
-										sector_id = "H12",
+										sector_id = "J30",
 									}),
 									PlaceObj('GroupAddStatusEffect', {
 										Status = "Unaware",
@@ -63029,7 +63425,7 @@ return {
 						ParamId = "TCE_OutbreakCleared",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"H12",
+							"J30",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -63041,7 +63437,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -63068,14 +63464,14 @@ return {
 						ParamId = "TCE_OutbreakClearedBanter",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"H12",
+							"J30",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -63100,7 +63496,7 @@ return {
 						ParamId = "TCE_GuardAllied",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"H12",
+							"J30",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -63121,7 +63517,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 						},
@@ -63135,14 +63531,14 @@ return {
 						ParamId = "TCE_GuardsHighAlert",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"H12",
+							"J30",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
+									"J30",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -63164,7 +63560,7 @@ return {
 						ParamId = "TCE_GuardAggression",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"H12",
+							"J30",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -63181,7 +63577,7 @@ return {
 								QuestId = "Sanatorium",
 							}),
 							PlaceObj('SectorSetHospital', {
-								sector_id = "H12",
+								sector_id = "J30",
 							}),
 							PlaceObj('SectorEnableCustomOperation', {
 								DisplayLog = true,
@@ -63196,7 +63592,7 @@ return {
 									}),
 								},
 								operation = "AddictionTreatment",
-								sector_id = "H12",
+								sector_id = "J30",
 							}),
 							PlaceObj('SectorEnableCustomOperation', {
 								EffectsOnSuccess = {
@@ -63210,10 +63606,10 @@ return {
 									}),
 								},
 								operation = "AddictionTreatment",
-								sector_id = "H12_Underground",
+								sector_id = "J30_Underground",
 							}),
 							PlaceObj('SectorSetSide', {
-								sector_id = "H12",
+								sector_id = "J30",
 							}),
 							PlaceObj('GroupSetSide', {
 								Side = "ally",
@@ -63221,13 +63617,13 @@ return {
 							}),
 							PlaceObj('SectorEnableWarningState', {
 								Enable = false,
-								sector_id = "H12",
+								sector_id = "J30",
 							}),
 							PlaceObj('MusicSetSectorPlaylist', {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "SpecificSpooky_Conflict",
 								MusicExploration = "SpecificSpooky_Complete",
-								SectorID = "H12",
+								SectorID = "J30",
 							}),
 						},
 						Once = true,
@@ -63242,7 +63638,7 @@ return {
 						},
 						Effects = {
 							PlaceObj('SectorSetSide', {
-								sector_id = "H12",
+								sector_id = "J30",
 							}),
 							PlaceObj('QuestSetVariableBool', {
 								Prop = "HospitalGuardsKilled",
@@ -63250,7 +63646,7 @@ return {
 							}),
 							PlaceObj('SectorEnableWarningState', {
 								Enable = false,
-								sector_id = "H12",
+								sector_id = "J30",
 							}),
 						},
 						Once = true,
@@ -63349,7 +63745,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12_Underground",
+									"J30_Underground",
 								},
 							}),
 							PlaceObj('CheckOR', {
@@ -63416,7 +63812,7 @@ return {
 						ParamId = "TCE_MangelCombat",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"H12_Underground",
+							"J30_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -63483,13 +63879,13 @@ return {
 										MusicCombat = "Battle_Normal",
 										MusicConflict = "SpecificSpooky_Conflict",
 										MusicExploration = "SpecificSpooky_Complete",
-										SectorID = "H12",
+										SectorID = "J30",
 									}),
 									PlaceObj('MusicSetSectorPlaylist', {
 										MusicCombat = "Battle_Normal",
 										MusicConflict = "Underground_Conflict",
 										MusicExploration = "SpecificSpooky_Complete",
-										SectorID = "H12_Underground",
+										SectorID = "J30_Underground",
 									}),
 								},
 								'EffectsElse', {
@@ -63517,7 +63913,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I12",
+									"J29",
 								},
 							}),
 							PlaceObj('BanterHasPlayed', {
@@ -63548,7 +63944,7 @@ return {
 						ParamId = "TCE_CampHopeVisit_Phase1",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"I12",
+							"J29",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -63563,7 +63959,7 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "SpecificSpooky_Conflict",
 								MusicExploration = "SpecificSpooky_Exploration",
-								SectorID = "I12",
+								SectorID = "J29",
 							}),
 						},
 						Once = true,
@@ -63577,7 +63973,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I12",
+									"J29",
 								},
 							}),
 						},
@@ -63590,14 +63986,14 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "SpecificSpooky_Conflict",
 								MusicExploration = "SpecificSpooky_Exploration",
-								SectorID = "I12",
+								SectorID = "J29",
 							}),
 						},
 						Once = true,
 						ParamId = "TCE_CampHopePatientsKilled",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"I12",
+							"J29",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -63608,7 +64004,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I12",
+									"J29",
 								},
 							}),
 							PlaceObj('GroupIsDead', {
@@ -63638,7 +64034,7 @@ return {
 						ParamId = "TCE_CampHopeDone",
 						QuestId = "Sanatorium",
 						requiredSectors = {
-							"I12",
+							"J29",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -63662,7 +64058,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I12",
+									"J29",
 								},
 							}),
 						},
@@ -63675,7 +64071,7 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "SpecificMilitary_Conflict",
 								MusicExploration = "SpecificSpooky_Complete",
-								SectorID = "I12",
+								SectorID = "J29",
 							}),
 							PlaceObj('QuestSetVariableBool', {
 								Prop = "Completed",
@@ -63687,7 +64083,7 @@ return {
 						QuestId = "Sanatorium",
 						SequentialEffects = false,
 						requiredSectors = {
-							"I12",
+							"J29",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -63698,8 +64094,8 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
-									"H12_Underground",
+									"J30",
+									"J30_Underground",
 								},
 							}),
 						},
@@ -63719,8 +64115,8 @@ return {
 						QuestId = "Sanatorium",
 						SequentialEffects = false,
 						requiredSectors = {
-							"H12",
-							"H12_Underground",
+							"J30",
+							"J30_Underground",
 						},
 					}),
 				},
@@ -63949,7 +64345,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -63966,12 +64362,12 @@ return {
 								Vars = set( "Given", "XavierMet" ),
 							}),
 						},
-						Text = T(696909827444, --[[ModItemQuestsDef PaixDisease Text]] "People are mysteriously dying in <em><SectorName('F13')></em>"),
+						Text = T(696909827444, --[[ModItemQuestsDef PaixDisease Text]] "People are mysteriously dying in <em><SectorName('G27')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -63994,12 +64390,12 @@ return {
 								Vars = set( "writer" ),
 							}),
 						},
-						Text = T(624638566905, --[[ModItemQuestsDef PaixDisease Text]] "One of the latest disease victims in <em><SectorName('F13')></em> was a writer named <em>Roger Wilcox</em>"),
+						Text = T(624638566905, --[[ModItemQuestsDef PaixDisease Text]] "One of the latest disease victims in <em><SectorName('G27')></em> was a writer named <em>Roger Wilcox</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						HideConditions = {
@@ -64020,7 +64416,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -64041,7 +64437,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						HideConditions = {
@@ -64058,7 +64454,7 @@ return {
 								Vars = set( "LetterGiven" ),
 							}),
 						},
-						Text = T(708177870522, --[[ModItemQuestsDef PaixDisease Text]] "<em>Roger Wilcox</em> and <em>Xavier</em> were friends who used to hang out at several places in <em><SectorName('F13')></em>"),
+						Text = T(708177870522, --[[ModItemQuestsDef PaixDisease Text]] "<em>Roger Wilcox</em> and <em>Xavier</em> were friends who used to hang out at several places in <em><SectorName('G27')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						HideConditions = {
@@ -64175,7 +64571,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						HideConditions = {
@@ -64200,7 +64596,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -64217,7 +64613,7 @@ return {
 								Vars = set( "foundpage" ),
 							}),
 						},
-						Text = T(126361263775, --[[ModItemQuestsDef PaixDisease Text]] "<em>Roger Wilcox</em> discovered that it was <em>Doc Robert</em> who got the whole <em><SectorName('F13')></em> village infected"),
+						Text = T(126361263775, --[[ModItemQuestsDef PaixDisease Text]] "<em>Roger Wilcox</em> discovered that it was <em>Doc Robert</em> who got the whole <em><SectorName('G27')></em> village infected"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -64245,7 +64641,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						HideConditions = {
@@ -64264,12 +64660,12 @@ return {
 }),
 							}),
 						},
-						Text = T(973056155812, --[[ModItemQuestsDef PaixDisease Text]] "Something strange is happening in <em><SectorName('F13')></em>"),
+						Text = T(973056155812, --[[ModItemQuestsDef PaixDisease Text]] "Something strange is happening in <em><SectorName('G27')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						HideConditions = {
@@ -64292,13 +64688,13 @@ return {
 }),
 							}),
 						},
-						Text = T(998399943779, --[[ModItemQuestsDef PaixDisease Text]] "Someone left a cryptic note in <em><SectorName('F13')></em>"),
+						Text = T(998399943779, --[[ModItemQuestsDef PaixDisease Text]] "Someone left a cryptic note in <em><SectorName('G27')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "HogLady",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						HideConditions = {
@@ -64316,12 +64712,12 @@ return {
 								},
 							}),
 						},
-						Text = T(957275105201, --[[ModItemQuestsDef PaixDisease Text]] "<em>Xavier</em> thinks the <em>Hog Lady</em> in <em><SectorName('F13')></em> knows something the others don't"),
+						Text = T(957275105201, --[[ModItemQuestsDef PaixDisease Text]] "<em>Xavier</em> thinks the <em>Hog Lady</em> in <em><SectorName('G27')></em> knows something the others don't"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						CompletionConditions = {
@@ -64331,7 +64727,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"F13",
+									"G27",
 								},
 							}),
 						},
@@ -64343,11 +64739,11 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"F13",
+									"G27",
 								},
 							}),
 						},
-						Text = T(470922770233, --[[ModItemQuestsDef PaixDisease Text]] "<em>Outcome:</em> Everyone in <em><SectorName('F13')></em> is dead"),
+						Text = T(470922770233, --[[ModItemQuestsDef PaixDisease Text]] "<em>Outcome:</em> Everyone in <em><SectorName('G27')></em> is dead"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -64363,7 +64759,7 @@ return {
 								Vars = set( "Completed", "badending" ),
 							}),
 						},
-						Text = T(105445895469, --[[ModItemQuestsDef PaixDisease Text]] "<em>Outcome:</em> <em>Wanda</em> was executed for the mysterious deaths happening in <em><SectorName('F13')></em>"),
+						Text = T(105445895469, --[[ModItemQuestsDef PaixDisease Text]] "<em>Outcome:</em> <em>Wanda</em> was executed for the mysterious deaths happening in <em><SectorName('G27')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -64379,7 +64775,7 @@ return {
 								Vars = set( "Completed", "goodending" ),
 							}),
 						},
-						Text = T(474140994660, --[[ModItemQuestsDef PaixDisease Text]] "<em>Outcome:</em> <em>Doc Robert</em> was killed for his crimes against the people in <em><SectorName('F13')></em>"),
+						Text = T(474140994660, --[[ModItemQuestsDef PaixDisease Text]] "<em>Outcome:</em> <em>Doc Robert</em> was killed for his crimes against the people in <em><SectorName('G27')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -64395,7 +64791,7 @@ return {
 								Vars = set( "Failed" ),
 							}),
 						},
-						Text = T(796623673536, --[[ModItemQuestsDef PaixDisease Text]] "<em>Outcome:</em> The mystery behind the deaths in <em><SectorName('F13')></em> remains unsolved"),
+						Text = T(796623673536, --[[ModItemQuestsDef PaixDisease Text]] "<em>Outcome:</em> The mystery behind the deaths in <em><SectorName('G27')></em> remains unsolved"),
 					}),
 				},
 				QuestGroup = "Jungle",
@@ -64427,7 +64823,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"F13",
+									"G27",
 								},
 							}),
 						},
@@ -64448,7 +64844,7 @@ return {
 										MusicCombat = "Battle_Normal",
 										MusicConflict = "Village_Conflict",
 										MusicExploration = "SpecificVoodooRitual_Exploration",
-										SectorID = "F13",
+										SectorID = "G27",
 									}),
 									PlaceObj('UnitsStealForPerpetualMarkers', {}),
 								},
@@ -64461,7 +64857,7 @@ return {
 						ParamId = "TCE_Night",
 						QuestId = "PaixDisease",
 						requiredSectors = {
-							"F13",
+							"G27",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -64472,7 +64868,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"F13",
+									"G27",
 								},
 							}),
 						},
@@ -64498,7 +64894,7 @@ return {
 										MusicCombat = "Battle_Normal",
 										MusicConflict = "Village_Conflict",
 										MusicExploration = "Village_Exploration",
-										SectorID = "F13",
+										SectorID = "G27",
 									}),
 								},
 							}),
@@ -64506,7 +64902,7 @@ return {
 						ParamId = "TCE_Day",
 						QuestId = "PaixDisease",
 						requiredSectors = {
-							"F13",
+							"G27",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -64532,7 +64928,7 @@ return {
 						Conditions = {
 							PlaceObj('ItemIsFound', {
 								ItemId = "WriterLetter",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						Effects = {
@@ -64567,7 +64963,7 @@ return {
 						Conditions = {
 							PlaceObj('ItemIsFound', {
 								ItemId = "WriterPage",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						Effects = {
@@ -64590,7 +64986,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"F13",
+									"G27",
 								},
 							}),
 						},
@@ -64600,7 +64996,7 @@ return {
 						ParamId = "TCE_WandaPatrol",
 						QuestId = "PaixDisease",
 						requiredSectors = {
-							"F13",
+							"G27",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -64651,7 +65047,7 @@ return {
 							}),
 							PlaceObj('SectorSetRAndROperation', {
 								enable = false,
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 						},
 						Once = true,
@@ -64695,7 +65091,7 @@ return {
 							}),
 							PlaceObj('SectorSetHospital', {
 								enable = false,
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 						},
 						Once = true,
@@ -64722,12 +65118,12 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"F13",
+									"G27",
 								},
 							}),
 							PlaceObj('SectorIsInConflict', {
 								Negate = true,
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 						},
 						Effects = {
@@ -64739,7 +65135,7 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "Village_Conflict",
 								MusicExploration = "Village_Complete",
-								SectorID = "F13",
+								SectorID = "G27",
 							}),
 							PlaceObj('QuestSetVariableBool', {
 								Prop = "Completed",
@@ -64761,10 +65157,10 @@ return {
 							}),
 							PlaceObj('SectorSetHospital', {
 								enable = false,
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 							PlaceObj('SectorSetRAndROperation', {
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 							PlaceObj('MusicSetTrack', {
 								Playlist = "Scripted",
@@ -64775,7 +65171,7 @@ return {
 						ParamId = "TCE_goodending",
 						QuestId = "PaixDisease",
 						requiredSectors = {
-							"F13",
+							"G27",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -64786,7 +65182,7 @@ return {
 							}),
 							PlaceObj('PlayerSquadPresentInSectors', {
 								Negate = true,
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						Effects = {
@@ -64798,25 +65194,25 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "SpecificSpooky_Conflict",
 								MusicExploration = "SpecificSpooky_Exploration",
-								SectorID = "F13",
+								SectorID = "G27",
 							}),
 							PlaceObj('SectorSetSide', {
 								enable_sticky = true,
-								sector_id = "F13",
+								sector_id = "G27",
 								side = "enemyNeutral",
 							}),
 							PlaceObj('SectorSetHospital', {
 								enable = false,
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 							PlaceObj('SectorSetRAndROperation', {
 								enable = false,
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 							PlaceObj('UnitsDespawnAmbientLife', {}),
 							PlaceObj('SectorSetMilitia', {
 								enable = false,
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 						},
 						Once = true,
@@ -64905,7 +65301,7 @@ return {
 							}),
 							PlaceObj('SectorSetHospital', {
 								enable = false,
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 						},
 						Once = true,
@@ -64927,7 +65323,7 @@ return {
 						},
 						Effects = {
 							PlaceObj('SectorSetSide', {
-								sector_id = "F13",
+								sector_id = "G27",
 							}),
 						},
 						Once = true,
@@ -64961,7 +65357,7 @@ return {
 						Conditions = {
 							PlaceObj('ItemIsFound', {
 								ItemId = "MedicalReport",
-								Sector = "F13",
+								Sector = "G27",
 							}),
 						},
 						Effects = {
@@ -67264,7 +67660,7 @@ return {
 								},
 								reach_quest_id = "MiddleOfNowhere",
 								reach_quest_var = set( "MaraudersArrived" ),
-								source_sector_id = "A10",
+								source_sector_id = "A13",
 							}),
 							PlaceObj('QuestSetVariableBool', {
 								Prop = "MaraudersSpawned",
@@ -68738,7 +69134,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "B12_Underground",
+								Sector = "A25_Underground",
 							}),
 						},
 						HideConditions = {
@@ -70925,7 +71321,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "E14",
+								Sector = "I28",
 							}),
 						},
 						HideConditions = {
@@ -70942,12 +71338,12 @@ return {
 								Vars = set( "archtreasure" ),
 							}),
 						},
-						Text = T(132205174012, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Lucky Veinard</em> mentioned a <em>three-headed beast</em> pointing at a hidden treasure somewhere around the <em><SectorName('E14')></em>"),
+						Text = T(132205174012, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Lucky Veinard</em> mentioned a <em>three-headed beast</em> pointing at a hidden treasure somewhere around the <em><SectorName('I28')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "E14",
+								Sector = "I28",
 							}),
 						},
 						HideConditions = {
@@ -70964,12 +71360,12 @@ return {
 								},
 							}),
 						},
-						Text = T(483459987913, --[[ModItemQuestsDef TreasureHunting Text]] "A statue of a <em>three-headed beast</em> in the <em><SectorName('E14')></em> is pointing at a possible hidden treasure"),
+						Text = T(483459987913, --[[ModItemQuestsDef TreasureHunting Text]] "A statue of a <em>three-headed beast</em> in the <em><SectorName('I28')></em> is pointing at a possible hidden treasure"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "E14",
+								Sector = "I28",
 							}),
 						},
 						CompletionConditions = {
@@ -70985,7 +71381,7 @@ return {
 								Vars = set( "foundarchtreasure" ),
 							}),
 						},
-						Text = T(281283390965, --[[ModItemQuestsDef TreasureHunting Text]] "A hidden treasure was found in the <em><SectorName('E14')></em>"),
+						Text = T(281283390965, --[[ModItemQuestsDef TreasureHunting Text]] "A hidden treasure was found in the <em><SectorName('I28')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -71054,7 +71450,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "J18",
+								Sector = "H17",
 							}),
 						},
 						HideConditions = {
@@ -71071,12 +71467,12 @@ return {
 								Vars = set( "voodootreasure" ),
 							}),
 						},
-						Text = T(254556052186, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Lucky Veinard</em> said there is a <em>ritual book</em> pointing at a hidden treasure among the <em><SectorName('J18')></em>"),
+						Text = T(254556052186, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Lucky Veinard</em> said there is a <em>ritual book</em> pointing at a hidden treasure among the <em><SectorName('H17')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "J18",
+								Sector = "H17",
 							}),
 						},
 						HideConditions = {
@@ -71093,12 +71489,12 @@ return {
 								},
 							}),
 						},
-						Text = T(462304999019, --[[ModItemQuestsDef TreasureHunting Text]] "According to the <em>ritual book</em> found at the <em><SectorName('J18')></em>: \"Three spirits are resting inside. Seven more are waiting outside. One of them is missing.\""),
+						Text = T(462304999019, --[[ModItemQuestsDef TreasureHunting Text]] "According to the <em>ritual book</em> found at the <em><SectorName('H17')></em>: \"Three spirits are resting inside. Seven more are waiting outside. One of them is missing.\""),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "J18",
+								Sector = "H17",
 							}),
 						},
 						CompletionConditions = {
@@ -71114,12 +71510,12 @@ return {
 								Vars = set( "foundvoodootreasure" ),
 							}),
 						},
-						Text = T(548094068432, --[[ModItemQuestsDef TreasureHunting Text]] "A hidden treasure found under one of the ritual stones at the <em><SectorName('J18')></em>"),
+						Text = T(548094068432, --[[ModItemQuestsDef TreasureHunting Text]] "A hidden treasure found under one of the ritual stones at the <em><SectorName('H17')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "K18",
+								Sector = "M31",
 							}),
 						},
 						HideConditions = {
@@ -71143,7 +71539,7 @@ return {
 }),
 							}),
 						},
-						Text = T(521834794888, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Lucky Veinard</em> mentioned a secret treasure that waits to be found somewhere in the <em><SectorName('K18')></em>"),
+						Text = T(521834794888, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Lucky Veinard</em> mentioned a secret treasure that waits to be found somewhere in the <em><SectorName('M31')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -71159,7 +71555,7 @@ return {
 								Vars = set( "foundcirclestreasure" ),
 							}),
 						},
-						Text = T(526783878081, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Outcome:</em> A very hidden treasure was found in the <em><SectorName('K18')></em> thanks to the talent of the chicken <em>Schliemann</em>"),
+						Text = T(526783878081, --[[ModItemQuestsDef TreasureHunting Text]] "<em>Outcome:</em> A very hidden treasure was found in the <em><SectorName('M31')></em> thanks to the talent of the chicken <em>Schliemann</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -71216,7 +71612,7 @@ return {
 								QuestId = "TreasureHunting",
 							}),
 							PlaceObj('SectorGrantIntel', {
-								sector_id = "E14",
+								sector_id = "I28",
 							}),
 						},
 						Once = true,
@@ -71238,7 +71634,7 @@ return {
 								QuestId = "TreasureHunting",
 							}),
 							PlaceObj('SectorGrantIntel', {
-								sector_id = "J18",
+								sector_id = "H17",
 							}),
 						},
 						Once = true,
@@ -71488,7 +71884,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"E14",
+									"I28",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -71527,7 +71923,7 @@ return {
 						ParamId = "TCE_Archeologicalchickenmove1",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"E14",
+							"I28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -71539,7 +71935,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"E14",
+									"I28",
 								},
 							}),
 						},
@@ -71574,7 +71970,7 @@ return {
 						ParamId = "TCE_Archeologicalchickenmove2",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"E14",
+							"I28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -71586,7 +71982,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"E14",
+									"I28",
 								},
 							}),
 						},
@@ -71621,14 +72017,14 @@ return {
 						ParamId = "TCE_Archeologicalchickenmove3",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"E14",
+							"I28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"J18",
+									"H17",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -71667,7 +72063,7 @@ return {
 						ParamId = "TCE_voodoochickenmove1",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"J18",
+							"H17",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -71679,7 +72075,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"J18",
+									"H17",
 								},
 							}),
 						},
@@ -71714,7 +72110,7 @@ return {
 						ParamId = "TCE_voodoochickenmove2",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"J18",
+							"H17",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -71726,7 +72122,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"J18",
+									"H17",
 								},
 							}),
 						},
@@ -71761,7 +72157,7 @@ return {
 						ParamId = "TCE_voodoochickenmove3",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"J18",
+							"H17",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -71913,7 +72309,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"K18",
+									"M31",
 								},
 							}),
 						},
@@ -71948,7 +72344,7 @@ return {
 						ParamId = "TCE_circleschickenmove1",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"K18",
+							"M31",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -71960,7 +72356,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"K18",
+									"M31",
 								},
 							}),
 						},
@@ -71995,7 +72391,7 @@ return {
 						ParamId = "TCE_circleschickenmove2",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"K18",
+							"M31",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -72007,7 +72403,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"K18",
+									"M31",
 								},
 							}),
 						},
@@ -72042,7 +72438,7 @@ return {
 						ParamId = "TCE_circleschickenmove3",
 						QuestId = "TreasureHunting",
 						requiredSectors = {
-							"K18",
+							"M31",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -72574,7 +72970,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "12Chairs_ChairMarker",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -72582,7 +72978,7 @@ return {
 								Conditions = {
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"I9",
+											"J14",
 										},
 									}),
 									PlaceObj('CheckOR', {
@@ -72616,7 +73012,7 @@ return {
 								Conditions = {
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"I9",
+											"J14",
 										},
 									}),
 									PlaceObj('QuestIsVariableBool', {
@@ -74077,7 +74473,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "E7",
+								Sector = "D10",
 							}),
 						},
 						HideConditions = {
@@ -74103,7 +74499,7 @@ return {
 								Vars = set( "Lead_Maman" ),
 							}),
 						},
-						Text = T(544977641011, --[[ModItemQuestsDef Smiley Text]] "There may be clues about <em>Smiley</em> in the <em><SectorName('E7')></em> south of <em><SectorName('E15')></em>"),
+						Text = T(544977641011, --[[ModItemQuestsDef Smiley Text]] "There may be clues about <em>Smiley</em> in the <em><SectorName('D10')></em> south of <em><SectorName('E15')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -74182,7 +74578,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Mollie",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -74207,7 +74603,7 @@ return {
 								Vars = set( "Lead_Broker", "MollieMet" ),
 							}),
 						},
-						Text = T(921933334272, --[[ModItemQuestsDef Smiley Text]] "<em>Mollie</em> is in <em><SectorName('I9')></em>"),
+						Text = T(921933334272, --[[ModItemQuestsDef Smiley Text]] "<em>Mollie</em> is in <em><SectorName('J14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -74305,7 +74701,7 @@ return {
 								Vars = set( "Lead_Broker", "Lead_Pastor" ),
 							}),
 						},
-						Text = T(737699483359, --[[ModItemQuestsDef Smiley Text]] "Clue: <em>Father Tooker</em> in <em><SectorName('H8')></em> hides something about Smiley"),
+						Text = T(737699483359, --[[ModItemQuestsDef Smiley Text]] "Clue: <em>Father Tooker</em> in <em><SectorName('H18')></em> hides something about Smiley"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -74387,7 +74783,7 @@ return {
 								QuestId = "Smiley",
 							}),
 						},
-						Text = T(796805228235, --[[ModItemQuestsDef Smiley Text]] "<em>Father Tooker</em> in <em><SectorName('H8')></em> knows where Smiley is"),
+						Text = T(796805228235, --[[ModItemQuestsDef Smiley Text]] "<em>Father Tooker</em> in <em><SectorName('H18')></em> knows where Smiley is"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -74435,7 +74831,7 @@ return {
 								Vars = set( "SmileyMet" ),
 							}),
 						},
-						Text = T(127577927633, --[[ModItemQuestsDef Smiley Text]] "Discovered <em>Smiley</em> in the church in <em><SectorName('H8')></em>"),
+						Text = T(127577927633, --[[ModItemQuestsDef Smiley Text]] "Discovered <em>Smiley</em> in the church in <em><SectorName('H18')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -74466,7 +74862,7 @@ return {
 								Vars = set( "SmileyMet" ),
 							}),
 						},
-						Text = T(674286120561, --[[ModItemQuestsDef Smiley Text]] "A band of <em><SectorName('H8')></em> thugs is attacking the Church looking for <em>Smiley</em>"),
+						Text = T(674286120561, --[[ModItemQuestsDef Smiley Text]] "A band of <em><SectorName('H18')></em> thugs is attacking the Church looking for <em>Smiley</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -74488,7 +74884,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Mollie",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -74513,7 +74909,7 @@ return {
 								Vars = set( "LaBouePartDone" ),
 							}),
 						},
-						Text = T(866937879011, --[[ModItemQuestsDef Smiley Text]] "<em>Smiley</em> will try to rescue <em>Mollie</em> from the house of <em>Boss Blaubert</em> in <em><SectorName('I9')></em>"),
+						Text = T(866937879011, --[[ModItemQuestsDef Smiley Text]] "<em>Smiley</em> will try to rescue <em>Mollie</em> from the house of <em>Boss Blaubert</em> in <em><SectorName('J14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -75066,7 +75462,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('UnitIsAroundOtherUnit', {
@@ -75129,14 +75525,14 @@ return {
 						ParamId = "TCE_SmileyTriggerBanter",
 						QuestId = "Smiley",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('UnitIsAroundOtherUnit', {
@@ -75180,7 +75576,7 @@ return {
 						ParamId = "TCE_SmileyTriggerConversation",
 						QuestId = "Smiley",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -75233,7 +75629,7 @@ return {
 							}),
 							PlaceObj('SectorSetRAndROperation', {
 								enable = false,
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 							PlaceObj('GrantExperienceSector', {
 								Amount = "XPQuestReward_Large",
@@ -75301,10 +75697,10 @@ return {
 									}),
 									PlaceObj('SectorSetSide', {
 										disable_sticky = true,
-										sector_id = "I9",
+										sector_id = "J14",
 									}),
 									PlaceObj('SectorSetRAndROperation', {
-										sector_id = "I9",
+										sector_id = "J14",
 									}),
 									PlaceObj('GrantExperienceSector', {
 										Amount = "XPQuestReward_Large",
@@ -75316,7 +75712,7 @@ return {
 								'Conditions', {
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"I9",
+											"J14",
 										},
 									}),
 									PlaceObj('QuestIsVariableBool', {
@@ -75376,7 +75772,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('SectorIsInConflict', {
@@ -75395,7 +75791,7 @@ return {
 						ParamId = "TCE_SmileyDead_Reaction",
 						QuestId = "Smiley",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -75458,7 +75854,7 @@ return {
 									}),
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"I9",
+											"J14",
 										},
 									}),
 								},
@@ -75484,7 +75880,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('SectorIsInConflict', {
@@ -75550,7 +75946,7 @@ return {
 						ParamId = "TCE_BossDead_Reaction",
 						QuestId = "Smiley",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 				},
@@ -76437,7 +76833,7 @@ return {
 								},
 								reach_quest_id = "RescueBiff",
 								reach_quest_var = set( "MajorSquadReachedBiff" ),
-								source_sector_id = "D22",
+								source_sector_id = "B28",
 							}),
 						},
 						Once = true,
@@ -76476,16 +76872,16 @@ return {
 										Vars = set( "MajorSquadReachedBiff" ),
 									}),
 									PlaceObj('PlayerSquadPresentInSectors', {
-										Sector = "A18",
+										Sector = "C24",
 									}),
 									PlaceObj('PlayerSquadPresentInSectors', {
-										Sector = "B18",
+										Sector = "D29",
 									}),
 									PlaceObj('PlayerSquadPresentInSectors', {
-										Sector = "B19",
+										Sector = "D27",
 									}),
 									PlaceObj('PlayerSquadPresentInSectors', {
-										Sector = "B20",
+										Sector = "C26",
 									}),
 								},
 							}),
@@ -79065,7 +79461,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -79096,7 +79492,7 @@ return {
 						ShowConditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('SectorInWarningState', {}),
@@ -79107,7 +79503,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "FleatownBoss",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -79136,7 +79532,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -79179,7 +79575,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Luigi",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						HideConditions = {
@@ -79196,7 +79592,7 @@ return {
 									}),
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"I9",
+											"J14",
 										},
 									}),
 								},
@@ -79211,7 +79607,7 @@ return {
 							PlaceObj('PlayerIsInSectors', {
 								Negate = true,
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 						},
@@ -79221,7 +79617,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Luigi",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -79251,11 +79647,11 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Luigi",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "FleatownBoss",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -79287,7 +79683,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 						},
@@ -79377,7 +79773,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Luigi",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -79401,7 +79797,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Luigi",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -79425,7 +79821,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Luigi",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						CompletionConditions = {
@@ -79452,7 +79848,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "FleatownBoss",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						HideConditions = {
@@ -79487,7 +79883,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Luigi",
-								Sector = "I9",
+								Sector = "J14",
 							}),
 						},
 						HideConditions = {
@@ -80116,7 +80512,7 @@ return {
 							}),
 							PlaceObj('SectorEnterConflict', {
 								disable_travel = true,
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 						},
 						Once = true,
@@ -80159,7 +80555,7 @@ return {
 										LootTableId = "Luigi_Reward",
 									}),
 									PlaceObj('SectorSetRAndROperation', {
-										sector_id = "I9",
+										sector_id = "J14",
 									}),
 								},
 								'EffectsElse', {
@@ -80177,7 +80573,7 @@ return {
 											}),
 											PlaceObj('SectorSetRAndROperation', {
 												enable = false,
-												sector_id = "I9",
+												sector_id = "J14",
 											}),
 										},
 									}),
@@ -80201,16 +80597,16 @@ return {
 							}),
 							PlaceObj('SectorIsInConflict', {
 								Negate = true,
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 						},
 						Effects = {
 							PlaceObj('SectorSetRAndROperation', {
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 							PlaceObj('SectorSetSide', {
 								disable_sticky = true,
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 							PlaceObj('QuestSetVariableBool', {
 								Prop = "Completed",
@@ -80267,17 +80663,17 @@ return {
 							}),
 							PlaceObj('SectorIsInConflict', {
 								Negate = true,
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 						},
 						Effects = {
 							PlaceObj('SectorSetRAndROperation', {
 								enable = false,
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 							PlaceObj('SectorSetSide', {
 								disable_sticky = true,
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 							PlaceObj('ConditionalEffect', {
 								'Conditions', {
@@ -83572,18 +83968,18 @@ return {
 						AddInHistory = true,
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "D18",
+								Sector = "G30",
 							}),
 						},
 						CompletionConditions = {
 							PlaceObj('SectorHasDepletedMine', {
-								sector_id = "D18",
+								sector_id = "G30",
 							}),
 						},
 						Idx = 26,
 						ShowConditions = {
 							PlaceObj('SectorHasDepletedMine', {
-								sector_id = "D18",
+								sector_id = "G30",
 							}),
 						},
 						Text = T(481764469176, --[[ModItemQuestsDef CorazonCaptureMine Text]] "The <em><SectorName('D18')></em> mine is depleted"),
@@ -83824,7 +84220,7 @@ return {
 							}),
 							PlaceObj('SectorModifyMineProperties', {
 								DailyIncome = 105,
-								sector_id = "D18",
+								sector_id = "G30",
 							}),
 							PlaceObj('SectorModifyMineProperties', {
 								DailyIncome = 105,
@@ -84381,7 +84777,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('CombatIsActive', {
@@ -84404,7 +84800,7 @@ return {
 						ParamId = "TCE_Blaubert_RemoveBoss",
 						QuestId = "RimvilleGuardsLogic",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -84415,7 +84811,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('CombatIsActive', {
@@ -84431,14 +84827,14 @@ return {
 						ParamId = "TCE_StartBattlePositions",
 						QuestId = "RimvilleGuardsLogic",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -84485,14 +84881,14 @@ return {
 						ParamId = "TCE_BossConvTresspassers",
 						QuestId = "RimvilleGuardsLogic",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('CheckOR', {
@@ -84550,7 +84946,7 @@ return {
 						ParamId = "TCE_AlertAllGuards",
 						QuestId = "RimvilleGuardsLogic",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -84563,15 +84959,15 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('SectorWarningReceived', {
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 							PlaceObj('SectorInWarningState', {
 								Negate = true,
-								sector_id = "I9",
+								sector_id = "J14",
 							}),
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "RimvilleGuardsLogic",
@@ -84590,7 +84986,7 @@ return {
 						ParamId = "TCE_BossAggressiveness",
 						QuestId = "RimvilleGuardsLogic",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -84630,7 +85026,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('CombatIsActive', {
@@ -84661,14 +85057,14 @@ return {
 						ParamId = "TCE_EndBattlePositions",
 						QuestId = "RimvilleGuardsLogic",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('CheckOR', {
@@ -84703,7 +85099,7 @@ return {
 								'Effects', {
 									PlaceObj('SectorEnableWarningState', {
 										Enable = false,
-										sector_id = "I9",
+										sector_id = "J14",
 									}),
 									PlaceObj('EndSectorWarningState', {}),
 								},
@@ -84732,14 +85128,14 @@ return {
 						ParamId = "TCE_BattlePositionsSideChange",
 						QuestId = "RimvilleGuardsLogic",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('UnitIsAroundOtherUnit', {
@@ -84763,7 +85159,7 @@ return {
 						ParamId = "TCE_GuardsExchange",
 						QuestId = "RimvilleGuardsLogic",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -85354,7 +85750,7 @@ return {
 			PlaceObj('ModItemQuestsDef', {
 				Chapter = "Act1",
 				DevNotes = "",
-				DisplayName = T(136622116597, --[[ModItemQuestsDef FleatownGeneral_copy DisplayName]] "The Bus Gang"),
+				DisplayName = T(136622116597, --[[ModItemQuestsDef FleatownGeneral DisplayName]] "The Bus Gang"),
 				NoteDefs = {
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -85376,7 +85772,7 @@ return {
 								},
 							}),
 						},
-						Text = T(754673942627, --[[ModItemQuestsDef FleatownGeneral_copy Text]] "<em>Operation</em>: The <em>bus gang</em> intends to kill anyone who dares to hang around their <em>bus stop</em> in the <em><SectorName('F9')></em>"),
+						Text = T(754673942627, --[[ModItemQuestsDef FleatownGeneral Text]] "<em>Operation</em>: The <em>bus gang</em> intends to kill anyone who dares to hang around their <em>bus stop</em> in the <em><SectorName('F9')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -85397,7 +85793,7 @@ return {
 								Vars = set( "BusGang_wait1completed" ),
 							}),
 						},
-						Text = T(615121539626, --[[ModItemQuestsDef FleatownGeneral_copy Text]] "<em>Operation</em>: The <em>bus gang</em> is late, but they will definitely kill anyone who dares to hang around their <em>bus stop</em> in the <em><SectorName('F9')></em>"),
+						Text = T(615121539626, --[[ModItemQuestsDef FleatownGeneral Text]] "<em>Operation</em>: The <em>bus gang</em> is late, but they will definitely kill anyone who dares to hang around their <em>bus stop</em> in the <em><SectorName('F9')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -85418,7 +85814,7 @@ return {
 								Vars = set( "BusGang_wait2completed" ),
 							}),
 						},
-						Text = T(177888276268, --[[ModItemQuestsDef FleatownGeneral_copy Text]] "The <em>bus gang</em> has arrived at the bus stop in the <em><SectorName('F9')></em>"),
+						Text = T(177888276268, --[[ModItemQuestsDef FleatownGeneral Text]] "The <em>bus gang</em> has arrived at the bus stop in the <em><SectorName('F9')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -85435,7 +85831,7 @@ return {
 								Vars = set( "TCE_BusGang_Defeated" ),
 							}),
 						},
-						Text = T(945397520724, --[[ModItemQuestsDef FleatownGeneral_copy Text]] "<em>Outcome:</em> The <em>bus gang</em> is out of service"),
+						Text = T(945397520724, --[[ModItemQuestsDef FleatownGeneral Text]] "<em>Outcome:</em> The <em>bus gang</em> is out of service"),
 					}),
 				},
 				QuestGroup = "Savanah",
@@ -85444,7 +85840,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I9",
+									"J14",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -85482,14 +85878,14 @@ return {
 							PlaceObj('CityGrantLoyalty', {
 								Amount = -5,
 								City = "Fleatown",
-								SpecialConversationMessage = T(580992024771, --[[ModItemQuestsDef FleatownGeneral_copy SpecialConversationMessage]] "bad impression on <em>Boss Blaubert</em>"),
+								SpecialConversationMessage = T(580992024771, --[[ModItemQuestsDef FleatownGeneral SpecialConversationMessage]] "bad impression on <em>Boss Blaubert</em>"),
 							}),
 						},
 						Once = true,
 						ParamId = "TCE_RimvilleGlobe_Opened",
 						QuestId = "FleatownGeneral",
 						requiredSectors = {
-							"I9",
+							"J14",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -85570,12 +85966,12 @@ return {
 							PlaceObj('CityGrantLoyalty', {
 								Amount = 5,
 								City = "RefugeeCamp",
-								SpecialConversationMessage = T(330318415649, --[[ModItemQuestsDef FleatownGeneral_copy SpecialConversationMessage]] "dealt with the <em>Bus Gang</em>"),
+								SpecialConversationMessage = T(330318415649, --[[ModItemQuestsDef FleatownGeneral SpecialConversationMessage]] "dealt with the <em>Bus Gang</em>"),
 							}),
 							PlaceObj('CityGrantLoyalty', {
 								Amount = 5,
 								City = "Fleatown",
-								SpecialConversationMessage = T(621856291525, --[[ModItemQuestsDef FleatownGeneral_copy SpecialConversationMessage]] "dealt with the <em>Bus Gang</em>"),
+								SpecialConversationMessage = T(621856291525, --[[ModItemQuestsDef FleatownGeneral SpecialConversationMessage]] "dealt with the <em>Bus Gang</em>"),
 							}),
 							PlaceObj('GrantExperienceSector', {
 								Amount = "XPQuestReward_Minor",
@@ -85665,7 +86061,7 @@ return {
 					}),
 				},
 				group = "Fleatown",
-				id = "FleatownGeneral_copy",
+				id = "FleatownGeneral",
 			}),
 			}),
 		PlaceObj('ModItemFolder', {
@@ -85679,7 +86075,7 @@ return {
 								Conditions = {
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"I11_Underground",
+											"I22_Underground",
 										},
 									}),
 									PlaceObj('QuestIsVariableBool', {
@@ -85707,7 +86103,7 @@ return {
 										Conditions = {
 											PlaceObj('PlayerIsInSectors', {
 												Sectors = {
-													"B12_Underground",
+													"A25_Underground",
 												},
 											}),
 											PlaceObj('QuestIsVariableBool', {
@@ -85752,15 +86148,15 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"B11_Underground",
-									"B12_Underground",
-									"G12_Underground",
-									"J14_Underground",
-									"O26_Underground",
-									"F12_Underground",
-									"G14_Underground",
-									"K15_Underground",
-									"I11_Underground",
+									"A24_Underground",
+									"A25_Underground",
+									"O23_Underground",
+									"J15_Underground",
+									"P15_Underground",
+									"J22_Underground",
+									"J28_Underground",
+									"L16_Underground",
+									"I22_Underground",
 								},
 							}),
 						},
@@ -85778,21 +86174,21 @@ return {
 						ParamId = "TCE_VisitedUnderground",
 						QuestId = "U-Bahn_Helpers",
 						requiredSectors = {
-							"B11_Underground",
-							"B12_Underground",
-							"G12_Underground",
-							"J14_Underground",
-							"O26_Underground",
-							"F12_Underground",
-							"G14_Underground",
-							"K15_Underground",
-							"I11_Underground",
+							"A24_Underground",
+							"A25_Underground",
+							"O23_Underground",
+							"J15_Underground",
+							"P15_Underground",
+							"J22_Underground",
+							"J28_Underground",
+							"L16_Underground",
+							"I22_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('IsCurrentMap', {
-								MapFile = "K-11U - Cryolabor",
+								MapFile = "fVAahMG",
 							}),
 						},
 						Effects = {
@@ -85808,15 +86204,15 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "K15_Underground",
+								sector_id = "L16_Underground",
 							}),
 						},
 						Effects = {
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayK11toK15",
+								shortcut_id = "JAZZ_Subway_P15_L16",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayK15toJ14",
+								shortcut_id = "JAZZ_Subway_L16_J15",
 							}),
 						},
 						ParamId = "TCE_K15Bahn",
@@ -85825,15 +86221,15 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "J14_Underground",
+								sector_id = "J15_Underground",
 							}),
 						},
 						Effects = {
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayJ14toG14",
+								shortcut_id = "JAZZ_Subway_J15_J28",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayK15toJ14",
+								shortcut_id = "JAZZ_Subway_L16_J15",
 							}),
 						},
 						ParamId = "TCE_J14UBahn",
@@ -85842,15 +86238,15 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "G14_Underground",
+								sector_id = "J28_Underground",
 							}),
 						},
 						Effects = {
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayJ14toG14",
+								shortcut_id = "JAZZ_Subway_J15_J28",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayG14toG12",
+								shortcut_id = "JAZZ_Subway_J28_O23",
 							}),
 						},
 						ParamId = "TCE_G14UBahn",
@@ -85859,15 +86255,15 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "O26_Underground",
+								sector_id = "P15_Underground",
 							}),
 						},
 						Effects = {
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayK11toI11",
+								shortcut_id = "JAZZ_Subway_P15_I22",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayK11toK15",
+								shortcut_id = "JAZZ_Subway_P15_L16",
 							}),
 						},
 						ParamId = "TCE_K11UBahn",
@@ -85876,15 +86272,15 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "I11_Underground",
+								sector_id = "I22_Underground",
 							}),
 						},
 						Effects = {
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayF12toI11",
+								shortcut_id = "JAZZ_Subway_J22_I22",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayK11toI11",
+								shortcut_id = "JAZZ_Subway_P15_I22",
 							}),
 						},
 						ParamId = "TCE_I11UBahn",
@@ -85893,15 +86289,15 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "G12_Underground",
+								sector_id = "O23_Underground",
 							}),
 						},
 						Effects = {
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayF12toG12",
+								shortcut_id = "JAZZ_Subway_J22_O23",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayG14toG12",
+								shortcut_id = "JAZZ_Subway_J28_O23",
 							}),
 						},
 						ParamId = "TCE_G12UBahn",
@@ -85910,15 +86306,15 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "F12_Underground",
+								sector_id = "J22_Underground",
 							}),
 						},
 						Effects = {
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayF12toG12",
+								shortcut_id = "JAZZ_Subway_J22_O23",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayF12toI11",
+								shortcut_id = "JAZZ_Subway_J22_I22",
 							}),
 						},
 						ParamId = "TCE_F12UBahn",
@@ -85927,7 +86323,7 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('IsCurrentMap', {
-								MapFile = "J-14U - Biolabor",
+								MapFile = "AhdSa4",
 							}),
 							PlaceObj('UnitCanGoToPos', {
 								PositionMarker = "OutsideCell",
@@ -86051,8 +86447,8 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"H12",
-									"H12_Underground",
+									"J30",
+									"J30_Underground",
 								},
 							}),
 							PlaceObj('UnitIsAroundOtherUnit', {
@@ -86074,8 +86470,8 @@ return {
 						ParamId = "TCE_VisitGruselheim_Sanatorium",
 						QuestId = "U-Bahn_Helpers",
 						requiredSectors = {
-							"H12",
-							"H12_Underground",
+							"J30",
+							"J30_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -86092,7 +86488,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"B12_Underground",
+									"A25_Underground",
 								},
 							}),
 							PlaceObj('UnitIsAroundOtherUnit', {
@@ -86114,7 +86510,7 @@ return {
 						ParamId = "TCE_VisitGruselheim_Diesel",
 						QuestId = "U-Bahn_Helpers",
 						requiredSectors = {
-							"B12_Underground",
+							"A25_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -86126,10 +86522,10 @@ return {
 						},
 						Effects = {
 							PlaceObj('SetSectorDiscovered', {
-								sector_id = "B11_Underground",
+								sector_id = "A24_Underground",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayB11toF12",
+								shortcut_id = "JAZZ_Subway_A24_J22",
 							}),
 						},
 						Once = true,
@@ -86295,7 +86691,7 @@ return {
 										Vars = set( "SiegfriedAttackStarted" ),
 									}),
 									PlaceObj('IsCurrentMap', {
-										MapFile = "K-11U - Cryolabor",
+										MapFile = "fVAahMG",
 									}),
 								},
 							}),
@@ -86313,7 +86709,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "G12_Underground",
+								Sector = "O23_Underground",
 							}),
 						},
 						CompletionConditions = {
@@ -86347,7 +86743,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "J14_Underground",
+								Sector = "J15_Underground",
 							}),
 						},
 						CompletionConditions = {
@@ -86381,7 +86777,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "O26_Underground",
+								Sector = "P15_Underground",
 							}),
 						},
 						CompletionConditions = {
@@ -86415,7 +86811,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Gunther",
-								Sector = "G12_Underground",
+								Sector = "O23_Underground",
 							}),
 						},
 						HideConditions = {
@@ -86443,7 +86839,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Gunther",
-								Sector = "J14_Underground",
+								Sector = "J15_Underground",
 							}),
 						},
 						HideConditions = {
@@ -86471,7 +86867,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Gunther",
-								Sector = "O26_Underground",
+								Sector = "P15_Underground",
 							}),
 						},
 						HideConditions = {
@@ -86533,7 +86929,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "G12_Underground",
+								Sector = "O23_Underground",
 							}),
 						},
 						HideConditions = {
@@ -86561,7 +86957,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "J14_Underground",
+								Sector = "J15_Underground",
 							}),
 						},
 						HideConditions = {
@@ -86589,7 +86985,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "O26_Underground",
+								Sector = "P15_Underground",
 							}),
 						},
 						HideConditions = {
@@ -86633,7 +87029,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F12_Underground",
+								Sector = "J22_Underground",
 							}),
 						},
 						CompletionConditions = {
@@ -86658,12 +87054,12 @@ return {
 								Vars = set( "LeadCollapseLandsbach" ),
 							}),
 						},
-						Text = T(447155449154, --[[ModItemQuestsDef U-Bahn Text]] "The U-Bahn tunnel to <em>Landsbach</em> cannot be repaired without establishing control over <em><SectorName('F12_Underground')></em>"),
+						Text = T(447155449154, --[[ModItemQuestsDef U-Bahn Text]] "The U-Bahn tunnel to <em>Landsbach</em> cannot be repaired without establishing control over <em><SectorName('J22_Underground')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "F12_Underground",
+								Sector = "J22_Underground",
 							}),
 						},
 						HideConditions = {
@@ -86681,7 +87077,7 @@ return {
 								Vars = set( "LeadCollapse" ),
 							}),
 						},
-						Text = T(718929068014, --[[ModItemQuestsDef U-Bahn Text]] "<em>Operation</em>: <em>Clear the Tracks</em> is available at <em><SectorName('F12_Underground')></em>"),
+						Text = T(718929068014, --[[ModItemQuestsDef U-Bahn Text]] "<em>Operation</em>: <em>Clear the Tracks</em> is available at <em><SectorName('J22_Underground')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -86717,7 +87113,7 @@ return {
 								Vars = set( "LeadDieselLab" ),
 							}),
 						},
-						Text = T(146537322927, --[[ModItemQuestsDef U-Bahn Text]] "<em>Diesel</em> was produced in the <em>Diesel Klinik (B12U)</em> between 1968 and 1973, and then since 1998"),
+						Text = T(146537322927, --[[ModItemQuestsDef U-Bahn Text]] "<em>Diesel</em> was produced in the <em>Diesel Klinik (A25U)</em> between 1968 and 1973, and then since 1998"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -87007,7 +87403,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "G12_Underground",
+								Sector = "O23_Underground",
 							}),
 						},
 						HideConditions = {
@@ -87036,7 +87432,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "J14_Underground",
+								Sector = "J15_Underground",
 							}),
 						},
 						HideConditions = {
@@ -87065,7 +87461,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "DrGruselheim",
-								Sector = "O26_Underground",
+								Sector = "P15_Underground",
 							}),
 						},
 						HideConditions = {
@@ -87164,7 +87560,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"I11_Underground",
+									"I22_Underground",
 								},
 							}),
 							PlaceObj('UnitIsAware', {
@@ -87175,7 +87571,7 @@ return {
 							PlaceObj('SectorEnterConflict', {
 								disable_travel = true,
 								lock_conflict = true,
-								sector_id = "I11_Underground",
+								sector_id = "I22_Underground",
 							}),
 							PlaceObj('SetTimer', {
 								Label = T(442473417965, --[[ModItemQuestsDef U-Bahn Label]] "Reinforcements incoming"),
@@ -87191,14 +87587,14 @@ return {
 								QuestId = "U-Bahn",
 							}),
 							PlaceObj('SectorEnterConflict', {
-								sector_id = "I11_Underground",
+								sector_id = "I22_Underground",
 							}),
 						},
 						Once = true,
 						ParamId = "TCE_TunnelReinforcements",
 						QuestId = "U-Bahn",
 						requiredSectors = {
-							"I11_Underground",
+							"I22_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -87499,25 +87895,25 @@ return {
 						},
 						Effects = {
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayB11toF12",
+								shortcut_id = "JAZZ_Subway_A24_J22",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayF12toG12",
+								shortcut_id = "JAZZ_Subway_J22_O23",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayF12toI11",
+								shortcut_id = "JAZZ_Subway_J22_I22",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayG14toG12",
+								shortcut_id = "JAZZ_Subway_J28_O23",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayJ14toG14",
+								shortcut_id = "JAZZ_Subway_J15_J28",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayK11toK15",
+								shortcut_id = "JAZZ_Subway_P15_L16",
 							}),
 							PlaceObj('SatelliteShortcutUnlockEffect', {
-								shortcut_id = "SubwayK15toJ14",
+								shortcut_id = "JAZZ_Subway_L16_J15",
 							}),
 						},
 						Once = true,
@@ -87566,7 +87962,7 @@ return {
 									PlaceObj('SectorEnableCustomOperation', {
 										LootTableId = "KompositumCrafting",
 										operation = "CraftKompositum",
-										sector_id = "G12_Underground",
+										sector_id = "O23_Underground",
 									}),
 								},
 							}),
@@ -87582,7 +87978,7 @@ return {
 									PlaceObj('SectorEnableCustomOperation', {
 										LootTableId = "KompositumCrafting",
 										operation = "CraftKompositum",
-										sector_id = "J14_Underground",
+										sector_id = "J15_Underground",
 									}),
 								},
 							}),
@@ -87598,7 +87994,7 @@ return {
 									PlaceObj('SectorEnableCustomOperation', {
 										LootTableId = "KompositumCrafting",
 										operation = "CraftKompositum",
-										sector_id = "O26_Underground",
+										sector_id = "P15_Underground",
 									}),
 								},
 							}),
@@ -87610,7 +88006,7 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('IsCurrentMap', {
-								MapFile = "K-11U - Cryolabor",
+								MapFile = "fVAahMG",
 							}),
 							PlaceObj('UnitIsAroundOtherUnit', {
 								Distance = 8,
@@ -87642,7 +88038,7 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('IsCurrentMap', {
-								MapFile = "K-11U - Cryolabor",
+								MapFile = "fVAahMG",
 							}),
 							PlaceObj('OR', {
 								Conditions = {
@@ -87675,7 +88071,7 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('IsCurrentMap', {
-								MapFile = "K-11U - Cryolabor",
+								MapFile = "fVAahMG",
 							}),
 							PlaceObj('CheckIsPersistentUnitDead', {
 								per_ses_id = "NPC_Siegfried",
@@ -87698,7 +88094,7 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('IsCurrentMap', {
-								MapFile = "K-11U - Cryolabor",
+								MapFile = "fVAahMG",
 							}),
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "U-Bahn",
@@ -88144,7 +88540,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"D17",
+									"F28",
 									"D18",
 								},
 							}),
@@ -88159,7 +88555,7 @@ return {
 						ParamId = "TCE_DaytimeCleanup",
 						QuestId = "ForgottenGrave",
 						requiredSectors = {
-							"D17",
+							"F28",
 							"D18",
 						},
 					}),
@@ -88177,7 +88573,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"D17",
+									"F28",
 								},
 							}),
 						},
@@ -88206,7 +88602,7 @@ return {
 									PlaceObj('SectorEnterConflict', {
 										disable_travel = true,
 										lock_conflict = true,
-										sector_id = "D17",
+										sector_id = "F28",
 										spawn_mode = "explore",
 									}),
 								},
@@ -88216,7 +88612,7 @@ return {
 						ParamId = "TCE_D17BeastCall",
 						QuestId = "ForgottenGrave",
 						requiredSectors = {
-							"D17",
+							"F28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -88232,7 +88628,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"D17",
+									"F28",
 								},
 							}),
 						},
@@ -88246,14 +88642,14 @@ return {
 						ParamId = "TCE_BeastIsAware",
 						QuestId = "ForgottenGrave",
 						requiredSectors = {
-							"D17",
+							"F28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"D17",
+									"F28",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -88270,14 +88666,14 @@ return {
 						Effects = {
 							PlaceObj('SectorEnterConflict', {
 								conflict_mode = false,
-								sector_id = "D17",
+								sector_id = "F28",
 							}),
 						},
 						Once = true,
 						ParamId = "TCE_RemoveConflict",
 						QuestId = "ForgottenGrave",
 						requiredSectors = {
-							"D17",
+							"F28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -88315,7 +88711,7 @@ return {
 							PlaceObj('SectorMilitiaNumber', {
 								Amount = 2,
 								Condition = ">=",
-								sector_id = "D17",
+								sector_id = "F28",
 							}),
 						},
 						Effects = {
@@ -88371,7 +88767,7 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "Village_Conflict",
 								MusicExploration = "Village_Complete",
-								SectorID = "D17",
+								SectorID = "F28",
 							}),
 							PlaceObj('MusicSetSectorPlaylist', {
 								MusicCombat = "Battle_Normal",
@@ -88830,7 +89226,7 @@ return {
 							PlaceObj('PlayerIsInSectors', {
 								QuestId = "CursedForestSideQuests",
 								Sectors = {
-									"D17",
+									"F28",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -88859,7 +89255,7 @@ return {
 						ParamId = "TCE_BeastPostCombatMove",
 						QuestId = "CursedForestSideQuests",
 						requiredSectors = {
-							"D17",
+							"F28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -88937,7 +89333,7 @@ return {
 								Negate = true,
 								QuestId = "CursedForestSideQuests",
 								Sectors = {
-									"D17",
+									"F28",
 								},
 							}),
 						},
@@ -90693,7 +91089,7 @@ return {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "TheBeast",
 								QuestId = "Beast",
-								Sector = "D17",
+								Sector = "F28",
 							}),
 						},
 						CompletionConditions = {
@@ -90809,7 +91205,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								QuestId = "Beast",
-								Sector = "D17",
+								Sector = "F28",
 							}),
 						},
 						HideConditions = {
@@ -90833,7 +91229,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								QuestId = "Beast",
-								Sector = "D17",
+								Sector = "F28",
 							}),
 						},
 						HideConditions = {
@@ -91022,7 +91418,7 @@ return {
 						ParamId = "TCE_DaytimeCleanup",
 						QuestId = "Beast",
 						requiredSectors = {
-							"D17",
+							"F28",
 							"D18",
 						},
 					}),
@@ -91083,7 +91479,7 @@ return {
 						ParamId = "TCE_D17BeastCall",
 						QuestId = "Beast",
 						requiredSectors = {
-							"D17",
+							"F28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -91101,7 +91497,7 @@ return {
 							PlaceObj('PlayerIsInSectors', {
 								QuestId = "Beast",
 								Sectors = {
-									"D17",
+									"F28",
 								},
 							}),
 						},
@@ -91115,7 +91511,7 @@ return {
 						ParamId = "TCE_BeastIsAware",
 						QuestId = "Beast",
 						requiredSectors = {
-							"D17",
+							"F28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -91123,7 +91519,7 @@ return {
 							PlaceObj('PlayerIsInSectors', {
 								QuestId = "Beast",
 								Sectors = {
-									"D17",
+									"F28",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -91143,14 +91539,14 @@ return {
 							PlaceObj('SectorEnterConflict', {
 								QuestId = "Beast",
 								conflict_mode = false,
-								sector_id = "D17",
+								sector_id = "F28",
 							}),
 						},
 						Once = true,
 						ParamId = "TCE_RemoveConflict",
 						QuestId = "Beast",
 						requiredSectors = {
-							"D17",
+							"F28",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -91252,7 +91648,7 @@ return {
 								MusicConflict = "Village_Conflict",
 								MusicExploration = "Village_Complete",
 								QuestId = "Beast",
-								SectorID = "D17",
+								SectorID = "F28",
 							}),
 							PlaceObj('MusicSetSectorPlaylist', {
 								MusicCombat = "Battle_Normal",
@@ -91484,7 +91880,7 @@ return {
 		}, {
 			PlaceObj('ModItemQuestsDef', {
 				DevNotes = "Completed when GoodWitch or EvilWitch is obtained.\n\nFailed if the Witch is killed before that.\nWitchDead is scripted in FarmlandSideQuests.",
-				DisplayName = T(277928713012, --[[ModItemQuestsDef Witch_copy DisplayName]] "Wassergrab"),
+				DisplayName = T(277928713012, --[[ModItemQuestsDef Witch DisplayName]] "Wassergrab"),
 				KillTCEsConditions = {
 					PlaceObj('QuestIsVariableBool', {
 						Condition = "or",
@@ -91497,7 +91893,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Witch",
-								Sector = "J18",
+								Sector = "I31",
 							}),
 						},
 						HideConditions = {
@@ -91517,13 +91913,13 @@ return {
 }),
 							}),
 						},
-						Text = T(481714140704, --[[ModItemQuestsDef Witch_copy Text]] "There is a wicked <em>Witch</em> at the <em><SectorName('J18')></em>"),
+						Text = T(481714140704, --[[ModItemQuestsDef Witch Text]] "There is a wicked <em>Witch</em> at the <em><SectorName('I31')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Witch",
-								Sector = "J18",
+								Sector = "I31",
 							}),
 						},
 						CompletionConditions = {
@@ -91546,13 +91942,13 @@ return {
 								Vars = set( "Given" ),
 							}),
 						},
-						Text = T(271039591348, --[[ModItemQuestsDef Witch_copy Text]] "There is a <em>Witch</em> at the <em><SectorName('J18')></em> who seems to be enchanting and sexually abusing the men of <em>Wassergrab</em>"),
+						Text = T(271039591348, --[[ModItemQuestsDef Witch Text]] "There is a <em>Witch</em> at the <em><SectorName('I31')></em> who seems to be enchanting and sexually abusing the men of <em>Wassergrab</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Witch",
-								Sector = "J18",
+								Sector = "I31",
 							}),
 						},
 						CompletionConditions = {
@@ -91578,7 +91974,7 @@ return {
 }),
 							}),
 						},
-						Text = T(282720427297, --[[ModItemQuestsDef Witch_copy Text]] "There is a <em>Witch</em> at the <em><SectorName('J18')></em> who seems to be enchanting the men of <em>Wassergrab</em>"),
+						Text = T(282720427297, --[[ModItemQuestsDef Witch Text]] "There is a <em>Witch</em> at the <em><SectorName('I31')></em> who seems to be enchanting the men of <em>Wassergrab</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -91595,7 +91991,7 @@ return {
 								Vars = set( "WitchCauldron" ),
 							}),
 						},
-						Text = T(637993950428, --[[ModItemQuestsDef Witch_copy Text]] "Clue: The <em>Witch's cauldron</em> contains a herbal concoction that can cause short term memory loss"),
+						Text = T(637993950428, --[[ModItemQuestsDef Witch Text]] "Clue: The <em>Witch's cauldron</em> contains a herbal concoction that can cause short term memory loss"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -91612,13 +92008,13 @@ return {
 								Vars = set( "WitchHole" ),
 							}),
 						},
-						Text = T(644161589711, --[[ModItemQuestsDef Witch_copy Text]] "Clue: There is a deep hole under the <SectorName('J18')> that looks a lot like a <em>mining shaft</em>"),
+						Text = T(644161589711, --[[ModItemQuestsDef Witch Text]] "Clue: There is a deep hole under the <SectorName('I31')> that looks a lot like a <em>mining shaft</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Witch",
-								Sector = "J18",
+								Sector = "I31",
 							}),
 						},
 						CompletionConditions = {
@@ -91635,7 +92031,7 @@ return {
 								Vars = set( "WitchExposed" ),
 							}),
 						},
-						Text = T(121004431695, --[[ModItemQuestsDef Witch_copy Text]] "<em>Lami</em> from the <em><SectorName('J18')></em> is drugging the men of <em>Wassergrab</em> and forcing them to dig diamonds for her"),
+						Text = T(121004431695, --[[ModItemQuestsDef Witch Text]] "<em>Lami</em> from the <em><SectorName('I31')></em> is drugging the men of <em>Wassergrab</em> and forcing them to dig diamonds for her"),
 					}),
 					PlaceObj('QuestNote', {
 						HideConditions = {
@@ -91652,13 +92048,13 @@ return {
 								Vars = set( "WitchCombat" ),
 							}),
 						},
-						Text = T(752147908718, --[[ModItemQuestsDef Witch_copy Text]] "The <em>Witch</em> has summoned her fearsome crocodile guardians"),
+						Text = T(752147908718, --[[ModItemQuestsDef Witch Text]] "The <em>Witch</em> has summoned her fearsome crocodile guardians"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Witch",
-								Sector = "J18",
+								Sector = "I31",
 							}),
 						},
 						HideConditions = {
@@ -91679,11 +92075,11 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"J18",
+									"I31",
 								},
 							}),
 						},
-						Text = T(206795564935, --[[ModItemQuestsDef Witch_copy Text]] "The crocodile guardians of the <em><SectorName('J18')></em> are dead and now the <em>Witch</em> can be interrogated"),
+						Text = T(206795564935, --[[ModItemQuestsDef Witch Text]] "The crocodile guardians of the <em><SectorName('I31')></em> are dead and now the <em>Witch</em> can be interrogated"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -91712,7 +92108,7 @@ return {
 								Vars = set( "Completed" ),
 							}),
 						},
-						Text = T(333076070006, --[[ModItemQuestsDef Witch_copy Text]] "<em>Outcome:</em> Lami the <em>Witch</em> will stop exploiting the workers of <em>Wassergrab</em>"),
+						Text = T(333076070006, --[[ModItemQuestsDef Witch Text]] "<em>Outcome:</em> Lami the <em>Witch</em> will stop exploiting the workers of <em>Wassergrab</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -91736,7 +92132,7 @@ return {
 								Vars = set( "EvilWitch" ),
 							}),
 						},
-						Text = T(997322139649, --[[ModItemQuestsDef Witch_copy Text]] "<em>Outcome:</em> Lami the <em>Witch</em> will continue to exploit the workers from <em>Wassergrab</em> "),
+						Text = T(997322139649, --[[ModItemQuestsDef Witch Text]] "<em>Outcome:</em> Lami the <em>Witch</em> will continue to exploit the workers from <em>Wassergrab</em> "),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -91753,7 +92149,7 @@ return {
 								Vars = set( "WitchDead" ),
 							}),
 						},
-						Text = T(622267968145, --[[ModItemQuestsDef Witch_copy Text]] "<em>Outcome:</em> Lami the <em>Witch</em> is dead"),
+						Text = T(622267968145, --[[ModItemQuestsDef Witch Text]] "<em>Outcome:</em> Lami the <em>Witch</em> is dead"),
 					}),
 				},
 				QuestGroup = "Farmlands",
@@ -91773,7 +92169,7 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "Farmland_Conflict",
 								MusicExploration = "Sector_Failed",
-								SectorID = "J18",
+								SectorID = "I31",
 							}),
 							PlaceObj('QuestSetVariableBool', {
 								Prop = "Failed",
@@ -91815,7 +92211,7 @@ return {
 								MusicCombat = "Battle_Normal",
 								MusicConflict = "Farmland_Conflict",
 								MusicExploration = "Sector_Complete",
-								SectorID = "J18",
+								SectorID = "I31",
 							}),
 						},
 						Once = true,
@@ -91826,7 +92222,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"J18",
+									"I31",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -91847,14 +92243,14 @@ return {
 						ParamId = "TCE_CrocsCombat",
 						QuestId = "Witch",
 						requiredSectors = {
-							"J18",
+							"I31",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"J18",
+									"I31",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -91920,7 +92316,7 @@ return {
 						ParamId = "TCE_CrocsAggressive",
 						QuestId = "Witch",
 						requiredSectors = {
-							"J18",
+							"I31",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -92004,13 +92400,13 @@ return {
 					}),
 				},
 				group = "Farmland",
-				id = "Witch_copy",
+				id = "Witch",
 			}),
 			PlaceObj('ModItemQuestsDef', {
 				Author = "Radomir",
 				Chapter = "Act2",
 				DevNotes = "When DoctorExecution or FamiliesDefeated, the quest is Completed.\nIf the Doctor dies without DoctorExecution, the quest is Failed.",
-				DisplayName = T(107882379888, --[[ModItemQuestsDef TwinManors_copy DisplayName]] "The Twin Manors"),
+				DisplayName = T(107882379888, --[[ModItemQuestsDef TwinManors DisplayName]] "The Twin Manors"),
 				NoteDefs = {
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -92035,7 +92431,7 @@ return {
 }),
 							}),
 						},
-						Text = T(778181508123, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the <em><SectorName('K32')></em>"),
+						Text = T(778181508123, --[[ModItemQuestsDef TwinManors Text]] "There is something weird going on at the <em><SectorName('K32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -92058,7 +92454,7 @@ return {
 								Vars = set( "QuestLead" ),
 							}),
 						},
-						Text = T(471422397175, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the <em><SectorName('K32')></em>"),
+						Text = T(471422397175, --[[ModItemQuestsDef TwinManors Text]] "There is something weird going on at the <em><SectorName('K32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -92088,7 +92484,7 @@ return {
 								Vars = set( "DoctorMet" ),
 							}),
 						},
-						Text = T(966823756418, --[[ModItemQuestsDef TwinManors_copy Text]] "There is something weird going on at the the <em><SectorName('K32')></em>, and <em>Dr. L'Enfer</em> seems to be involved"),
+						Text = T(966823756418, --[[ModItemQuestsDef TwinManors Text]] "There is something weird going on at the the <em><SectorName('K32')></em>, and <em>Dr. L'Enfer</em> seems to be involved"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -92096,7 +92492,7 @@ return {
 								Sector = "K32",
 							}),
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "L17",
+								Sector = "N23",
 							}),
 						},
 						CompletionConditions = {
@@ -92113,7 +92509,7 @@ return {
 								Vars = set( "Given" ),
 							}),
 						},
-						Text = T(317344197311, --[[ModItemQuestsDef TwinManors_copy Text]] "There has been a series of murders at the <em><SectorName('K32')></em> that culminated in a spectacular double murder during an amateur play of <em>\"Romeo and Juliet\"</em>"),
+						Text = T(317344197311, --[[ModItemQuestsDef TwinManors Text]] "There has been a series of murders at the <em><SectorName('K32')></em> that culminated in a spectacular double murder during an amateur play of <em>\"Romeo and Juliet\"</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92130,7 +92526,7 @@ return {
 								Vars = set( "ClueBrothersRumors" ),
 							}),
 						},
-						Text = T(999263655262, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: There is a rumor that the L'Enfer brothers who once owned the Manors killed each other and have returned as <em>vengeful spirits</em>"),
+						Text = T(999263655262, --[[ModItemQuestsDef TwinManors Text]] "Clue: There is a rumor that the L'Enfer brothers who once owned the Manors killed each other and have returned as <em>vengeful spirits</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92147,7 +92543,7 @@ return {
 								Vars = set( "ClueStageAmmo" ),
 							}),
 						},
-						Text = T(766648053715, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: One of the actors on the stage was performing with a gun loaded with real <em>9 mm HP bullets</em>"),
+						Text = T(766648053715, --[[ModItemQuestsDef TwinManors Text]] "Clue: One of the actors on the stage was performing with a gun loaded with real <em>9 mm HP bullets</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92164,7 +92560,7 @@ return {
 								Vars = set( "ClueDoctorAmmo" ),
 							}),
 						},
-						Text = T(278670827869, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: Found a 9 mm pistol and an unopened box of standard <em>9 mm bullets</em> in the Doctor's desk"),
+						Text = T(278670827869, --[[ModItemQuestsDef TwinManors Text]] "Clue: Found a 9 mm pistol and an unopened box of standard <em>9 mm bullets</em> in the Doctor's desk"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92181,7 +92577,7 @@ return {
 								Vars = set( "ClueManorAmmo" ),
 							}),
 						},
-						Text = T(930687801470, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: Found several boxes of <em>9 mm HP bullets</em> in a locked cabinet inside the Van Tassel manor. One of the boxes was already <em>opened</em>"),
+						Text = T(930687801470, --[[ModItemQuestsDef TwinManors Text]] "Clue: Found several boxes of <em>9 mm HP bullets</em> in a locked cabinet inside the Van Tassel manor. One of the boxes was already <em>opened</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92198,7 +92594,7 @@ return {
 								Vars = set( "ClueStagePoisonUnknown" ),
 							}),
 						},
-						Text = T(949015834158, --[[ModItemQuestsDef TwinManors_copy Text]] 'Clue: The "potion" drunk by one of the actors during the performance contained <em>real poison</em>'),
+						Text = T(949015834158, --[[ModItemQuestsDef TwinManors Text]] 'Clue: The "potion" drunk by one of the actors during the performance contained <em>real poison</em>'),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92215,7 +92611,7 @@ return {
 								Vars = set( "ClueStagePoisonStrychnine" ),
 							}),
 						},
-						Text = T(270267935987, --[[ModItemQuestsDef TwinManors_copy Text]] 'Clue: The "potion" drank by one of the actors during the performance contained <em>strychnine</em>'),
+						Text = T(270267935987, --[[ModItemQuestsDef TwinManors Text]] 'Clue: The "potion" drank by one of the actors during the performance contained <em>strychnine</em>'),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92232,7 +92628,7 @@ return {
 								Vars = set( "ClueDoctorPoison" ),
 							}),
 						},
-						Text = T(469296105606, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: Found <em>cyanide</em> in the Doctor's cabinet"),
+						Text = T(469296105606, --[[ModItemQuestsDef TwinManors Text]] "Clue: Found <em>cyanide</em> in the Doctor's cabinet"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92249,7 +92645,7 @@ return {
 								Vars = set( "ClueManorPoison" ),
 							}),
 						},
-						Text = T(870471710924, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: Found <em>strychnine</em> in the Le Domas manor"),
+						Text = T(870471710924, --[[ModItemQuestsDef TwinManors Text]] "Clue: Found <em>strychnine</em> in the Le Domas manor"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92266,7 +92662,7 @@ return {
 								Vars = set( "ClueVictimAmmo" ),
 							}),
 						},
-						Text = T(587491303563, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: A member of one of the Twin Manors families was shot with a <em>9 mm HP bullet</em> and then chopped up with an axe"),
+						Text = T(587491303563, --[[ModItemQuestsDef TwinManors Text]] "Clue: A member of one of the Twin Manors families was shot with a <em>9 mm HP bullet</em> and then chopped up with an axe"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92283,7 +92679,7 @@ return {
 								Vars = set( "ClueVictimPoison" ),
 							}),
 						},
-						Text = T(589546325001, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: A member of one of the Twin Manors families was choked by forcing a tiny <em>strychnine bottle</em> into her throat"),
+						Text = T(589546325001, --[[ModItemQuestsDef TwinManors Text]] "Clue: A member of one of the Twin Manors families was choked by forcing a tiny <em>strychnine bottle</em> into her throat"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92300,7 +92696,7 @@ return {
 								Vars = set( "ClueDoctorAutopsies" ),
 							}),
 						},
-						Text = T(768399831148, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: The Doctor has dutifully performed <em>autopsies</em> on the murder victims at the Twin Manors"),
+						Text = T(768399831148, --[[ModItemQuestsDef TwinManors Text]] "Clue: The Doctor has dutifully performed <em>autopsies</em> on the murder victims at the Twin Manors"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92317,7 +92713,7 @@ return {
 								Vars = set( "ClueTombs" ),
 							}),
 						},
-						Text = T(710437033787, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: The two families own the houses but not the <em>land</em> of the Twin Manors. The land can never be sold to others while there is a living heir"),
+						Text = T(710437033787, --[[ModItemQuestsDef TwinManors Text]] "Clue: The two families own the houses but not the <em>land</em> of the Twin Manors. The land can never be sold to others while there is a living heir"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -92333,7 +92729,7 @@ return {
 								Vars = set( "ClueManorsOwner" ),
 							}),
 						},
-						Text = T(857853010981, --[[ModItemQuestsDef TwinManors_copy Text]] "Clue: As a descendant of the L'Enfer brothers, <em>Dr. L'Enfer</em> owns the land of the Twin Manors - and the Families own just the buildings"),
+						Text = T(857853010981, --[[ModItemQuestsDef TwinManors Text]] "Clue: As a descendant of the L'Enfer brothers, <em>Dr. L'Enfer</em> owns the land of the Twin Manors - and the Families own just the buildings"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -92356,7 +92752,7 @@ return {
 								Vars = set( "FamilyGathering" ),
 							}),
 						},
-						Text = T(100047705770, --[[ModItemQuestsDef TwinManors_copy Text]] "The <em>Le Domas</em> and <em>Van Tassel</em> families are gathered to hear findings of the <em>murder investigation</em>"),
+						Text = T(100047705770, --[[ModItemQuestsDef TwinManors Text]] "The <em>Le Domas</em> and <em>Van Tassel</em> families are gathered to hear findings of the <em>murder investigation</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -92388,7 +92784,7 @@ return {
 							}),
 							PlaceObj('CombatIsActive', {}),
 						},
-						Text = T(664455317823, --[[ModItemQuestsDef TwinManors_copy Text]] "There is no other way but to <em>fight</em> the families at the <em><SectorName('K32')></em>"),
+						Text = T(664455317823, --[[ModItemQuestsDef TwinManors Text]] "There is no other way but to <em>fight</em> the families at the <em><SectorName('K32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -92405,7 +92801,7 @@ return {
 								Vars = set( "DoctorDead", "DoctorExecution" ),
 							}),
 						},
-						Text = T(110569990109, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> <em>Dr. L'Enfer</em> was blamed for the murders at the <SectorName('K32')> and <em>executed</em>"),
+						Text = T(110569990109, --[[ModItemQuestsDef TwinManors Text]] "<em>Outcome:</em> <em>Dr. L'Enfer</em> was blamed for the murders at the <SectorName('K32')> and <em>executed</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -92428,7 +92824,7 @@ return {
 }),
 							}),
 						},
-						Text = T(153864599306, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> The shady <em>doctor</em> at the <SectorName('K32')> is dead"),
+						Text = T(153864599306, --[[ModItemQuestsDef TwinManors Text]] "<em>Outcome:</em> The shady <em>doctor</em> at the <SectorName('K32')> is dead"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -92447,7 +92843,7 @@ return {
 								Vars = set( "FamiliesDefeated" ),
 							}),
 						},
-						Text = T(377491970491, --[[ModItemQuestsDef TwinManors_copy Text]] "<em>Outcome:</em> Defeated the murderous <em>Van Tassel</em> and <em>Le Domas</em> families at the <em><SectorName('K32')></em>"),
+						Text = T(377491970491, --[[ModItemQuestsDef TwinManors Text]] "<em>Outcome:</em> Defeated the murderous <em>Van Tassel</em> and <em>Le Domas</em> families at the <em><SectorName('K32')></em>"),
 					}),
 				},
 				QuestGroup = "Farmlands",
@@ -93124,7 +93520,7 @@ return {
 									PlaceObj('CityGrantLoyalty', {
 										Amount = 20,
 										City = "Payak",
-										SpecialConversationMessage = T(541475699024, --[[ModItemQuestsDef TwinManors_copy SpecialConversationMessage]] "exposed and defeated the murderous <em>Van Tassel</em> and <em>Le Domas</em> Families"),
+										SpecialConversationMessage = T(541475699024, --[[ModItemQuestsDef TwinManors SpecialConversationMessage]] "exposed and defeated the murderous <em>Van Tassel</em> and <em>Le Domas</em> Families"),
 									}),
 								},
 								'EffectsElse', {
@@ -93147,7 +93543,7 @@ return {
 											PlaceObj('CityGrantLoyalty', {
 												Amount = 10,
 												City = "Payak",
-												SpecialConversationMessage = T(723660035090, --[[ModItemQuestsDef TwinManors_copy SpecialConversationMessage]] "defeated the murderous <em>Van Tassel</em> and <em>Le Domas</em> Families"),
+												SpecialConversationMessage = T(723660035090, --[[ModItemQuestsDef TwinManors SpecialConversationMessage]] "defeated the murderous <em>Van Tassel</em> and <em>Le Domas</em> Families"),
 											}),
 										},
 									}),
@@ -93451,10 +93847,10 @@ return {
 					}),
 				},
 				group = "Farmland",
-				id = "TwinManors_copy",
+				id = "TwinManors",
 			}),
 			PlaceObj('ModItemQuestsDef', {
-				DisplayName = T(784829604010, --[[ModItemQuestsDef Ted_copy DisplayName]] "Of Murders and Teddy Bears"),
+				DisplayName = T(784829604010, --[[ModItemQuestsDef Ted DisplayName]] "Of Murders and Teddy Bears"),
 				KillTCEsConditions = {
 					PlaceObj('QuestKillTCEsOnCompleted', {}),
 				},
@@ -93462,7 +93858,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "K17",
+								Sector = "I19",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								Sector = "K19",
@@ -93474,7 +93870,7 @@ return {
 								Sector = "J20",
 							}),
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "K18",
+								Sector = "I20",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								Sector = "L19",
@@ -93496,13 +93892,13 @@ return {
 }),
 							}),
 						},
-						Text = T(499080476726, --[[ModItemQuestsDef Ted_copy Text]] "There are rumors of <em>murders and teddy bears</em> in the Farmlands"),
+						Text = T(499080476726, --[[ModItemQuestsDef Ted Text]] "There are rumors of <em>murders and teddy bears</em> in the Farmlands"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "TeddyBear",
-								Sector = "K17",
+								Sector = "I19",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "TeddyBear",
@@ -93518,7 +93914,7 @@ return {
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "TeddyBear",
-								Sector = "K18",
+								Sector = "I20",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "TeddyBear",
@@ -93544,7 +93940,7 @@ return {
 								Vars = set( "TedMurder" ),
 							}),
 						},
-						Text = T(998383873461, --[[ModItemQuestsDef Ted_copy Text]] "Someone is murdering people in the Farmlands and placing <em>teddy bears</em> at the scene"),
+						Text = T(998383873461, --[[ModItemQuestsDef Ted Text]] "Someone is murdering people in the Farmlands and placing <em>teddy bears</em> at the scene"),
 					}),
 					PlaceObj('QuestNote', {
 						HideConditions = {
@@ -93560,7 +93956,7 @@ return {
 								Vars = set( "TedSpawn" ),
 							}),
 						},
-						Text = T(176729812517, --[[ModItemQuestsDef Ted_copy Text]] "Time to face the <em>teddy bear maniac</em>"),
+						Text = T(176729812517, --[[ModItemQuestsDef Ted Text]] "Time to face the <em>teddy bear maniac</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -93577,7 +93973,7 @@ return {
 								Vars = set( "Completed" ),
 							}),
 						},
-						Text = T(995319950975, --[[ModItemQuestsDef Ted_copy Text]] "<em>Outcome:</em> <em>Teddy</em> the Teddy Bear killer was put to rest"),
+						Text = T(995319950975, --[[ModItemQuestsDef Ted Text]] "<em>Outcome:</em> <em>Teddy</em> the Teddy Bear killer was put to rest"),
 					}),
 				},
 				QuestGroup = "Farmlands",
@@ -93644,8 +94040,8 @@ return {
 								Sectors = {
 									"L19",
 									"K19",
-									"K18",
-									"K17",
+									"I20",
+									"I19",
 									"J20",
 									"J19",
 								},
@@ -93671,8 +94067,8 @@ return {
 						requiredSectors = {
 							"L19",
 							"K19",
-							"K18",
-							"K17",
+							"I20",
+							"I19",
 							"J20",
 							"J19",
 						},
@@ -93691,7 +94087,7 @@ return {
 							PlaceObj('CityGrantLoyalty', {
 								Amount = 15,
 								City = "Payak",
-								SpecialConversationMessage = T(540196714249, --[[ModItemQuestsDef Ted_copy SpecialConversationMessage]] "killed <em>Ted</em> the teddy bear maniac"),
+								SpecialConversationMessage = T(540196714249, --[[ModItemQuestsDef Ted SpecialConversationMessage]] "killed <em>Ted</em> the teddy bear maniac"),
 							}),
 							PlaceObj('QuestSetVariableBool', {
 								Prop = "Completed",
@@ -93745,11 +94141,11 @@ return {
 					}),
 				},
 				group = "Farmland",
-				id = "Ted_copy",
+				id = "Ted",
 			}),
 			PlaceObj('ModItemQuestsDef', {
 				DevNotes = "Completed in Monday conversation or if he is dead and objectives are completed.\nFailed in custom code - see Grimer Hamlet Custom Logic.",
-				DisplayName = T(355951259941, --[[ModItemQuestsDef GrimerHamlet_copy DisplayName]] "Grimer Hamlet"),
+				DisplayName = T(355951259941, --[[ModItemQuestsDef GrimerHamlet DisplayName]] "Grimer Hamlet"),
 				KillTCEsConditions = {
 					PlaceObj('QuestIsVariableBool', {
 						Condition = "or",
@@ -93797,7 +94193,7 @@ return {
 								},
 							}),
 						},
-						Text = T(296618143436, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "There is a virulent disease outbreak in the <em><SectorName('H32')></em>"),
+						Text = T(296618143436, --[[ModItemQuestsDef GrimerHamlet Text]] "There is a virulent disease outbreak in the <em><SectorName('H32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -93836,7 +94232,7 @@ return {
 								},
 							}),
 						},
-						Text = T(234834978879, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "There are still some <em>Infected</em> in the houses of <em><SectorName('H32')></em>"),
+						Text = T(234834978879, --[[ModItemQuestsDef GrimerHamlet Text]] "There are still some <em>Infected</em> in the houses of <em><SectorName('H32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -93858,7 +94254,7 @@ return {
 								Vars = set( "PeopleSaved" ),
 							}),
 						},
-						Text = T(935392577230, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "All trapped civilians in the <em><SectorName('H32')></em> have been <em>saved</em>"),
+						Text = T(935392577230, --[[ModItemQuestsDef GrimerHamlet Text]] "All trapped civilians in the <em><SectorName('H32')></em> have been <em>saved</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						HideConditions = {
@@ -93881,7 +94277,7 @@ return {
 								},
 							}),
 						},
-						Text = T(506338622134, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "The Infected in <em><SectorName('H32')></em> have all broken free!"),
+						Text = T(506338622134, --[[ModItemQuestsDef GrimerHamlet Text]] "The Infected in <em><SectorName('H32')></em> have all broken free!"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -93903,7 +94299,7 @@ return {
 								Vars = set( "BellaQuest" ),
 							}),
 						},
-						Text = T(374622059945, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "Monday from the <em><SectorName('H32')></em> wants his Infected ex-girlfriend <em>Bella</em> and her lovers killed"),
+						Text = T(374622059945, --[[ModItemQuestsDef GrimerHamlet Text]] "Monday from the <em><SectorName('H32')></em> wants his Infected ex-girlfriend <em>Bella</em> and her lovers killed"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -93919,7 +94315,7 @@ return {
 								Vars = set( "BellaKilled" ),
 							}),
 						},
-						Text = T(828975379182, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "<em>Bella</em> is dead"),
+						Text = T(828975379182, --[[ModItemQuestsDef GrimerHamlet Text]] "<em>Bella</em> is dead"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -93944,7 +94340,7 @@ return {
 								Negate = true,
 							}),
 						},
-						Text = T(472642259879, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "<em>Outcome:</em> There is finally some peace and quiet in <em><SectorName('H32')></em>"),
+						Text = T(472642259879, --[[ModItemQuestsDef GrimerHamlet Text]] "<em>Outcome:</em> There is finally some peace and quiet in <em><SectorName('H32')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -93971,7 +94367,7 @@ return {
 								Vars = set( "Completed" ),
 							}),
 						},
-						Text = T(349187275730, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "<em>Outcome:</em> Time for <em>party</em> in the <em><SectorName('H32')></em>!"),
+						Text = T(349187275730, --[[ModItemQuestsDef GrimerHamlet Text]] "<em>Outcome:</em> Time for <em>party</em> in the <em><SectorName('H32')></em>!"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -93987,7 +94383,7 @@ return {
 								Vars = set( "Failed" ),
 							}),
 						},
-						Text = T(714830943923, --[[ModItemQuestsDef GrimerHamlet_copy Text]] "<em>Outcome:</em> The outbreak in the <em><SectorName('H32')></em> got out of control"),
+						Text = T(714830943923, --[[ModItemQuestsDef GrimerHamlet Text]] "<em>Outcome:</em> The outbreak in the <em><SectorName('H32')></em> got out of control"),
 					}),
 				},
 				QuestGroup = "Farmlands",
@@ -94355,7 +94751,7 @@ return {
 					}),
 				},
 				group = "Farmland",
-				id = "GrimerHamlet_copy",
+				id = "GrimerHamlet",
 			}),
 			}),
 		PlaceObj('ModItemFolder', {
@@ -103256,7 +103652,7 @@ return {
 							}),
 							PlaceObj('SectorSetRAndROperation', {
 								enable = false,
-								sector_id = "D17",
+								sector_id = "F28",
 							}),
 							PlaceObj('ConditionalEffect', {
 								'Conditions', {
@@ -103406,7 +103802,7 @@ return {
 							}),
 							PlaceObj('SectorRemoveCustomOperation', {
 								operation = "HospitalTreatmentWitch",
-								sector_id = "J18",
+								sector_id = "I31",
 							}),
 							PlaceObj('ConditionalEffect', {
 								'Conditions', {
@@ -103482,7 +103878,7 @@ return {
 							}),
 							PlaceObj('SectorSetRAndROperation', {
 								enable = false,
-								sector_id = "I19",
+								sector_id = "H32",
 							}),
 							PlaceObj('CityGrantLoyalty', {
 								Amount = -5,
@@ -104724,15 +105120,15 @@ return {
 								'Effects', {
 									PlaceObj('SectorRemoveCustomOperation', {
 										operation = "CraftKompositum",
-										sector_id = "G12_Underground",
+										sector_id = "O23_Underground",
 									}),
 									PlaceObj('SectorRemoveCustomOperation', {
 										operation = "CraftKompositum",
-										sector_id = "J14_Underground",
+										sector_id = "J15_Underground",
 									}),
 									PlaceObj('SectorRemoveCustomOperation', {
 										operation = "CraftKompositum",
-										sector_id = "O26_Underground",
+										sector_id = "P15_Underground",
 									}),
 								},
 							}),
@@ -105621,7 +106017,7 @@ return {
 										sector_id = "D11",
 									}),
 									PlaceObj('SectorCheckOwner', {
-										sector_id = "G25",
+										sector_id = "G27",
 									}),
 									PlaceObj('SectorCheckOwner', {
 										sector_id = "A26",
