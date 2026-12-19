@@ -61,6 +61,11 @@ ALLOWED_ONE_WAY_BLOCK_TRAVEL = {
     ("M5", "South"),  # N5 -> M5 landing open; M5 -> N5 blocked (no port)
 }
 
+# Playable WIP sectors intentionally sealed off from neighbors until authored.
+INTENTIONALLY_SEALED_WIP_SECTORS = {
+    "M22",  # River approach L22<->M22 sealed until M22 location is built
+}
+
 CRITICAL_SYNC_FIELDS = (
     "Map",
     "Passability",
@@ -301,7 +306,13 @@ def can_step(
     return True
 
 
-def bfs_reachable(sectors: dict[str, dict], start_id: str, *, respect_port_locked: bool) -> set[str]:
+def bfs_reachable(
+    sectors: dict[str, dict],
+    start_id: str,
+    *,
+    respect_port_locked: bool,
+    reverse: bool = False,
+) -> set[str]:
     visited = {start_id}
     q = deque([start_id])
     while q:
@@ -310,7 +321,12 @@ def bfs_reachable(sectors: dict[str, dict], start_id: str, *, respect_port_locke
             nxt = neighbor_id(cur, d)
             if not nxt or nxt in visited:
                 continue
-            if can_step(sectors, cur, nxt, d, respect_port_locked=respect_port_locked):
+            ok = (
+                can_step(sectors, nxt, cur, OPP[d], respect_port_locked=respect_port_locked)
+                if reverse
+                else can_step(sectors, cur, nxt, d, respect_port_locked=respect_port_locked)
+            )
+            if ok:
                 visited.add(nxt)
                 q.append(nxt)
     return visited
@@ -467,6 +483,7 @@ def check_global_graph(
         "invalid_road_target": [],
         "redundant_block_travel_river": [],
         "unreachable_with_unlocked_ports": [],
+        "one_way_trap_sectors": [],
     }
 
     for sid in sorted(set(mod_duplicates)):
@@ -554,9 +571,14 @@ def check_global_graph(
                     )
 
     reach_unlocked = bfs_reachable(effective, "M1", respect_port_locked=False)
+    return_unlocked = bfs_reachable(effective, "M1", respect_port_locked=False, reverse=True)
     for sid in sorted(effective, key=sector_coords):
-        if effective[sid]["Passability"] in ("Land", "Land and Water") and sid not in reach_unlocked:
+        if effective[sid]["Passability"] not in ("Land", "Land and Water"):
+            continue
+        if sid not in reach_unlocked and sid not in INTENTIONALLY_SEALED_WIP_SECTORS:
             issues["unreachable_with_unlocked_ports"].append(sid)
+        if sid in reach_unlocked and sid not in return_unlocked:
+            issues["one_way_trap_sectors"].append(sid)
 
     return issues
 
