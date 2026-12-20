@@ -464,6 +464,7 @@ return {
 			PlaceObj('LootEntryUpgradedWeapon', {
 				guaranteed = true,
 				upgrades = {
+					"JAZZ_MP5_HandguardRIS",
 					"JAZZ_Compensator",
 					"JAZZ_LaserDot",
 				},
@@ -521,7 +522,6 @@ return {
 			PlaceObj('LootEntryUpgradedWeapon', {
 				guaranteed = true,
 				upgrades = {
-					"JAZZ_Dovetail_SVD",
 					"JAZZ_NightScope_NSPU",
 				},
 				weapon = "DragunovSVD",
@@ -561,6 +561,7 @@ return {
 			PlaceObj('LootEntryUpgradedWeapon', {
 				guaranteed = true,
 				upgrades = {
+					"JAZZ_M14_SniperKit",
 					"JAZZ_Rail_M14",
 					"JAZZ_MagNormalFine_M14",
 					"JAZZ_GrenadeLauncher_M14",
