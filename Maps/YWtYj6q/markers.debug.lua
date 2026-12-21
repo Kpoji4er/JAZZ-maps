@@ -170,4 +170,33 @@
 		path = "UnitMarker ",
 		type = "UnitMarker",
 	},
+	{
+		Groups = {
+			"BarrySeal_Recruit",
+		},
+		handle = 2107001001,
+		items = {
+			{
+				editor_view_abridged = "if not BarryJoined and SuppliesDelivered",
+				filter_type = "quest",
+				reference_id = "RebelsSavior",
+				type = "QuestIsVariableBool",
+				var = set({
+	BarryJoined = false,
+	SuppliesDelivered = true,
+}),
+			},
+			{
+				editor_view_abridged = "if BarryJoined",
+				filter_type = "quest",
+				reference_id = "RebelsSavior",
+				type = "QuestIsVariableBool",
+				var = set( "BarryJoined" ),
+			},
+		},
+		map = "YWtYj6q",
+		name = "UnitMarker#001 BarrySeal_Recruit (BarrySeal_Recruit)",
+		path = "UnitMarker BarrySeal_Recruit",
+		type = "UnitMarker",
+	},
 }
