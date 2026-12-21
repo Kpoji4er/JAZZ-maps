@@ -2459,6 +2459,33 @@ return {
 				}),
 			}),
 			PlaceObj('ModItemSector', {
+				'comment', "Шахта Фосс-Нуар",
+				'mapName', "hqyuu3U",
+				'campaignId', "HotDiamonds",
+				'sectorId', "D15_Underground",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "D15_Underground",
+					'Map', "hqyuu3U",
+					'MapTier', 10,
+					'Label1', "Dungeon",
+					'modId', "FhNNYd",
+					'GroundSector', "D15",
+					'display_name', T(925017807752, "Шахта Фосс-Нуар"),
+					'StickySide', true,
+					'City', "Pantagruel",
+					'discovered', false,
+					'Mine', true,
+					'DailyIncome', 10000,
+					'ForceConflict', true,
+					'Intel', false,
+					'image', "UI/SatelliteView/SectorImages/C07u",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Underground_Conflict",
+					'MusicExploration', "Underground_Exploration",
+					'combatTaskGenerate', "afterFirstConflict",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
 				'comment', "Саванна",
 				'mapName', "Mex7A3j",
 				'campaignId', "HotDiamonds",
@@ -3249,6 +3276,32 @@ return {
 					'MusicCombat', "Battle_Normal",
 					'MusicConflict', "Jungle_Conflict",
 					'MusicExploration', "Jungle_Exploration",
+				}),
+			}),
+			PlaceObj('ModItemSector', {
+				'comment', "Берег реки в джунглях (ванильный D20, Лодка Харона)",
+				'mapName', "JzE25Ch",
+				'campaignId', "HotDiamonds",
+				'sectorId', "E25",
+				'SatelliteSectorObj', PlaceObj('SatelliteSector', {
+					'Id', "E25",
+					'Map', "JzE25Ch",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(890000000013050, "Берег реки в джунглях"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
+					'Passability', "Land and Water",
+					'bidirectionalBlockApply', true,
+					'BlockTravel', set({
+	East = false,
+	North = false,
+	South = false,
+	West = false,
+}),
+					'image', "UI/SatelliteView/SectorImages/D20",
+					'MusicCombat', "Battle_Normal",
+					'MusicConflict', "Jungle_Conflict",
 				}),
 			}),
 			PlaceObj('ModItemSector', {
@@ -10354,6 +10407,10 @@ return {
 		PlaceObj('ModItemCode', {
 			'name', "System_JAZZ_SectorNamesFix",
 			'CodeFileName', "Code/System_JAZZ_SectorNamesFix.lua",
+		}),
+		PlaceObj('ModItemCode', {
+			'name', "System_JAZZ_RebelsRetaliate",
+			'CodeFileName', "Code/System_JAZZ_RebelsRetaliate.lua",
 		}),
 		PlaceObj('ModItemFolder', {
 			'name', "UI",
@@ -25537,7 +25594,7 @@ return {
 											PlaceObj('SectorCheckOwner', {
 												Negate = true,
 												param_bindings = false,
-												sector_id = "H3_Underground",
+												sector_id = "I6_Underground",
 											}),
 										},
 										Lines = {
@@ -25554,7 +25611,7 @@ return {
 											PlaceObj('SectorCheckOwner', {
 												Negate = true,
 												param_bindings = false,
-												sector_id = "H3_Underground",
+												sector_id = "I6_Underground",
 											}),
 										},
 										Lines = {
@@ -25571,7 +25628,7 @@ return {
 											PlaceObj('SectorCheckOwner', {
 												Negate = true,
 												param_bindings = false,
-												sector_id = "H3_Underground",
+												sector_id = "I6_Underground",
 											}),
 										},
 										Lines = {
@@ -31145,13 +31202,18 @@ return {
 						id = "Greeting2",
 						param_bindings = false,
 						PlaceObj('ConversationPhrase', {
+							AutoRemove = true,
 							CompleteQuests = {
 								"Jazz_DeadPigs",
 							},
 							Conditions = {
 								PlaceObj('QuestIsVariableBool', {
 									QuestId = "Jazz_DeadPigs",
-									Vars = set( "PigsDead" ),
+									Vars = set({
+	Completed = false,
+	Given = true,
+	PigsDead = true,
+}),
 									param_bindings = false,
 								}),
 							},
@@ -31325,6 +31387,59 @@ return {
 						},
 						id = "Greeting2",
 						param_bindings = false,
+						PlaceObj('ConversationPhrase', {
+							Conditions = {
+								PlaceObj('QuestIsVariableBool', {
+									QuestId = "Jazz_Alkatraz",
+									Vars = set({
+	Given = false,
+}),
+									param_bindings = false,
+								}),
+							},
+							Keyword = "Насчёт вашего бункера...",
+							KeywordT = T(196360289661, --[[ModItemConversation L1_RebelsCamp KeywordT]] "Хорошо, что мы прибыли вовремя"),
+							Lines = {
+								PlaceObj('ConversationLine', {
+									Character = "RebelSergeant_Immortal_L1",
+									Text = T(192074604300, --[[ModItemConversation L1_RebelsCamp Text voice:RebelSergeant_Immortal_L1 section:L1_RebelsCamp keyword:Хорошо, что мы прибыли вовремя]] "Нам нужна ваша помощь вновь, мерзавцы забились в наш бункер, с этой базы в него войти практически не реально, мы предпринимали попытки штурма, но бездарно теряли людей... Хороших людей."),
+									param_bindings = false,
+								}),
+							},
+							id = "BriefingRetry",
+							param_bindings = false,
+							PlaceObj('ConversationPhrase', {
+								GiveQuests = {
+									"Jazz_Alkatraz",
+								},
+								GoTo = "Goodbye",
+								Keyword = "Это можно, почему бы не поиграть заодно в санитаров подземелий",
+								KeywordT = T(329170243044, --[[ModItemConversation L1_RebelsCamp KeywordT]] "Это можно, почему бы не поиграть заодно в санитаров подземелий"),
+								Lines = {
+									PlaceObj('ConversationLine', {
+										Character = "RebelSergeant_Immortal_L1",
+										Text = T(545718729802, --[[ModItemConversation L1_RebelsCamp Text voice:RebelSergeant_Immortal_L1 section:L1_RebelsCamp keyword:Это можно, почему бы не поиграть заодно в санитаров подземелий]] "Хорошо, итак, перво-наперво вам необходимо добраться до <em>сектора L6</em>, взять его под контроль, затем войти в бункер и начать зачистку оттуда, они этого не ожидают, потому что тот вход был утрачен довольно давно, нас длительное время раздёргивали по разным позициям, в ходе чего бункер был окупирован. Внутри возможно остались наши люди, если они и смогли где-то держать оборону, то это штабное помещение, вы его не пропустите."),
+										param_bindings = false,
+									}),
+								},
+								id = "FriendlyRetry",
+								param_bindings = false,
+							}),
+							PlaceObj('ConversationPhrase', {
+								GoTo = "Goodbye",
+								Keyword = "Возможно вам стоит самим о себе позаботиться.",
+								KeywordT = T(349722064830, --[[ModItemConversation L1_RebelsCamp KeywordT]] "Возможно вам стоит самим о себе позаботиться."),
+								Lines = {
+									PlaceObj('ConversationLine', {
+										Character = "RebelSergeant_Immortal_L1",
+										Text = T(994349809287, --[[ModItemConversation L1_RebelsCamp Text voice:RebelSergeant_Immortal_L1 section:L1_RebelsCamp keyword:Возможно вам стоит самим о себе позаботиться.]] "Возможно вы правы,, надеюсь вы передумаете."),
+										param_bindings = false,
+									}),
+								},
+								id = "DeclineRetry",
+								param_bindings = false,
+							}),
+						}),
 					}),
 					PlaceObj('ConversationPhrase', {
 						AutoRemove = true,
@@ -31556,6 +31671,10 @@ return {
 										param_bindings = false,
 										visibility = set( "Rebels", "ally", "neutral" ),
 									}),
+									PlaceObj('SectorSetHospital', {
+										param_bindings = false,
+										sector_id = "I2",
+									}),
 								},
 								GiveQuests = {
 									"Jazz_LightHouseDefend",
@@ -31658,6 +31777,29 @@ return {
 						}),
 					}),
 					PlaceObj('ConversationPhrase', {
+						Conditions = {
+							PlaceObj('QuestIsVariableBool', {
+								QuestId = "Jazz_Doctor_need_Help",
+								Vars = set({
+	Completed = false,
+	Given = true,
+}),
+								param_bindings = false,
+							}),
+						},
+						Keyword = "Greeting",
+						KeywordT = T(774381032385, --[[ModItemConversation Pierre_1 KeywordT]] "Greeting"),
+						Lines = {
+							PlaceObj('ConversationLine', {
+								Character = "Doctor_Leevsy",
+								Text = T(649017813474, --[[ModItemConversation Ernie_LightHouse_DocLeevsy Text voice:Doctor_Leevsy section:Ernie_LightHouse_DocLeevsy keyword:Greeting2]] "Здравствуйте бойцы."),
+								param_bindings = false,
+							}),
+						},
+						id = "GreetingInProgress",
+						param_bindings = false,
+					}),
+					PlaceObj('ConversationPhrase', {
 						GoTo = "<end conversation>",
 						Keyword = "Goodbye",
 						KeywordT = T(557225474228, --[[ModItemConversation Pierre_2 KeywordT]] "Goodbye"),
@@ -31678,7 +31820,6 @@ return {
 					group = "Ernie",
 					id = "Ernie_LegionCamp5_Rebels",
 					PlaceObj('ConversationPhrase', {
-						AutoRemove = true,
 						Conditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "RescueTeam",
@@ -31812,9 +31953,6 @@ return {
 						id = "Greeting",
 						param_bindings = false,
 						PlaceObj('ConversationPhrase', {
-							GiveQuests = {
-								"RebelsSavior",
-							},
 							Keyword = "Всегда пожалуйста",
 							KeywordT = T(996024122128, --[[ModItemConversation Ernie_LegionCamp5_Rebels KeywordT]] "Всегда пожалуйста"),
 							Lines = {
@@ -31839,6 +31977,9 @@ return {
 								id = "3",
 								param_bindings = false,
 								PlaceObj('ConversationPhrase', {
+									GiveQuests = {
+										"RebelsSavior",
+									},
 									GoTo = "<end conversation>",
 									Keyword = "Мы готовы",
 									KeywordT = T(327289513734, --[[ModItemConversation Ernie_LightHouse_DocLeevsy KeywordT]] "Мы готовы"),
@@ -32101,6 +32242,7 @@ return {
 							id = "3",
 							param_bindings = false,
 							PlaceObj('ConversationPhrase', {
+								AutoRemove = true,
 								Conditions = {
 									PlaceObj('UnitSquadHasMerc', {
 										HasStat = "Wisdom",
@@ -32126,10 +32268,18 @@ return {
 								id = "2",
 								param_bindings = false,
 								PlaceObj('ConversationPhrase', {
+									AutoRemove = true,
 									Conditions = {
 										PlaceObj('UnitSquadHasMerc', {
 											HasStat = "Leadership",
 											StatValue = 40,
+											param_bindings = false,
+										}),
+										PlaceObj('QuestIsVariableBool', {
+											QuestId = "Jazz_ClearTheWay",
+											Vars = set({
+	Given = false,
+}),
 											param_bindings = false,
 										}),
 									},
@@ -32203,7 +32353,7 @@ return {
 								AutoRemove = true,
 								Conditions = {
 									PlaceObj('QuestIsVariableBool', {
-										QuestId = "Jazz_ClearTheWay",
+										QuestId = "JAZZ_REBELS_0_MeetTheRebels",
 										Vars = set({
 	Given = false,
 }),
@@ -32491,6 +32641,7 @@ return {
 							id = "4",
 							param_bindings = false,
 							PlaceObj('ConversationPhrase', {
+								AutoRemove = true,
 								Conditions = {
 									PlaceObj('UnitSquadHasMerc', {
 										HasStat = "Wisdom",
@@ -34397,12 +34548,13 @@ return {
 					'MusicExploration', "Savanna_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
-					'Id', "C7_Underground",
-					'Map', "C-7U - Fosse Noire Mine",
+					'Id', "D15_Underground",
+					'Map', "hqyuu3U",
 					'MapTier', 10,
 					'Label1', "Dungeon",
-					'GroundSector', "C7",
-					'display_name', T(925017807752, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for C7_Underground]] "Шахта Фосс-Нуар"),
+					'modId', "FhNNYd",
+					'GroundSector', "D15",
+					'display_name', T(925017807752, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for D15_Underground]] "Шахта Фосс-Нуар"),
 					'StickySide', true,
 					'City', "Pantagruel",
 					'discovered', false,
@@ -35611,15 +35763,23 @@ return {
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "E25",
-					'Label1', "Blocked",
-					'Side', "neutral",
-					'StickySide', true,
-					'TerrainType', "Highlands",
-					'Passability', "Blocked",
-					'Intel', false,
+					'Map', "JzE25Ch",
+					'MapTier', 20,
+					'modId', "FhNNYd",
+					'display_name', T(890000000013050, --[[ModItemCampaignPreset HotDiamonds display_name Sector name for E25]] "Берег реки в джунглях"),
+					'TerrainType', "Jungle",
+					'WeatherZone', "CursedForest",
+					'Passability', "Land and Water",
+					'bidirectionalBlockApply', true,
+					'BlockTravel', set({
+	East = false,
+	North = false,
+	South = false,
+	West = false,
+}),
+					'image', "UI/SatelliteView/SectorImages/D20",
 					'MusicCombat', "Battle_Normal",
-					'MusicConflict', "Cursed_Conflict",
-					'MusicExploration', "Cursed_Exploration",
+					'MusicConflict', "Jungle_Conflict",
 				}),
 				PlaceObj('SatelliteSector', {
 					'Id', "E26",
@@ -35886,7 +36046,7 @@ return {
 					'MusicExploration', "Savanna_Exploration",
 				}),
 				PlaceObj('SatelliteSector', {
-					'Id', "F11_Underground",
+					'Id', "H22_Underground",
 					'Map', "F-11U - The Drop",
 					'MapTier', 20,
 					'Label1', "Dungeon",
@@ -46788,7 +46948,7 @@ return {
 								Vars = set( "FlaySpawnedLoc_3" ),
 							}),
 						},
-						Text = T(162471381379, --[[ModItemQuestsDef HunterHunted Text]] "<em>Flay</em> is in the <em><SectorName('E6')></em>"),
+						Text = T(162471381379, --[[ModItemQuestsDef HunterHunted Text]] "<em>Flay</em> is in the <em><SectorName('F12')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -54261,7 +54421,7 @@ return {
 						AddInHistory = true,
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								BadgeUnit = "Rebel_Sergeant_M1",
+								BadgeUnit = "RebelSergeant_Immortal_M1",
 								Sector = "M1",
 							}),
 						},
@@ -54435,6 +54595,12 @@ return {
 									"M1",
 								},
 							}),
+							PlaceObj('QuestIsVariableBool', {
+								QuestId = "01_Landing",
+								Vars = set({
+	M1_TalkWithRebels = false,
+}),
+							}),
 						},
 						Effects = {
 							PlaceObj('SetBadgeEffect', {
@@ -54443,6 +54609,7 @@ return {
 								Quest = "01_Landing",
 							}),
 						},
+						Once = true,
 						ParamId = "M1_EnemiesKilled",
 						QuestId = "01_Landing",
 					}),
@@ -54472,7 +54639,6 @@ return {
 					}),
 					PlaceObj('QuestVarBool', {
 						Name = "NotStarted",
-						Value = true,
 					}),
 					PlaceObj('QuestVarTCEState', {
 						Name = "TCE_InitialConflictLock",
@@ -54552,6 +54718,7 @@ return {
 								TargetUnit = "Rebels_Base_Warriors",
 							}),
 						},
+						Once = true,
 						ParamId = "TCE_AIMinL1",
 						QuestId = "JAZZ_REBELS_0_MeetTheRebels",
 					}),
@@ -54583,6 +54750,9 @@ return {
 			PlaceObj('ModItemQuestsDef', {
 				Chapter = "Ernie_Rebels",
 				DisplayName = T(890000000000943, --[[ModItemQuestsDef JAZZ_REBELS_1_SeizeTheOutlook DisplayName]] "Атака на Смотровую Площадку"),
+				KillTCEsConditions = {
+					PlaceObj('QuestKillTCEsOnCompleted', {}),
+				},
 				LastNoteIdx = 1,
 				NoteDefs = {
 					LastNoteIdx = 1,
@@ -54676,6 +54846,11 @@ return {
 				NoteDefs = {
 					LastNoteIdx = 2,
 					PlaceObj('QuestNote', {
+						Badges = {
+							PlaceObj('QuestBadgePlacement', {
+								Sector = "K6",
+							}),
+						},
 						HideConditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "Jazz_DeadPigs",
@@ -54710,6 +54885,11 @@ return {
 				TCEs = {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
+							PlaceObj('PlayerIsInSectors', {
+								Sectors = {
+									"K6",
+								},
+							}),
 							PlaceObj('GroupIsDead', {
 								Group = "Pigs",
 							}),
@@ -54723,6 +54903,9 @@ return {
 						Once = true,
 						ParamId = "TCE_PigsDead",
 						QuestId = "Jazz_DeadPigs",
+						requiredSectors = {
+							"K6",
+						},
 					}),
 				},
 				Variables = {
@@ -54804,7 +54987,10 @@ return {
 							ShowConditions = {
 								PlaceObj('QuestIsVariableBool', {
 									QuestId = "JAZZ_Ernie_Locals_M2_SaveMyFamily",
-									Vars = set( "StashInfo" ),
+									Vars = set({
+	Failed = false,
+	StashInfo = true,
+}),
 								}),
 							},
 							Text = T(890000000000461, --[[ModItemQuestsDef JAZZ_Ernie_Locals_M2_SaveMyFamily Text]] "Тайник немцев находится <em>секторе M1</em>"),
@@ -54963,6 +55149,24 @@ return {
 						"ArmyHeavy",
 					},
 					'body_type', "Large animal",
+					'gender', "Male",
+				}),
+				PlaceObj('ModItemUnitDataCompositeDef', {
+					'Id', "NPC_BarrySeal",
+					'comment', "Бывший контрабандист (NPC для найма в K5)",
+					'object_class', "UnitData",
+					'Portrait', "Mod/Dv3mFVN/MercPortraits/BarrySeal.png",
+					'BigPortrait', "Mod/Dv3mFVN/MercPortraits/BarrySeal_Big.png",
+					'Name', T(890000000013010, --[[ModItemUnitDataCompositeDef NPC_BarrySeal Name]] "Берриман Сил"),
+					'Affiliation', "Other",
+					'immortal', true,
+					'ImportantNPC', true,
+					'AppearancesList', {
+						PlaceObj('AppearanceWeight', {
+							'Preset', "ForeignMerc_01",
+							'Weight', 100,
+						}),
+					},
 					'gender', "Male",
 				}),
 				PlaceObj('ModItemAppearancePreset', {
@@ -55225,7 +55429,7 @@ return {
 								param_bindings = false,
 							}),
 						},
-						GoTo = "Goodbye2",
+						GoTo = "Goodbye",
 						Keyword = "Greeting",
 						KeywordT = T(774381032385, --[[ModItemConversation Pierre_1 KeywordT]] "Greeting"),
 						Lines = {
@@ -55249,9 +55453,6 @@ return {
 						param_bindings = false,
 					}),
 					PlaceObj('ConversationPhrase', {
-						CompleteQuests = {
-							"JAZZ_Ernie_Locals_M2_SaveMyFamily",
-						},
 						Conditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "JAZZ_Ernie_Locals_M2_SaveMyFamily",
@@ -55409,6 +55610,11 @@ return {
 					LastNoteIdx = 1,
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
+						Badges = {
+							PlaceObj('QuestBadgePlacement', {
+								Sector = "I2",
+							}),
+						},
 						CompletionConditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "Jazz_LightHouseDefend",
@@ -55449,6 +55655,15 @@ return {
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
+							PlaceObj('QuestIsVariableBool', {
+								QuestId = "Jazz_LightHouseDefend",
+								Vars = set( "Given", "LegionHere" ),
+							}),
+							PlaceObj('PlayerIsInSectors', {
+								Sectors = {
+									"I2",
+								},
+							}),
 							PlaceObj('GroupIsDead', {
 								Group = "LegionComing",
 							}),
@@ -55462,6 +55677,9 @@ return {
 						Once = true,
 						ParamId = "TCE_LegionDead",
 						QuestId = "Jazz_LightHouseDefend",
+						requiredSectors = {
+							"I2",
+						},
 					}),
 				},
 				Variables = {
@@ -55502,6 +55720,11 @@ return {
 				NoteDefs = {
 					LastNoteIdx = 3,
 					PlaceObj('QuestNote', {
+						Badges = {
+							PlaceObj('QuestBadgePlacement', {
+								Sector = "L6_Underground",
+							}),
+						},
 						CompletionConditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "Jazz_Alkatraz",
@@ -55517,6 +55740,11 @@ return {
 						Text = T(890000000013001, --[[ModItemQuestsDef Jazz_Alkatraz Text]] "Зачистить бункер в <em>подземном секторе L6</em>."),
 					}),
 					PlaceObj('QuestNote', {
+						Badges = {
+							PlaceObj('QuestBadgePlacement', {
+								Sector = "L1",
+							}),
+						},
 						CompletionConditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "Jazz_Alkatraz",
@@ -55612,7 +55840,7 @@ return {
 						HideConditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "Jazz_Doctor_need_Help",
-								Vars = set( "AmmoTaken", "MedsTaken", "MinesTaken" ),
+								Vars = set( "AmmoTaken", "InjuredRebels_Healed", "MedsTaken", "MinesTaken" ),
 							}),
 						},
 						ShowConditions = {
@@ -55642,7 +55870,7 @@ return {
 						ShowConditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "Jazz_Doctor_need_Help",
-								Vars = set( "AmmoTaken", "MedsTaken", "MinesTaken" ),
+								Vars = set( "AmmoTaken", "Given", "InjuredRebels_Healed", "MedsTaken", "MinesTaken" ),
 							}),
 						},
 						Text = T(635990528307, --[[ModItemQuestsDef Jazz_Doctor_need_Help Text]] "Легион уже дышит в затылок, надо возвращаться и готовиться к атаке, да и доктор видимо не простой, возможно получится выпытать какой-то информации."),
@@ -55651,6 +55879,10 @@ return {
 				TCEs = {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
+							PlaceObj('QuestIsVariableBool', {
+								QuestId = "Jazz_Doctor_need_Help",
+								Vars = set( "Given" ),
+							}),
 							PlaceObj('UnitSquadHasItem', {
 								Amount = 50,
 								ItemId = "Meds",
@@ -55662,11 +55894,16 @@ return {
 								QuestId = "Jazz_Doctor_need_Help",
 							}),
 						},
+						Once = true,
 						ParamId = "TCE_MedsTaken",
 						QuestId = "Jazz_Doctor_need_Help",
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
+							PlaceObj('QuestIsVariableBool', {
+								QuestId = "Jazz_Doctor_need_Help",
+								Vars = set( "Given" ),
+							}),
 							PlaceObj('UnitSquadHasItem', {
 								ItemId = "JazzQuestItem_AmmoBox",
 							}),
@@ -55677,11 +55914,16 @@ return {
 								QuestId = "Jazz_Doctor_need_Help",
 							}),
 						},
+						Once = true,
 						ParamId = "TCE_AmmoTaken",
 						QuestId = "Jazz_Doctor_need_Help",
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
+							PlaceObj('QuestIsVariableBool', {
+								QuestId = "Jazz_Doctor_need_Help",
+								Vars = set( "Given" ),
+							}),
 							PlaceObj('UnitSquadHasItem', {
 								ItemId = "JazzQuestItem_MinesBox",
 							}),
@@ -55692,6 +55934,7 @@ return {
 								QuestId = "Jazz_Doctor_need_Help",
 							}),
 						},
+						Once = true,
 						ParamId = "TCE_MinesTaken",
 						QuestId = "Jazz_Doctor_need_Help",
 					}),
@@ -55725,6 +55968,7 @@ return {
 					}),
 					PlaceObj('QuestVarBool', {
 						Name = "NotStarted",
+						Value = true,
 					}),
 					PlaceObj('QuestVarBool', {
 						Name = "AmmoTaken",
@@ -55783,13 +56027,17 @@ return {
 							}),
 						},
 						HideConditions = {
-							PlaceObj('QuestIsVariableBool', {
-								QuestId = "Jazz_ClearTheWay",
-								Vars = set( "Completed" ),
-							}),
-							PlaceObj('QuestIsVariableBool', {
-								QuestId = "01_Landing",
-								Vars = set( "Completed" ),
+							PlaceObj('CheckOR', {
+								Conditions = {
+									PlaceObj('QuestIsVariableBool', {
+										QuestId = "Jazz_ClearTheWay",
+										Vars = set( "Completed" ),
+									}),
+									PlaceObj('QuestIsVariableBool', {
+										QuestId = "01_Landing",
+										Vars = set( "Completed" ),
+									}),
+								},
 							}),
 						},
 						Idx = 9,
@@ -56106,6 +56354,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "Rebels_Camp_LegionCamp5",
+								Sector = "K5",
 							}),
 						},
 						CompletionConditions = {
@@ -56188,6 +56437,7 @@ return {
 					}),
 					PlaceObj('QuestVarBool', {
 						Name = "NotStarted",
+						Value = true,
 					}),
 					PlaceObj('QuestVarBool', {
 						Name = "Rescued",
@@ -56244,7 +56494,7 @@ return {
 						ShowConditions = {
 							PlaceObj('QuestIsVariableBool', {
 								QuestId = "RebelsSavior",
-								Vars = set( "All_Found" ),
+								Vars = set( "All_Found", "Given" ),
 							}),
 						},
 						Text = T(998362596439, --[[ModItemQuestsDef RebelsSavior Text]] "Надо отдать <em>это добро партизанам</em>."),
@@ -56256,6 +56506,10 @@ return {
 						Conditions = {
 							PlaceObj('AND', {
 								Conditions = {
+									PlaceObj('QuestIsVariableBool', {
+										QuestId = "RebelsSavior",
+										Vars = set( "Given" ),
+									}),
 									PlaceObj('UnitSquadHasItem', {
 										Amount = 4,
 										ItemId = "ZastavaM76",
@@ -56273,6 +56527,7 @@ return {
 								QuestId = "RebelsSavior",
 							}),
 						},
+						Once = true,
 						ParamId = "TCE_All_Found",
 						QuestId = "RebelsSavior",
 					}),
@@ -56289,6 +56544,7 @@ return {
 					}),
 					PlaceObj('QuestVarBool', {
 						Name = "NotStarted",
+						Value = true,
 					}),
 					PlaceObj('QuestVarBool', {
 						Name = "All_Found",
@@ -57054,7 +57310,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"E15",
+									"D15",
 								},
 							}),
 							PlaceObj('SectorIsInConflict', {
@@ -57100,14 +57356,14 @@ return {
 								'Effects', {
 									PlaceObj('SectorSetSide', {
 										disable_sticky = true,
-										sector_id = "E15",
+										sector_id = "D15",
 									}),
 									PlaceObj('SectorSetSide', {
 										disable_sticky = true,
-										sector_id = "C7_Underground",
+										sector_id = "D15_Underground",
 									}),
 									PlaceObj('SectorSetForceConflict', {
-										sector_id = "C7_Underground",
+										sector_id = "D15_Underground",
 									}),
 								},
 								'EffectsElse', {
@@ -57123,12 +57379,12 @@ return {
 										'Effects', {
 											PlaceObj('SectorSetSide', {
 												enable_sticky = true,
-												sector_id = "E15",
+												sector_id = "D15",
 												side = "neutral",
 											}),
 											PlaceObj('SectorSetSide', {
 												enable_sticky = true,
-												sector_id = "C7_Underground",
+												sector_id = "D15_Underground",
 												side = "neutral",
 											}),
 										},
@@ -57170,14 +57426,14 @@ return {
 						ParamId = "TCE_FosseNoire_FightDone",
 						QuestId = "PantagruelRebels",
 						requiredSectors = {
-							"E15",
+							"D15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"C7_Underground",
+									"D15_Underground",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -57195,7 +57451,7 @@ return {
 							PlaceObj('SectorEnterConflict', {
 								disable_travel = true,
 								lock_conflict = true,
-								sector_id = "C7_Underground",
+								sector_id = "D15_Underground",
 							}),
 							PlaceObj('SetTimer', {
 								Label = T(321456340476, --[[ModItemQuestsDef PantagruelRebels Label]] "Rebel Reinforcements"),
@@ -57213,14 +57469,14 @@ return {
 						ParamId = "TCE_FosseNoireMine_Reinforcements",
 						QuestId = "PantagruelRebels",
 						requiredSectors = {
-							"C7_Underground",
+							"D15_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"C7_Underground",
+									"D15_Underground",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -57243,14 +57499,14 @@ return {
 						ParamId = "TCE_FosseNoireMine_AlertRebels",
 						QuestId = "PantagruelRebels",
 						requiredSectors = {
-							"C7_Underground",
+							"D15_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"C7_Underground",
+									"D15_Underground",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -57276,14 +57532,14 @@ return {
 							}),
 							PlaceObj('SectorEnterConflict', {
 								conflict_mode = false,
-								sector_id = "C7_Underground",
+								sector_id = "D15_Underground",
 							}),
 						},
 						Once = true,
 						ParamId = "TCE_FosseNoireMine_Reinforcements_KillTimer",
 						QuestId = "PantagruelRebels",
 						requiredSectors = {
-							"C7_Underground",
+							"D15_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -57375,7 +57631,7 @@ return {
 									PlaceObj('PlayerIsInSectors', {
 										Negate = true,
 										Sectors = {
-											"E15",
+											"D15",
 										},
 									}),
 								},
@@ -57439,7 +57695,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"E15",
+									"D15",
 								},
 							}),
 						},
@@ -57454,7 +57710,7 @@ return {
 						QuestId = "PantagruelRebels",
 						SequentialEffects = false,
 						requiredSectors = {
-							"E15",
+							"D15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -57465,7 +57721,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"C7_Underground",
+									"D15_Underground",
 								},
 							}),
 						},
@@ -57479,7 +57735,7 @@ return {
 						ParamId = "TCE_ForceEnemies_Mine",
 						QuestId = "PantagruelRebels",
 						requiredSectors = {
-							"C7_Underground",
+							"D15_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -57515,7 +57771,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"E15",
+									"D15",
 								},
 							}),
 						},
@@ -57529,7 +57785,7 @@ return {
 						ParamId = "TCE_ForceAllies_FosseNoire",
 						QuestId = "PantagruelRebels",
 						requiredSectors = {
-							"E15",
+							"D15",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -57540,7 +57796,7 @@ return {
 							}),
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"C7_Underground",
+									"D15_Underground",
 								},
 							}),
 						},
@@ -57554,7 +57810,7 @@ return {
 						ParamId = "TCE_ForceAllies_Mine",
 						QuestId = "PantagruelRebels",
 						requiredSectors = {
-							"C7_Underground",
+							"D15_Underground",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -57571,12 +57827,12 @@ return {
 							}),
 							PlaceObj('SectorSetSide', {
 								disable_sticky = true,
-								sector_id = "E15",
+								sector_id = "D15",
 								side = "enemy1",
 							}),
 							PlaceObj('SectorSetSide', {
 								disable_sticky = true,
-								sector_id = "C7_Underground",
+								sector_id = "D15_Underground",
 								side = "enemy1",
 							}),
 							PlaceObj('SectorSetSide', {
@@ -57605,14 +57861,14 @@ return {
 									PlaceObj('PlayerIsInSectors', {
 										Negate = true,
 										Sectors = {
-											"E15",
+											"D15",
 										},
 									}),
 								},
 								'Effects', {
 									PlaceObj('SectorSetForceConflict', {
 										force = true,
-										sector_id = "E15",
+										sector_id = "D15",
 									}),
 								},
 							}),
@@ -57644,14 +57900,14 @@ return {
 								'Effects', {
 									PlaceObj('SectorSetSide', {
 										disable_sticky = true,
-										sector_id = "E15",
+										sector_id = "D15",
 									}),
 									PlaceObj('SectorSetSide', {
 										disable_sticky = true,
-										sector_id = "C7_Underground",
+										sector_id = "D15_Underground",
 									}),
 									PlaceObj('SectorSetForceConflict', {
-										sector_id = "C7_Underground",
+										sector_id = "D15_Underground",
 									}),
 								},
 							}),
@@ -57703,10 +57959,10 @@ return {
 								sector_id = "E16",
 							}),
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "E15",
+								sector_id = "D15",
 							}),
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "C7_Underground",
+								sector_id = "D15_Underground",
 							}),
 						},
 						Effects = {
@@ -59677,7 +59933,7 @@ return {
 								Group = "AbuserOutskirts_Main",
 							}),
 						},
-						Text = T(785220479469, --[[ModItemQuestsDef NeverHitAGirl Text]] "<em>Outcome:</em> Punished the abuser from the <em><SectorName('D6')></em>"),
+						Text = T(785220479469, --[[ModItemQuestsDef NeverHitAGirl Text]] "<em>Outcome:</em> Punished the abuser from the <em><SectorName('E14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -59763,7 +60019,7 @@ return {
 								},
 							}),
 						},
-						Text = T(740236136963, --[[ModItemQuestsDef Manny Text]] "<em>Manny</em> has a guest who has not left his room in <em><SectorName('D6')></em> for at least three days"),
+						Text = T(740236136963, --[[ModItemQuestsDef Manny Text]] "<em>Manny</em> has a guest who has not left his room in <em><SectorName('E14')></em> for at least three days"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -59783,7 +60039,7 @@ return {
 								Group = "MotelInfected",
 							}),
 						},
-						Text = T(854677952777, --[[ModItemQuestsDef Manny Text]] "Dealt with a violent motel guest in <em><SectorName('D6')></em>"),
+						Text = T(854677952777, --[[ModItemQuestsDef Manny Text]] "Dealt with a violent motel guest in <em><SectorName('E14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -60508,7 +60764,7 @@ return {
 					PlaceObj('TriggeredConditionalEvent', {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
-								sector_id = "C20_Underground",
+								sector_id = "D26_Underground",
 							}),
 						},
 						Effects = {
@@ -60523,7 +60779,7 @@ return {
 						Conditions = {
 							PlaceObj('SectorCheckOwner', {
 								owner = "any enemy",
-								sector_id = "C20_Underground",
+								sector_id = "D26_Underground",
 							}),
 						},
 						Effects = {
@@ -65733,7 +65989,7 @@ return {
 								Vars = set( "HermitLead" ),
 							}),
 						},
-						Text = T(382496507087, --[[ModItemQuestsDef Hermit Text]] "There is wise old <em>Hermit</em> who is life coaching the Legion from his shack in the <em><SectorName('L12')></em>"),
+						Text = T(382496507087, --[[ModItemQuestsDef Hermit Text]] "There is wise old <em>Hermit</em> who is life coaching the Legion from his shack in the <em><SectorName('P11')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -65958,7 +66214,7 @@ return {
 								Vars = set( "HermitReunionDone" ),
 							}),
 						},
-						Text = T(222582422018, --[[ModItemQuestsDef Hermit Text]] "The <em>Butler</em> left to meet the <em>Hermit</em> in the <em><SectorName('L12')></em>"),
+						Text = T(222582422018, --[[ModItemQuestsDef Hermit Text]] "The <em>Butler</em> left to meet the <em>Hermit</em> in the <em><SectorName('P11')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -68574,7 +68830,7 @@ return {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "C10",
+								Sector = "D14",
 							}),
 						},
 						HideConditions = {
@@ -68834,7 +69090,7 @@ return {
 								Sector = "C14",
 							}),
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "C10",
+								Sector = "D14",
 							}),
 						},
 						HideConditions = {
@@ -68851,7 +69107,7 @@ return {
 								Vars = set( "TravisDirection" ),
 							}),
 						},
-						Text = T(276170568742, --[[ModItemQuestsDef Landsbach Text]] "<em>Travis</em> said a <em>van</em> passed near the <em><SectorName('C14')></em> and headed west to the <em><SectorName('C10')></em>"),
+						Text = T(276170568742, --[[ModItemQuestsDef Landsbach Text]] "<em>Travis</em> said a <em>van</em> passed near the <em><SectorName('C14')></em> and headed west to the <em><SectorName('D14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						HideConditions = {
@@ -69874,7 +70130,7 @@ return {
 						Conditions = {
 							PlaceObj('ItemIsInMerc', {
 								ItemId = "Diesel",
-								Sector = "C10",
+								Sector = "D14",
 							}),
 						},
 						Effects = {
@@ -73043,7 +73299,7 @@ return {
 								},
 							}),
 						},
-						Text = T(277586213746, --[[ModItemQuestsDef TheTwelveChairs Text]] "One of the <em>12 chairs</em> is in <em><SectorName('I9')></em>"),
+						Text = T(277586213746, --[[ModItemQuestsDef TheTwelveChairs Text]] "One of the <em>12 chairs</em> is in <em><SectorName('J14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -73397,7 +73653,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "12Chairs_ChairMarker",
-								Sector = "C7_Underground",
+								Sector = "D15_Underground",
 							}),
 						},
 						CompletionConditions = {
@@ -73405,7 +73661,7 @@ return {
 								Conditions = {
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"C7_Underground",
+											"D15_Underground",
 										},
 									}),
 									PlaceObj('CheckOR', {
@@ -73439,7 +73695,7 @@ return {
 								Conditions = {
 									PlaceObj('PlayerIsInSectors', {
 										Sectors = {
-											"C7_Underground",
+											"D15_Underground",
 										},
 									}),
 									PlaceObj('QuestIsVariableBool', {
@@ -73449,7 +73705,7 @@ return {
 								},
 							}),
 						},
-						Text = T(138002015097, --[[ModItemQuestsDef TheTwelveChairs Text]] "One of the <em>12 chairs</em> is in the <em><SectorName('E15')></em>"),
+						Text = T(138002015097, --[[ModItemQuestsDef TheTwelveChairs Text]] "One of the <em>12 chairs</em> is in the <em><SectorName('D15')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -73999,7 +74255,7 @@ return {
 								Vars = set( "JackhammerDocuments", "PrisonGiven" ),
 							}),
 						},
-						Text = T(461177545348, --[[ModItemQuestsDef TheGoodPlace Text]] "Они заключают в тюрьму <em>невинных людей</em> в <em><SectorName('P6')></em>"),
+						Text = T(461177545348, --[[ModItemQuestsDef TheGoodPlace Text]] "Они заключают в тюрьму <em>невинных людей</em> в <em><SectorName('P8')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -79518,7 +79774,7 @@ return {
 							}),
 							PlaceObj('SectorInWarningState', {}),
 						},
-						Text = T(201067844640, --[[ModItemQuestsDef Luigi Text]] "Trespassing in <em><SectorName('I9')></em> without an <em>invitation</em> will provoke <em>Boss Blaubert's guards</em>"),
+						Text = T(201067844640, --[[ModItemQuestsDef Luigi Text]] "Trespassing in <em><SectorName('J14')></em> without an <em>invitation</em> will provoke <em>Boss Blaubert's guards</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -79548,7 +79804,7 @@ return {
 								Vars = set( "BossInvited" ),
 							}),
 						},
-						Text = T(327627626175, --[[ModItemQuestsDef Luigi Text]] "Received an <em>invitation</em> to meet <em>Boss Blaubert</em> in <em><SectorName('I9')></em>"),
+						Text = T(327627626175, --[[ModItemQuestsDef Luigi Text]] "Received an <em>invitation</em> to meet <em>Boss Blaubert</em> in <em><SectorName('J14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -79569,7 +79825,7 @@ return {
 								Vars = set( "RimvilleGlobe_Given" ),
 							}),
 						},
-						Text = T(790478339157, --[[ModItemQuestsDef Luigi Text]] "Boss Blaubert is keeping something secret, locked away in the <em>decorative globe</em> at his <em><SectorName('I9')></em> mansion"),
+						Text = T(790478339157, --[[ModItemQuestsDef Luigi Text]] "Boss Blaubert is keeping something secret, locked away in the <em>decorative globe</em> at his <em><SectorName('J14')></em> mansion"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -79632,7 +79888,7 @@ return {
 								},
 							}),
 						},
-						Text = T(610463542339, --[[ModItemQuestsDef Luigi Text]] "<em>Luigi</em> is on his way to <em><SectorName('I9')></em>"),
+						Text = T(610463542339, --[[ModItemQuestsDef Luigi Text]] "<em>Luigi</em> is on his way to <em><SectorName('J14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -79662,7 +79918,7 @@ return {
 								Vars = set( "LuigiMentionBoss", "LuigiPlans" ),
 							}),
 						},
-						Text = T(883358137148, --[[ModItemQuestsDef Luigi Text]] "<em>Luigi</em> probably means to kill <em>Boss Blaubert</em> in <em><SectorName('I9')></em>"),
+						Text = T(883358137148, --[[ModItemQuestsDef Luigi Text]] "<em>Luigi</em> probably means to kill <em>Boss Blaubert</em> in <em><SectorName('J14')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -82984,7 +83240,7 @@ return {
 						Conditions = {
 							PlaceObj('PlayerIsInSectors', {
 								Sectors = {
-									"F11_Underground",
+									"H22_Underground",
 								},
 							}),
 							PlaceObj('QuestIsVariableBool', {
@@ -83004,7 +83260,7 @@ return {
 						ParamId = "TCE_AlertGroup1",
 						QuestId = "F11U_ProgressTracker",
 						requiredSectors = {
-							"F11_Underground",
+							"H22_Underground",
 						},
 					}),
 				},
@@ -83271,7 +83527,7 @@ return {
 }),
 							}),
 						},
-						Text = T(396460471538, --[[ModItemQuestsDef Evidence Text]] "The <em>Hermit</em> in the <em><SectorName('L12')></em>, a former <em>Adonis CEO</em>, may be able to provide some leverage against Corazon Santiago"),
+						Text = T(396460471538, --[[ModItemQuestsDef Evidence Text]] "The <em>Hermit</em> in the <em><SectorName('P11')></em>, a former <em>Adonis CEO</em>, may be able to provide some leverage against Corazon Santiago"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -83818,7 +84074,7 @@ return {
 								sector_id = "O16",
 							}),
 						},
-						Text = T(202717149491, --[[ModItemQuestsDef CorazonCaptureMine Text]] "<em>Legion impostors</em> killed: <em><SectorName('K10')></em> income slightly increased"),
+						Text = T(202717149491, --[[ModItemQuestsDef CorazonCaptureMine Text]] "<em>Legion impostors</em> killed: <em><SectorName('O16')></em> income slightly increased"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -83838,7 +84094,7 @@ return {
 								sector_id = "O16",
 							}),
 						},
-						Text = T(542911882799, --[[ModItemQuestsDef CorazonCaptureMine Text]] "<em>Fournier</em> intimidated: <em><SectorName('K10')></em> income slightly increased"),
+						Text = T(542911882799, --[[ModItemQuestsDef CorazonCaptureMine Text]] "<em>Fournier</em> intimidated: <em><SectorName('O16')></em> income slightly increased"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -83856,7 +84112,7 @@ return {
 								sector_id = "O16",
 							}),
 						},
-						Text = T(198249108327, --[[ModItemQuestsDef CorazonCaptureMine Text]] "<em>Fournier</em> is dead: <em><SectorName('K10')></em> income slightly decreased"),
+						Text = T(198249108327, --[[ModItemQuestsDef CorazonCaptureMine Text]] "<em>Fournier</em> is dead: <em><SectorName('O16')></em> income slightly decreased"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -83881,7 +84137,7 @@ return {
 								sector_id = "O16",
 							}),
 						},
-						Text = T(629913372043, --[[ModItemQuestsDef CorazonCaptureMine Text]] "<em>Operation</em>: <em>Prospect for diamonds</em> may increase the income of the <em><SectorName('K10')></em> mine"),
+						Text = T(629913372043, --[[ModItemQuestsDef CorazonCaptureMine Text]] "<em>Operation</em>: <em>Prospect for diamonds</em> may increase the income of the <em><SectorName('O16')></em> mine"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -83901,7 +84157,7 @@ return {
 								sector_id = "O16",
 							}),
 						},
-						Text = T(829401991166, --[[ModItemQuestsDef CorazonCaptureMine Text]] "Prospecting done: <em><SectorName('K10')></em> income greatly increased"),
+						Text = T(829401991166, --[[ModItemQuestsDef CorazonCaptureMine Text]] "Prospecting done: <em><SectorName('O16')></em> income greatly increased"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -83969,21 +84225,21 @@ return {
 						AddInHistory = true,
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "E15",
+								Sector = "D15",
 							}),
 						},
 						CompletionConditions = {
 							PlaceObj('SectorHasDepletedMine', {
-								sector_id = "C7_Underground",
+								sector_id = "D15_Underground",
 							}),
 						},
 						Idx = 25,
 						ShowConditions = {
 							PlaceObj('SectorHasDepletedMine', {
-								sector_id = "C7_Underground",
+								sector_id = "D15_Underground",
 							}),
 						},
-						Text = T(762093319809, --[[ModItemQuestsDef CorazonCaptureMine Text]] "The <em><SectorName('E15')></em> is depleted"),
+						Text = T(762093319809, --[[ModItemQuestsDef CorazonCaptureMine Text]] "The <em><SectorName('D15')></em> is depleted"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -84063,7 +84319,7 @@ return {
 								sector_id = "O16",
 							}),
 						},
-						Text = T(243624732309, --[[ModItemQuestsDef CorazonCaptureMine Text]] "The <em><SectorName('K10')></em> mine is depleted"),
+						Text = T(243624732309, --[[ModItemQuestsDef CorazonCaptureMine Text]] "The <em><SectorName('O16')></em> mine is depleted"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -84604,7 +84860,7 @@ return {
 						Effects = {
 							PlaceObj('SectorModifyMineProperties', {
 								DailyIncome = 103,
-								sector_id = "C7_Underground",
+								sector_id = "D15_Underground",
 							}),
 						},
 						Once = true,
@@ -85317,7 +85573,7 @@ return {
 }),
 							}),
 						},
-						Text = T(440712414242, --[[ModItemQuestsDef PiratesGold Text]] "A <em>restless spirit</em> is bothering the <em>Pastor</em> in <em><SectorName('H8')></em>"),
+						Text = T(440712414242, --[[ModItemQuestsDef PiratesGold Text]] "A <em>restless spirit</em> is bothering the <em>Pastor</em> in <em><SectorName('H18')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -85348,7 +85604,7 @@ return {
 								Vars = set( "Given" ),
 							}),
 						},
-						Text = T(540233707501, --[[ModItemQuestsDef PiratesGold Text]] "A <em>restless spirit</em> is bothering the <em>Pastor</em> in <em><SectorName('H8')></em>"),
+						Text = T(540233707501, --[[ModItemQuestsDef PiratesGold Text]] "A <em>restless spirit</em> is bothering the <em>Pastor</em> in <em><SectorName('H18')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -85438,7 +85694,7 @@ return {
 								Vars = set( "MapFound" ),
 							}),
 						},
-						Text = T(616099145115, --[[ModItemQuestsDef PiratesGold Text]] "There is a <em>treasure</em> hidden in the walls of the <em>Church</em> in <em><SectorName('H8')></em>"),
+						Text = T(616099145115, --[[ModItemQuestsDef PiratesGold Text]] "There is a <em>treasure</em> hidden in the walls of the <em>Church</em> in <em><SectorName('H18')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -85455,7 +85711,7 @@ return {
 								Vars = set( "GoldFound" ),
 							}),
 						},
-						Text = T(372687949756, --[[ModItemQuestsDef PiratesGold Text]] "<em>Outcome:</em> Found the <em>treasure</em> in <em><SectorName('H8')></em>"),
+						Text = T(372687949756, --[[ModItemQuestsDef PiratesGold Text]] "<em>Outcome:</em> Found the <em>treasure</em> in <em><SectorName('H18')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -85472,7 +85728,7 @@ return {
 								Vars = set( "GoldFound", "TreasureDonated" ),
 							}),
 						},
-						Text = T(980235817279, --[[ModItemQuestsDef PiratesGold Text]] "<em>Outcome:</em> Donated the <em>treasure</em> in <em><SectorName('H8')></em> to the House of Blessed Spirits"),
+						Text = T(980235817279, --[[ModItemQuestsDef PiratesGold Text]] "<em>Outcome:</em> Donated the <em>treasure</em> in <em><SectorName('H18')></em> to the House of Blessed Spirits"),
 					}),
 				},
 				QuestGroup = "Savanah",
@@ -88449,7 +88705,7 @@ return {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "GloomyVillager",
 								QuestId = "ForgottenGrave",
-								Sector = "D16",
+								Sector = "F19",
 							}),
 						},
 						CompletionConditions = {
@@ -88483,7 +88739,11 @@ return {
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								QuestId = "ForgottenGrave",
-								Sector = "D19",
+								Sector = "F19",
+							}),
+							PlaceObj('QuestBadgePlacement', {
+								QuestId = "ForgottenGrave",
+								Sector = "F22",
 							}),
 						},
 						CompletionConditions = {
@@ -88508,7 +88768,7 @@ return {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "GloomyVillager",
 								QuestId = "ForgottenGrave",
-								Sector = "D16",
+								Sector = "F19",
 							}),
 						},
 						HideConditions = {
@@ -88909,7 +89169,22 @@ return {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "BrokenEffigy",
 								QuestId = "CursedForestSideQuests",
-								Sector = "C16",
+								Sector = "F19",
+							}),
+							PlaceObj('QuestBadgePlacement', {
+								BadgeUnit = "BrokenEffigy",
+								QuestId = "CursedForestSideQuests",
+								Sector = "F20",
+							}),
+							PlaceObj('QuestBadgePlacement', {
+								BadgeUnit = "BrokenEffigy",
+								QuestId = "CursedForestSideQuests",
+								Sector = "F21",
+							}),
+							PlaceObj('QuestBadgePlacement', {
+								BadgeUnit = "BrokenEffigy",
+								QuestId = "CursedForestSideQuests",
+								Sector = "F22",
 							}),
 						},
 						CompletionConditions = {
@@ -89021,7 +89296,7 @@ return {
 								Negate = true,
 								QuestId = "CursedForestSideQuests",
 								Sectors = {
-									"D16",
+									"F19",
 								},
 							}),
 						},
@@ -90585,7 +90860,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								QuestId = "CharonsBoat",
-								Sector = "D20",
+								Sector = "E25",
 							}),
 						},
 						HideConditions = {
@@ -90605,13 +90880,13 @@ return {
 								QuestId2 = "CharonsBoat",
 							}),
 						},
-						Text = T(857088575465, --[[ModItemQuestsDef CharonsBoat Text]] "<em>Operation</em>: Someone should <em>bury the dead</em> at the <em><SectorName('D20')></em> before the disease spreads"),
+						Text = T(857088575465, --[[ModItemQuestsDef CharonsBoat Text]] "<em>Operation</em>: Someone should <em>bury the dead</em> at the <em><SectorName('E25')></em> before the disease spreads"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								QuestId = "CharonsBoat",
-								Sector = "D20",
+								Sector = "E25",
 							}),
 						},
 						HideConditions = {
@@ -90635,7 +90910,7 @@ return {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								QuestId = "CharonsBoat",
-								Sector = "D19",
+								Sector = "F25",
 							}),
 						},
 						CompletionConditions = {
@@ -90652,13 +90927,13 @@ return {
 								Vars = set( "Shipwreck_OperationCompleted" ),
 							}),
 						},
-						Text = T(369102835117, --[[ModItemQuestsDef CharonsBoat Text]] "Some of the <em>corpses</em> have floated downstream to the <em><SectorName('D19')></em>"),
+						Text = T(369102835117, --[[ModItemQuestsDef CharonsBoat Text]] "Some of the <em>corpses</em> have floated downstream to the <em><SectorName('F25')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								QuestId = "CharonsBoat",
-								Sector = "D19",
+								Sector = "F25",
 							}),
 						},
 						HideConditions = {
@@ -90675,13 +90950,13 @@ return {
 								Vars = set( "Boat_Touched" ),
 							}),
 						},
-						Text = T(101885298452, --[[ModItemQuestsDef CharonsBoat Text]] "<em>Operation</em>: There is a <em>mysterious boat</em> waiting for the bodies of the dead at the <em><SectorName('D19')></em>"),
+						Text = T(101885298452, --[[ModItemQuestsDef CharonsBoat Text]] "<em>Operation</em>: There is a <em>mysterious boat</em> waiting for the bodies of the dead at the <em><SectorName('F25')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								QuestId = "CharonsBoat",
-								Sector = "D19",
+								Sector = "F25",
 							}),
 						},
 						HideConditions = {
@@ -90715,7 +90990,7 @@ return {
 								Vars = set( "Boat_FloatersDead", "Boat_OperationCompleted" ),
 							}),
 						},
-						Text = T(234780234928, --[[ModItemQuestsDef CharonsBoat Text]] "One day, the <em>boat of the dead</em> will leave the <em><SectorName('D19')></em>"),
+						Text = T(234780234928, --[[ModItemQuestsDef CharonsBoat Text]] "One day, the <em>boat of the dead</em> will leave the <em><SectorName('F25')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -90732,7 +91007,7 @@ return {
 								Vars = set( "Shipwreck_OperationCompleted" ),
 							}),
 						},
-						Text = T(178256989717, --[[ModItemQuestsDef CharonsBoat Text]] "<em>Outcome</em>: The dead at the <em><SectorName('D20')></em> have been buried"),
+						Text = T(178256989717, --[[ModItemQuestsDef CharonsBoat Text]] "<em>Outcome</em>: The dead at the <em><SectorName('E25')></em> have been buried"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -90749,14 +91024,14 @@ return {
 								Vars = set( "Boat_OperationCompleted" ),
 							}),
 						},
-						Text = T(184684888159, --[[ModItemQuestsDef CharonsBoat Text]] "<em>Outcome</em>: The <em>mysterious boat</em> was loaded with the bodies of the dead at the <em><SectorName('D19')></em>"),
+						Text = T(184684888159, --[[ModItemQuestsDef CharonsBoat Text]] "<em>Outcome</em>: The <em>mysterious boat</em> was loaded with the bodies of the dead at the <em><SectorName('F25')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "CharonsReward",
 								QuestId = "CharonsBoat",
-								Sector = "D19",
+								Sector = "F25",
 							}),
 						},
 						CompletionConditions = {
@@ -90811,7 +91086,7 @@ return {
 								LootTableId = "Hermit_Meds",
 								QuestId = "CharonsBoat",
 								operation = "CursedForest_BuryInfected",
-								sector_id = "D20",
+								sector_id = "E25",
 							}),
 						},
 						Once = true,
@@ -90835,13 +91110,13 @@ return {
 									}),
 									PlaceObj('SectorEnterConflict', {
 										QuestId = "CharonsBoat",
-										sector_id = "D19",
+										sector_id = "F25",
 										spawn_mode = "defend",
 									}),
 								},
 								QuestId = "CharonsBoat",
 								operation = "CursedForest_LoadBoat",
-								sector_id = "D19",
+								sector_id = "F25",
 							}),
 						},
 						Once = true,
@@ -90857,7 +91132,7 @@ return {
 							PlaceObj('PlayerIsInSectors', {
 								QuestId = "CharonsBoat",
 								Sectors = {
-									"D19",
+									"F25",
 								},
 							}),
 						},
@@ -90871,7 +91146,7 @@ return {
 						ParamId = "TCE_FloatersAttack",
 						QuestId = "CharonsBoat",
 						requiredSectors = {
-							"D19",
+							"F25",
 						},
 					}),
 					PlaceObj('TriggeredConditionalEvent', {
@@ -90918,7 +91193,7 @@ return {
 								Negate = true,
 								QuestId = "CharonsBoat",
 								Sectors = {
-									"D19",
+									"F25",
 								},
 							}),
 							PlaceObj('QuestHasTimerPassed', {
@@ -91129,7 +91404,7 @@ return {
 								Vars = set( "BeastEffigyOn" ),
 							}),
 						},
-						Text = T(255433104086, --[[ModItemQuestsDef Beast Text]] "The light in <em><SectorName('D17')></em> projects a <em>Beast Signal</em> in the sky"),
+						Text = T(255433104086, --[[ModItemQuestsDef Beast Text]] "The light in <em><SectorName('F28')></em> projects a <em>Beast Signal</em> in the sky"),
 					}),
 					PlaceObj('QuestNote', {
 						HideConditions = {
@@ -91220,7 +91495,7 @@ return {
 								Vars = set( "QuestBelleEau" ),
 							}),
 						},
-						Text = T(636474426620, --[[ModItemQuestsDef Beast Text]] "People of <SectorName('D17')> need their friends and family liberated from <em><SectorName('D18')></em>"),
+						Text = T(636474426620, --[[ModItemQuestsDef Beast Text]] "People of <SectorName('F28')> need their friends and family liberated from <em><SectorName('D18')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -91244,7 +91519,7 @@ return {
 								Vars = set( "QuestMilitia" ),
 							}),
 						},
-						Text = T(921363146806, --[[ModItemQuestsDef Beast Text]] "People are not feeling safe in <SectorName('D17')>: <em>Militia</em> is needed"),
+						Text = T(921363146806, --[[ModItemQuestsDef Beast Text]] "People are not feeling safe in <SectorName('F28')>: <em>Militia</em> is needed"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -91268,7 +91543,7 @@ return {
 								Vars = set( "QuestLoyalty" ),
 							}),
 						},
-						Text = T(409830288114, --[[ModItemQuestsDef Beast Text]] "People are not happy in <SectorName('D17')>: <em>60 Loyalty</em> is required"),
+						Text = T(409830288114, --[[ModItemQuestsDef Beast Text]] "People are not happy in <SectorName('F28')>: <em>60 Loyalty</em> is required"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -93891,9 +94166,6 @@ return {
 								Sector = "J20",
 							}),
 							PlaceObj('QuestBadgePlacement', {
-								Sector = "I20",
-							}),
-							PlaceObj('QuestBadgePlacement', {
 								Sector = "L19",
 							}),
 						},
@@ -93932,10 +94204,6 @@ return {
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "TeddyBear",
 								Sector = "J20",
-							}),
-							PlaceObj('QuestBadgePlacement', {
-								BadgeUnit = "TeddyBear",
-								Sector = "I20",
 							}),
 							PlaceObj('QuestBadgePlacement', {
 								BadgeUnit = "TeddyBear",
@@ -94061,7 +94329,6 @@ return {
 								Sectors = {
 									"L19",
 									"K19",
-									"I20",
 									"I19",
 									"J20",
 									"J19",
@@ -94088,7 +94355,6 @@ return {
 						requiredSectors = {
 							"L19",
 							"K19",
-							"I20",
 							"I19",
 							"J20",
 							"J19",
@@ -95930,7 +96196,7 @@ return {
 								Vars = set( "BastienMet" ),
 							}),
 						},
-						Text = T(477469225116, --[[ModItemQuestsDef JoseFamily Text]] "Met a shady guy named <em>Bastien</em> at the beach of <SectorName('I1')>"),
+						Text = T(477469225116, --[[ModItemQuestsDef JoseFamily Text]] "Met a shady guy named <em>Bastien</em> at the beach of <SectorName('K4')>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -96828,11 +97094,26 @@ return {
 				Author = "JAZZ",
 				DevNotes = "JAZZ-QUESTS-003 Flag Hill villa counterattack",
 				DisplayName = T(761915400101, --[[ModItemQuestsDef Jazz_VillaCounterAttack DisplayName]] "Контратака на виллу"),
+				KillTCEsConditions = {
+					PlaceObj('QuestKillTCEsOnCompleted', {}),
+				},
 				NoteDefs = {
 					PlaceObj('QuestNote', {
 						Badges = {
 							PlaceObj('QuestBadgePlacement', {
 								Sector = "K4",
+							}),
+						},
+						HideConditions = {
+							PlaceObj('QuestIsVariableBool', {
+								QuestId = "Jazz_VillaCounterAttack",
+								Vars = set( "Completed" ),
+							}),
+						},
+						ShowConditions = {
+							PlaceObj('QuestIsVariableBool', {
+								QuestId = "Jazz_VillaCounterAttack",
+								Vars = set( "Given" ),
 							}),
 						},
 						Text = T(761915400102, --[[ModItemQuestsDef Jazz_VillaCounterAttack Text]] "Легион идёт на виллу Коразон. Приготовьтесь к обороне — уйти из сектора нельзя."),
@@ -99953,7 +100234,7 @@ return {
 								Vars = set( "Given" ),
 							}),
 						},
-						Text = T(275245001992, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Two factions</em> are quarrelling for control over <em><SectorName('L9')></em>"),
+						Text = T(275245001992, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Two factions</em> are quarrelling for control over <em><SectorName('O13')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -99982,7 +100263,7 @@ return {
 								QuestId = "TheTrashFief",
 							}),
 						},
-						Text = T(714149373437, --[[ModItemQuestsDef TheTrashFief Text]] "<em><DumpPacified></em> combatants at <em><SectorName('L9')></em> convinced to drop the conflict"),
+						Text = T(714149373437, --[[ModItemQuestsDef TheTrashFief Text]] "<em><DumpPacified></em> combatants at <em><SectorName('O13')></em> convinced to drop the conflict"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -100003,7 +100284,7 @@ return {
 								Vars = set( "SidedKnights" ),
 							}),
 						},
-						Text = T(487072100115, --[[ModItemQuestsDef TheTrashFief Text]] "Sided with the <em>Knights</em>: the Nobles must be defeated at <em><SectorName('L9')></em>"),
+						Text = T(487072100115, --[[ModItemQuestsDef TheTrashFief Text]] "Sided with the <em>Knights</em>: the Nobles must be defeated at <em><SectorName('O13')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -100030,7 +100311,7 @@ return {
 								Vars = set( "SidedNobles" ),
 							}),
 						},
-						Text = T(545018279171, --[[ModItemQuestsDef TheTrashFief Text]] "Sided with the <em>Nobles</em>: the Knights must be defeated at <em><SectorName('L9')></em>"),
+						Text = T(545018279171, --[[ModItemQuestsDef TheTrashFief Text]] "Sided with the <em>Nobles</em>: the Knights must be defeated at <em><SectorName('O13')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -100077,7 +100358,7 @@ return {
 								Vars = set( "DumpPeace" ),
 							}),
 						},
-						Text = T(830777761795, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Outcome:</em> Convinced the Knights and Nobles to <em>drop the conflict</em> over <em><SectorName('L9')></em>"),
+						Text = T(830777761795, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Outcome:</em> Convinced the Knights and Nobles to <em>drop the conflict</em> over <em><SectorName('O13')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -100109,7 +100390,7 @@ return {
 								Vars = set( "CombatWon", "SidedKnights" ),
 							}),
 						},
-						Text = T(528593826738, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Outcome:</em> The <em>Junkyard Knights</em> will protect <em><SectorName('L9')></em>"),
+						Text = T(528593826738, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Outcome:</em> The <em>Junkyard Knights</em> will protect <em><SectorName('O13')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -100125,7 +100406,7 @@ return {
 								Vars = set( "CombatWon", "SidedNobles" ),
 							}),
 						},
-						Text = T(747425867159, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Outcome:</em> The <em>Junkyard Nobles</em> granted a concession for the <em>Junk Fields</em> at <em><SectorName('L9')></em>"),
+						Text = T(747425867159, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Outcome:</em> The <em>Junkyard Nobles</em> granted a concession for the <em>Junk Fields</em> at <em><SectorName('O13')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -100151,7 +100432,7 @@ return {
 								Vars = set( "CombatWon", "SidedNobles" ),
 							}),
 						},
-						Text = T(738138677566, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Operation</em>: <em>Harvest Junk</em> is available at <em><SectorName('L9')></em>"),
+						Text = T(738138677566, --[[ModItemQuestsDef TheTrashFief Text]] "<em>Operation</em>: <em>Harvest Junk</em> is available at <em><SectorName('O13')></em>"),
 					}),
 				},
 				QuestGroup = "Port Cacao",
@@ -100676,7 +100957,7 @@ return {
 								},
 							}),
 						},
-						Text = T(517398973853, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Emma</em> is under attack by the Legion in <em><SectorName('L8')></em>"),
+						Text = T(517398973853, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Emma</em> is under attack by the Legion in <em><SectorName('N12')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -100715,7 +100996,7 @@ return {
 								},
 							}),
 						},
-						Text = T(517398973853, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Emma</em> is under attack by the Legion in <em><SectorName('L8')></em>"),
+						Text = T(517398973853, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Emma</em> is under attack by the Legion in <em><SectorName('N12')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -100838,7 +101119,7 @@ return {
 }),
 							}),
 						},
-						Text = T(250720600252, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Emma</em> is in <em><SectorName('L8')></em>, waiting for her father to be saved"),
+						Text = T(250720600252, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Emma</em> is in <em><SectorName('N12')></em>, waiting for her father to be saved"),
 					}),
 					PlaceObj('QuestNote', {
 						HideConditions = {
@@ -101018,7 +101299,7 @@ return {
 								Vars = set( "EmmaMentionTreasures" ),
 							}),
 						},
-						Text = T(467664660708, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "Emma needs <em>archeological treasures</em> that will be presented in a future Museum of the Adjani in <em><SectorName('L8')></em>"),
+						Text = T(467664660708, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "Emma needs <em>archeological treasures</em> that will be presented in a future Museum of the Adjani in <em><SectorName('N12')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -101102,7 +101383,7 @@ return {
 								per_ses_id = "NPC_MrsGouvernour",
 							}),
 						},
-						Text = T(877715912274, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "The <em>gouverneur</em> in <em><SectorName('L8')></em> can be convinced to provide funding for Emma's <em>Museum of the Adjani</em>"),
+						Text = T(877715912274, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "The <em>gouverneur</em> in <em><SectorName('N12')></em> can be convinced to provide funding for Emma's <em>Museum of the Adjani</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -101209,7 +101490,7 @@ return {
 								Vars = set( "Completed" ),
 							}),
 						},
-						Text = T(331936898933, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Outcome:</em> <em>Emma</em> left <em><SectorName('L8')></em>"),
+						Text = T(331936898933, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Outcome:</em> <em>Emma</em> left <em><SectorName('N12')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -101226,7 +101507,7 @@ return {
 								Vars = set( "Failed" ),
 							}),
 						},
-						Text = T(495855271095, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Outcome:</em> <em>Emma</em> was forced to leave <em><SectorName('L8')></em>"),
+						Text = T(495855271095, --[[ModItemQuestsDef PortCacaoSideQuests Text]] "<em>Outcome:</em> <em>Emma</em> was forced to leave <em><SectorName('N12')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -102042,7 +102323,7 @@ return {
 								Vars = set( "Given" ),
 							}),
 						},
-						Text = T(326958716176, --[[ModItemQuestsDef OldDiamond Text]] "There are suspicious <em>night</em> operations at the <em><SectorName('K10')></em> mine"),
+						Text = T(326958716176, --[[ModItemQuestsDef OldDiamond Text]] "There are suspicious <em>night</em> operations at the <em><SectorName('O16')></em> mine"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -102068,7 +102349,7 @@ return {
 }),
 							}),
 						},
-						Text = T(870389628749, --[[ModItemQuestsDef OldDiamond Text]] "There are <em>armed men</em> pretending to be <em>night</em> shift miners at the <em><SectorName('K10')></em> mine"),
+						Text = T(870389628749, --[[ModItemQuestsDef OldDiamond Text]] "There are <em>armed men</em> pretending to be <em>night</em> shift miners at the <em><SectorName('O16')></em> mine"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {
@@ -102091,7 +102372,7 @@ return {
 								Vars = set( "FournierExposed", "MentionGuns" ),
 							}),
 						},
-						Text = T(994244792137, --[[ModItemQuestsDef OldDiamond Text]] "The <em>Legion impostors</em> at the <em><SectorName('K10')></em> mine have a secret deal with <em>Directeur Fournier</em>"),
+						Text = T(994244792137, --[[ModItemQuestsDef OldDiamond Text]] "The <em>Legion impostors</em> at the <em><SectorName('O16')></em> mine have a secret deal with <em>Directeur Fournier</em>"),
 					}),
 					PlaceObj('QuestNote', {
 						CompletionConditions = {
@@ -102132,7 +102413,7 @@ return {
 							}),
 						},
 						ShowWhenCompleted = true,
-						Text = T(686850666875, --[[ModItemQuestsDef OldDiamond Text]] "<em>Outcome:</em> The <em>Legion impostors</em> at the <em><SectorName('K10')></em> mine are dead"),
+						Text = T(686850666875, --[[ModItemQuestsDef OldDiamond Text]] "<em>Outcome:</em> The <em>Legion impostors</em> at the <em><SectorName('O16')></em> mine are dead"),
 					}),
 					PlaceObj('QuestNote', {
 						AddInHistory = true,
@@ -102450,7 +102731,7 @@ return {
 								Vars = set( "WigClue" ),
 							}),
 						},
-						Text = T(602065882929, --[[ModItemQuestsDef AyeMom Text]] "A suitable <em>wig</em> can be found at the <em>junk dealer's shop</em> in <em><SectorName('L8')></em> and on the head of the <em>Baroness</em> of <em><SectorName('L9')></em>"),
+						Text = T(602065882929, --[[ModItemQuestsDef AyeMom Text]] "A suitable <em>wig</em> can be found at the <em>junk dealer's shop</em> in <em><SectorName('N12')></em> and on the head of the <em>Baroness</em> of <em><SectorName('O13')></em>"),
 					}),
 					PlaceObj('QuestNote', {
 						Badges = {

@@ -16,7 +16,8 @@ Machine-readable: [`data/sector-transfer.csv`](data/sector-transfer.csv).
 | `B13` | `A26` | Ландсбах / Лансбах | `ok` | sheet |  |
 | `B16` | `D22` | Разлом (Аванпост) | `missing_moditem` | sheet |  |
 | `C5` | `D9` | Лагерь Браконьеров | `ok` | sheet |  |
-| `C7` | `E15` | Окраина Понтагрюэля (Мастерская) | `ok` | sheet | sheet target E15; D7 тоже → E15 |
+| `C7` | `D15` | Фосс-Нуар | `ok` | runtime | было ошибочно E15 (трущобы); исправлено на D15 |
+| `C7_Underground` | `D15_Underground` | Шахта Фосс-Нуар | `ok` | runtime | копия ванильной C-7U в `Maps/hqyuu3U` |
 | `D7` | `E15` | Понтагрюэль | `ok` | sheet | sheet: D7→E15 (трущобы/хаб — уточнять с runtime names) |
 | `D8` | `E16` | Понтагрюэль Больница | `ok` | sheet |  |
 | `D10` | `F23` | Аванпост Гран-При | `missing_moditem` | sheet |  |
